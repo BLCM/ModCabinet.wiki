@@ -1,6 +1,6 @@
 # Download
 
-[Jakobs Skin Overhaul](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/IK4MS/JakobsSkinOverhaul.txt) |
+[Jakobs Skin Overhaul](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/IK4MS/JakobsSkinOverhaul.txt)
 
 ## Version
 v1.2
