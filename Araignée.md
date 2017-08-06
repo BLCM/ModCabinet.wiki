@@ -7,9 +7,9 @@
 [Araignée v1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Weapons/Custom/Araignee.txt) |
 ----|
 ## Table of Contents
-[• Description]() |
+[• Description](https://github.com/bugworm/Categories/wiki/Araignée#description) |
 ----|
-[• Trivia]() |
+[• Trivia](https://github.com/bugworm/Categories/wiki/Araignée#trivia) |
 
 ***
 
