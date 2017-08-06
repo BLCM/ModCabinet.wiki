@@ -15,4 +15,4 @@ Jakobs Skin Overhaul is a mod intended to change or overhaul most Jakobs skins
 [Album](http://imgur.com/a/SLbPr)
 
 # Changelog
-####v1.2 - Fixed unloading issues
+v1.2 - Fixed unloading issues
