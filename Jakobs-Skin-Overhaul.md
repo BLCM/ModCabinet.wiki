@@ -6,7 +6,7 @@
 v1.2
 
 ## Tags
-llJakobsSkinOverhaul
+JakobsSkinOverhaul
 
 # Description
 Jakobs Skin Overhaul is a mod intended to change or overhaul most Jakobs skins
