@@ -7,3 +7,7 @@
 
 * [[Yang|Yang]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
 
+* [[Yin|Yin]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
+
+
+
