@@ -10,12 +10,12 @@ Turns Sledge's Shotgun into a recreation of his weapon from Borderlands 1.
 
 Features;
 Increased base damage.
--1 projectile
-+15% multiplicative critical damage
-+10000% Burst Fire
-+100% Melee Damage (But 150% with the melee attachment)
-Decreased reload speed
-2-shot magazine regardless of variants; consumes one ammo per shot
+-1 projectile.
++15% multiplicative critical damage.
++10000% Burst Fire.
++100% Melee Damage (But 150% with the melee attachment).
+Decreased reload speed.
+2-shot magazine regardless of variants; consumes one ammo per shot.
 Always spawns with a Bayonet (but does not erase non-bayonet variants).
 Knockback returns!
 
