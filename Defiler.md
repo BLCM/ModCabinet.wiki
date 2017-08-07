@@ -13,7 +13,6 @@ Turns the Judge into the Pre-Sequel Cyber Eagle.
 Turns the Infection into the Borderlands 1 Defiler.
 
 Features;
-Contaminated enemies can pass DoTs onto nearby enemies.
 Projectiles no longer arc.
 Increased projectile speed.
 Increased Damage.
