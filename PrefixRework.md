@@ -1,4 +1,4 @@
-[[← Go back|Gaige]]
+[[← Go back|Accessories]]
 # DOWNLOAD
 [Prefix Rework](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Prefix%20Rework/PrefixReworkV2.txt) |
 ----|
