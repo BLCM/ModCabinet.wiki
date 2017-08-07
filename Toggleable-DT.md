@@ -2,6 +2,14 @@
 [Hotfix](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/soze/Experimental/Toggle%20Skills%20(hotfix)/ToggleGaige.txt) | [Normal](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/soze/Experimental/Toggle%20Skills%20(normal)/ToggleGaige.txt)
 ----|----
 
+[Preview of how it looks like](https://cdn.discordapp.com/attachments/294502426302742529/325006801428938762/Deathtrap.gif) |
+----|
+
 # Description
-All of the files with (normal) means you have to execute them every time you save & quit and it'll say the class is unrecognized if you execute it in the main menu, this is because the character isn't loaded in.
-(Hotfix does not have these issues, Hotfix works 100% but has a different installing method)
+ 
+This mod gives you the ability to recall Deathtrap once you press your Action Skill button. To **recall** Deathtrap you need to press your **Action Skill** button (or F, I haven't tested that.)
+
+# Credit
+
+Full Credit goes to [the_Nocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni).
+He found out how to make Deathtrap toggleable, and I just asked for the code.
