@@ -5,7 +5,6 @@
 * [[Cyber Eagle|Cyber Eagle]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Defiler|Defiler]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Discipline|Disicpline]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Discipline|Discipline]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Firehawk|Firehawk]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hard Reboot|Hard Reboot]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[H&K USP .45 ACP|H&K USP .45 ACP]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
