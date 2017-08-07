@@ -1,0 +1,16 @@
+# Screenshot
+
+![Cyber Eagle](http://i.imgur.com/DXJrvjM.jpg)
+
+# Download
+[Cyber Eagle](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Cybereagle.txt)|
+----|
+
+## Description
+Turns the Judge into the Pre-Sequel Cyber Eagle.
+
+## Notes
+While the mod is active, Shock versions of the gun will spawn, meaning that if you load a save file without the mod active, the gun will disappear.
+For compatibility's sake, non-elemental Cyber Eagles will not be deleted.
+
+
