@@ -11,10 +11,10 @@ A list of Class Mods for Zer0 the Assassin that have been created.
 ## Adjusted Class Mods
 A list of Class Mods for Zer0 the Assassin that have been modified in appearance, skills, effects, and/or manufacturer.
 
-[• Legendary COM Reskin](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) |
+[• Legendary COM Reskin](https://github.com/BLCM/ModCatalog/wiki/Legendary-COM-Reskin) |
 ----|
 
-[• Legendary Killer (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Ninja (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Sniper (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin)
+[• Legendary Killer (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Ninja (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Sniper (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin)
 ----|----|----
 
 [• ](Placeholder) |
