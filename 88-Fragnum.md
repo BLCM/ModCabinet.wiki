@@ -1,6 +1,6 @@
 # Screenshots
 88 Fragnum
-![88 Fragnum](http://imgur.com/dyBeKdv)
+![88 Fragnum](http://i.imgur.com/dyBeKdv.jpg)
 
 # Download
 [88 Fragnum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/88Fragnum.txt)|
