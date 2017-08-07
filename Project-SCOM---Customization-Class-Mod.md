@@ -8,11 +8,11 @@ _Created by Kazy (Sheep)_ / _Assistance fine-tuning portions of the code by shad
 # Download
 [Project SCOM - Customization Class Mod (COM) v1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/PROJECT_SCOM) |
 ----|
+
 ## Table of Contents
 [• Description](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#description) |
 ----|
 [• BUGs](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#bugs) |
-----|
 [• Trivia](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#trivia) |
 
 ***
