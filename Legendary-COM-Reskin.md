@@ -2,22 +2,22 @@ A mod that gives the Legendary Class Mods the original appearance of the Class M
 
 ## Table of Contents
 
-[• Legendary COM Reskin (Axton)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-axton) |
+[• Legendary COM Reskin (Axton)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-axton) |
 ----|
 
-[• Legendary COM Reskin (Gaige)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-gaige) |
+[• Legendary COM Reskin (Gaige)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-gaige) |
 ----|
 
-[• Legendary COM Reskin (Krieg)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-krieg) |
+[• Legendary COM Reskin (Krieg)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-krieg) |
 ----|
 
-[• Legendary COM Reskin (Maya)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-maya) |
+[• Legendary COM Reskin (Maya)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-maya) |
 ----|
 
-[• Legendary COM Reskin (Salvador)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-salvador) |
+[• Legendary COM Reskin (Salvador)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-salvador) |
 ----|
 
-[• Legendary COM Reskin (Zer0)](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#legendary-com-reskin-zer0) |
+[• Legendary COM Reskin (Zer0)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin#legendary-com-reskin-zer0) |
 ----|
 
 [• Downloads](https://github.com/bugworm/Categories/wiki/LegendaryCOMReskin#downloads) |
