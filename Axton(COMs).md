@@ -14,7 +14,8 @@ A list of Class Mods for Axton the Commando that have been modified in appearanc
 [• Legendary COM Reskin](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) |
 ----|
 
-> [• Legendary Engineer (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Pointman (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Ranger (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+[• Legendary Engineer (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Pointman (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Ranger (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+----|----|----
 
 [• ](Placeholder) |
 ----|
