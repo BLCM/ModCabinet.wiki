@@ -1,4 +1,4 @@
-![ProjectSCOM Image]()
+![ProjectSCOM Image](https://cdn.discordapp.com/attachments/294502426302742529/315991703293001728/skincom.gif)
 ### Do It Yourself Class Mod
 > Don't tell me something cannot be done.
 
@@ -9,11 +9,11 @@ _Created by Kazy (Sheep)_ / _Assistance fine-tuning portions of the code by shad
 [Project SCOM - Customization Class Mod (COM) v1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/PROJECT_SCOM) |
 ----|
 ## Table of Contents
-[• Description](https://github.com/BLCM/ModCabinet/wiki/Araignée#description) |
+[• Description](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#description) |
 ----|
-[• BUGs](https://github.com/BLCM/ModCabinet/wiki/Araignée#bugs) |
+[• BUGs](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#bugs) |
 ----|
-[• Trivia](https://github.com/BLCM/ModCabinet/wiki/Araignée#trivia) |
+[• Trivia](https://github.com/BLCM/ModCabinet/wiki/Project-SCOM---Customization-Class-Mod#trivia) |
 
 ***
 
