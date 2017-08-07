@@ -19,6 +19,6 @@ Increased Fire rate.
 Decreased Reload.
 Slightly reduced magazine size.
 Powerful status effects
-Very high elemental chance (although less than the Infection)
+Very high elemental chance (although less than the Infection).
 
 
