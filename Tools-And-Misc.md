@@ -1,3 +1,6 @@
 [[← Go back|Borderlands-2]]
 
-* [[BorderlandsPatcher|BorderlandsPatcher]] by [bugworm](https://github.com/bugworm)
+* [Behaviour Parser](https://github.com/adudney/BL2_Behavior) by [adudney](https://github.com/adudney)
+* [BorderlandsPatcher](https://github.com/bugworm/BorderlandsPatcher) by [bugworm](https://github.com/bugworm)
+* [Hotfix Converter](https://github.com/BLCM/BLCMods/wiki) and [Unconverter](https://github.com/adudney/BL2_Unconverter) by [adudney](https://github.com/adudney)
+* [UCP Filter Tool](https://www.youtube.com/watch?v=zJ4qI4U_lE0) by [LightChaosman](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LightChaosman)
