@@ -14,7 +14,8 @@ A list of Class Mods for Krieg the Psycho that have been modified in appearance,
 [• Legendary COM Reskin](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) |
 ----|
 
-> [• Legendary Reaper (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Sickle (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Torch (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+ [• Legendary Reaper (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Sickle (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Torch (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+----|----|----
 
 [• ](Placeholder) |
 ----|
