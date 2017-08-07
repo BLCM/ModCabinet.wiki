@@ -1,6 +1,6 @@
 [[← Go back|Home]]
 # Borderlands 
-* [[Community Patch| Community Patch]] By Tha Campin' Dutchman and team
+* [[Community Patch| Community Patch (BL1)]] By Tha Campin' Dutchman and team
 * [[Game Modes|Game-Modes(BL1)]]
 * [[Playable Characters|Playable Characters]]
 * [[Singular Gear|Singular Gear]]
