@@ -14,6 +14,7 @@ To use Community Patch you need to patch your borderlands2(presequel).exe (it wi
 ![screen](https://raw.githubusercontent.com/bugworm/BorderlandsPatcher/master/Screenshot.png)
 
 # Changelog
+#### v2.0
 * Renamed project from Borderlands2Patcher to BorderlandsPatcher
 * Added Pre-Sequel support
 * Deleted version checker
@@ -21,3 +22,6 @@ To use Community Patch you need to patch your borderlands2(presequel).exe (it wi
 * Changelog link was changed to BLCM github link
 
 Didn't tested old stuff much, but I'm sure I didn't broke anything. Enjoy!
+
+#### v1.0
+* Initial release
