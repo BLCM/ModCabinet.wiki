@@ -2,7 +2,8 @@
 ### Class Mod for Salvador the Gunzerker
 > 
 
- The Refractored Hoarder replaces the Hoarder Class Mod for Salvador the Gunkzerker.
+The Refractored Hoarder replaces the Hoarder Class Mod for Salvador the Gunkzerker.
+Created by MW2366
 # Download
 [Refractored Hoarder v1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/MW2366/Class%20Mods/RefactoredHoarder) |
 ----|
