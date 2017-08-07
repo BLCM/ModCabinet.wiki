@@ -13,7 +13,7 @@ Uses explosive lasers instead of regular rockets.
 Very high accuracy for a launcher.
 Can inflict critical hits.
 
-##Notes:
-Dave's is a hand-made replication of the Kaneda's Laser, while mine is basically a direct-port within limitations. Pick your poison (although Dave's will crash the game when used with the Violator mod.)
+## Notes
+Dave's version of Kaneda's Laser is a hand-made replication of the Kaneda's Laser, while mine is basically a direct-port within limitations. Pick your poison (although Dave's will crash the game when used with the Violator mod.)
 This version won't delete elemental versions of the Kaneda's Laser, but don't expect elemental versions to work 100% right (The laser will be the weapon's element, but will still have explosive splash).
 Modifies the unused Harpoon Gun firing mode for the vast majority of the behavior, as well as a slight amount of the Cobra's explosion. As long as there isn't a mod that modifies the Harpoon Gun, there should be no problems.
