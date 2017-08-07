@@ -7,9 +7,6 @@
 ----|
 
 ## Description
-Turns the Judge into the Pre-Sequel Cyber Eagle.
-
-## Features
 Turns the Infection into the Borderlands 1 Defiler.
 
 Features;
