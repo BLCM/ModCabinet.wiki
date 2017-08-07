@@ -1,0 +1,28 @@
+# Screenshot
+
+![Defiler](http://i.imgur.com/LEDsWG8.jpg)
+
+# Download
+[Defiler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/DefilerV3.txt)|
+----|
+
+## Description
+Turns the Judge into the Pre-Sequel Cyber Eagle.
+
+## Features
+Turns the Infection into the Borderlands 1 Defiler.
+
+Features;
+Contaminated enemies can pass DoTs onto nearby enemies.
+Projectiles no longer arc.
+Increased projectile speed.
+Increased Damage.
+Increased critical damage.
+Increased Accuracy
+Increased Fire rate.
+Decreased Reload.
+Slightly reduced magazine size.
+Powerful status effects
+Very high elemental chance (although less than the Infection)
+
+
