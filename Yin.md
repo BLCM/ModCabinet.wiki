@@ -3,16 +3,16 @@
 ----|
 
 ## Description
-    Made by Coleby
+Made by Coleby
 
-    Replaces the Lascaux
+Replaces the Lascaux
 
-    Slag/Explosive E-Tech Hybrid
+Slag/Explosive E-Tech Hybrid
 
-    Heals 2,5% of the damage dealt
+Heals 2,5% of the damage dealt
 
-    Moderate damage
+Moderate damage
 
-    High accuracy
+High accuracy
 
-    More useful when paired with the Yang, for the ultimate destruction (Yin - Slag + Explosive) + (Yang - Fire + Shock + Corrosive)
+More useful when paired with the [[Yang|Yang]], for the ultimate destruction (Yin - Slag + Explosive) + ([[Yang|Yang]] - Fire + Shock + Corrosive)
