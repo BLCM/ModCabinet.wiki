@@ -2,8 +2,7 @@
 [GaigeRework](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Skill%20Changes/GaigeReworkV1.1.txt) |
 ----|
 
-# Description  |
-----|
+# Description 
 
  Hello again! Pat here to tell you about the skill changes I've made.
  
