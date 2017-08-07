@@ -3,7 +3,7 @@
 ----|----
 
 ## Version
-2.0
+v2.0
 
 # Description
 Patcher for borderlands2.exe and borderlandspresequel.exe for ability to use community patch and other mods.
