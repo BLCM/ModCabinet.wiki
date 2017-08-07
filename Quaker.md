@@ -10,7 +10,7 @@ Turns the Roaster into the Quake Rocket Launcher (more or less).
 
 Features;
 Decent damage.
-Large projectile count, increased damage.
+Large projectile count, increased overall damage.
 Effective for both combat AND rocket jumping.
 
 ## Note
