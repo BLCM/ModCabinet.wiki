@@ -14,7 +14,8 @@ A list of Class Mods for Zer0 the Assassin that have been modified in appearance
 [• Legendary COM Reskin](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) |
 ----|
 
-> [• Legendary Killer (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Ninja (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Sniper (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin)
+[• Legendary Killer (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Ninja (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin) | [• Legendary Sniper (Reskin)](https://github.com/bugworm/Ninjaegories/wiki/Legendary-COM-Reskin)
+----|----|----
 
 [• ](Placeholder) |
 ----|
