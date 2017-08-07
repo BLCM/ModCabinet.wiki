@@ -1,6 +1,6 @@
 # Screenshot
 
-!{Luck Cannon](http://i.imgur.com/mVvekpi.jpg)
+![Luck Cannon](http://i.imgur.com/mVvekpi.jpg)
 
 # Download
 [Luck Cannon](https://githaub.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/LuckCannon.txt)|
