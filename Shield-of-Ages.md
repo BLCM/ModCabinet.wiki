@@ -1,5 +1,5 @@
 # Screenshot
-![Shield of Ages](http://i.imgur.com/0rOcjlf.jpg)
+![Shield of Ages](http://i.imgur.com/dyjmnBH.jpg)
 
 # Download
 [Shield of Ages](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ShieldofAgesv2.txt)|
