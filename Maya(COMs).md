@@ -14,7 +14,8 @@ A list of Class Mods for Maya the Siren that have been modified in appearance, s
 [• Legendary COM Reskin](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) |
 ----|
 
-> [• Legendary Binder (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Cat (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Nurse (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+[• Legendary Binder (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Cat (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Nurse (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+----|----|----
 
 [• ](Placeholder) |
 ----|
