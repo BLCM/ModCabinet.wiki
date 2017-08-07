@@ -21,6 +21,6 @@ Knockback returns!
 
 
 ## Notes
-If using S&S Forever, there is a compatibility version at the bottom. Activate this version after S&S Forever if you would rather use this weapon instead of the S&S "Perseids".
+If using S&S Forever, there is a compatibility version at the bottom of the file. Activate this version after S&S Forever if you would rather use this weapon instead of the S&S "Perseids".
 If using the Quadtastic mod, there is a compatibility fix for it located at the bottom.
 If using both S&S and Quadtastic, there is a combined fix at the bottom.
