@@ -3,4 +3,6 @@
 [DahlSkins](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Skin%20Change/Dahl%20Skins%20V2) |
 ----|
 # Preview
-(https://imgur.com/a/zofUd)
+# Screenshots
+[Album](https://imgur.com/a/zofUd)
+![](http://imgur.com/m2W617O)
