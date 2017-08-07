@@ -3,6 +3,8 @@
 > _Step into my parlor s'il vous plaît?_
 
  The Araignée replaces the Legendary Dahl Assault Rifle, the Veruc.
+
+_Created by Kazy (Sheep)_
 # Download
 [Araignée v1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Weapons/Custom/Araignee.txt) |
 ----|
