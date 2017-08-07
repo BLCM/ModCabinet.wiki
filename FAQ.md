@@ -10,17 +10,15 @@ Sure! Most of them already has some info(at the begining of the file or on autho
 ## How can I add my mods to this wiki and how I can format my mod page correctly?
 1. Go to [[Wiki|Home]] (well, you're already here actually)
 2. Search for a page in `Find page` field, maybe someone already added your mod. If not, goto 3
-3. Click `New Page`
+3. Go to category you want to add your mod(you can add them to several categories if you want), click `Edit` and add your mod with line:
 
-![new post](https://i.imgur.com/puvhVrB.png)
+`* [[Mod name|Page name]] by [author](link-to-authors-directory-in-BLCMods/BLCMods-repository)`
 
-4. Choose a name(name of your mod usually) and edit page. Here is [template](https://github.com/bugworm/Categories/wiki/TEMPLATE/_edit) (**DO NOT EDIT IT**, just copy stuff you need to your page) with examples and descriptions. You can also check any page formating by clicking `Edit`
-
-After creating a page you probably want to add it to category. You can add them to several categories if you want. To add your page, first of all, check the name of your page in adress bar. It's usually the same as you typed, but spaces replaced with `-`. Then go to category you want, click `Edit` and add it with line:
-
-`* [[Mod name|Page-name]] by [author](link-to-authors-directory-in-BLCMods/BLCMods-repository)`
+Here you can choose a name for your page (`Page name`). Usually it's the same as mod name.
 
 **IMPORTANT.** Place this line with alphabetical sort in mind, don't just add it to the end of the page.
+
+4. Save your edits and then go to your page. It will redirect you to creating page, so now you can format it. Here is [template](https://github.com/bugworm/Categories/wiki/TEMPLATE/_edit) (**DO NOT EDIT IT**, just copy stuff you need to your page) with examples and descriptions. You can also check any page formating by clicking `Edit`
 
 ## There are plenty of mistakes here/there.
 Editing mistakes will be appreciated. Just click `Edit` and fix them.
