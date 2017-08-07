@@ -1,5 +1,4 @@
 # Screenshot
-
 ![Violator](http://i.imgur.com/0rOcjlf.jpg)
 
 # Download
