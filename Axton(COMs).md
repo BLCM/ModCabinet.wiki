@@ -1,3 +1,5 @@
+
+
 [[← Go back|COMs]]
 # Description
 A collective list, containing new or adjusted Class Mods (COMS) for Axton the Commando.
@@ -11,10 +13,10 @@ A list of Class Mods for Axton the Commando that have been created.
 ## Adjusted Class Mods
 A list of Class Mods for Axton the Commando that have been modified in appearance, skills, effects, and/or manufacturer.
 
-[• Legendary COM Reskin](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) |
+[• Legendary COM Reskin](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) |
 ----|
 
-[• Legendary Engineer (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Pointman (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Ranger (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+[• Legendary Engineer (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Pointman (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Ranger (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin)
 ----|----|----
 
 [• ](Placeholder) |
