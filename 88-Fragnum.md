@@ -1,4 +1,4 @@
-# Screenshots
+# Screenshot
 
 ![88 Fragnum](http://i.imgur.com/dyBeKdv.jpg)
 
