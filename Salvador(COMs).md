@@ -11,10 +11,10 @@ A list of Class Mods for Salvador the Gunzerker that have been created.
 ## Adjusted Class Mods
 A list of Class Mods for Salvador the Gunzerker that have been modified in appearance, skills, effects, and/or manufacturer.
 
-[• Legendary COM Reskin](https://github.com/bugworm/Hoarderegories/wiki/Legendary-COM-Reskin) |
+[• Legendary COM Reskin](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) |
 ----|
 
-[• Legendary Gunzerker (Reskin)](https://github.com/bugworm/Hoarderegories/wiki/Legendary-COM-Reskin) | [• Legendary Hoarder (Reskin)](https://github.com/bugworm/Hoarderegories/wiki/Legendary-COM-Reskin) | [• Legendary Titan (Reskin)](https://github.com/bugworm/Hoarderegories/wiki/Legendary-COM-Reskin)
+[• Legendary Gunzerker (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Hoarder (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Titan (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin)
 ----|----|----
 
 [• Refractored Hoarder by MW2366](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/MW2366) |
