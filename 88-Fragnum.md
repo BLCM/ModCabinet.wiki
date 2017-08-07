@@ -1,5 +1,5 @@
 # Screenshots
-88 Fragnum
+
 ![88 Fragnum](http://i.imgur.com/dyBeKdv.jpg)
 
 # Download
