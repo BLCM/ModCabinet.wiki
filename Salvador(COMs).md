@@ -17,7 +17,7 @@ A list of Class Mods for Salvador the Gunzerker that have been modified in appea
 [• Legendary Gunzerker (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Hoarder (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin) | [• Legendary Titan (Reskin)](https://github.com/BLCM/ModCabinet/wiki/Legendary-COM-Reskin)
 ----|----|----
 
-[• Refractored Hoarder by MW2366](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/MW2366) |
+[• Refractored Hoarder](https://github.com/BLCM/ModCabinet/wiki/Refractored-Hoarder) |
 ----|
 
 [• ](Placeholder) |
