@@ -5,4 +5,4 @@
 # Preview
 # Screenshots
 [Album](https://imgur.com/a/zofUd)
-![](http://imgur.com/m2W617O)
+![](http://i.imgur.com/m2W617O.png)
