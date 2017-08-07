@@ -14,7 +14,8 @@ A list of Class Mods for Gaige the Mechromancer that have been modified in appea
 [• Legendary COM Reskin](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) |
 ----|
 
-> [• Legendary Anarchist (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Catalyst (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Roboteer (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+[• Legendary Anarchist (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Catalyst (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin) | [• Legendary Roboteer (Reskin)](https://github.com/bugworm/Categories/wiki/Legendary-COM-Reskin)
+----|----|----
 
 [• ](Placeholder) |
 ----|
