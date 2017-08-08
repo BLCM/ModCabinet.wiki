@@ -22,7 +22,7 @@ If using my Class Mods Redux pack, load them before this mod so this mod can ove
 ## COMs
 Salvador Coms
 
-Bandit Butcher (Lawful Good)
+# Bandit Butcher (Lawful Good)
 
 Stat 1 - Max Spread 
 
@@ -35,6 +35,7 @@ Skill 1 - 5 Shots or 6
 Skill 2 - All in the Reflexes
 
 Skill 3 - Filled to the Brim
+
 
 
 Dahl Heavy Trooper (Lawful Neutral)
@@ -52,6 +53,7 @@ Skill 2 - Lay Waste
 Skill 3 - Quick Draw
 
 
+
 Hyperion Warmonger (Lawful Evil)
 
 Stat 1 - Damage 
@@ -65,6 +67,7 @@ Skill 1 - Divergent Likeness
 Skill 2 - I'm Ready Already
 
 Skill 3 - Incite
+
 
 
 Jakobs Vaquero (Neutral Good)
@@ -82,6 +85,7 @@ Skill 2 - Money Shot
 Skill 3 - Yippee Ki Yay
 
 
+
 Maliwan Eraser (True Neutral)
 
 Stat 1 - Fire Rate 
@@ -95,6 +99,7 @@ Skill 1 - 5 Shots or 6
 Skill 2 - Asbestos
 
 Skill 3 - Incite
+
 
 
 Tediore Roughhouser (Neutral Evil)
@@ -112,6 +117,7 @@ Skill 2 - Incite
 Skill 3 - Lock and Loaded
 
 
+
 Torgue Badass (Chaotic Good)
 
 Stat 1 - Max Spread 
@@ -125,6 +131,7 @@ Skill 1 - 5 Shots or 6
 Skill 2 - Keep It Piping Hot
 
 Skill 3 - Out of Bubblegum
+
 
 
 Vladof Skirmisher (Chaotic Neutral)
@@ -154,6 +161,7 @@ Stat 3 - Double-Shot Chance (25%)
 Skill 1 - Onslaught
 Skill 2 - Overload
 Skill 3 - Ready
+
 
 Dahl Marine (Lawful Neutral)
 ------
