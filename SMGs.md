@@ -1,8 +1,10 @@
 [[← Go back|Gear]]
 
-
+* [[Destroyer|Destroyer]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Elysium|Elysium]] By [CMD_Obvious](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/CMD_Obvious)
+* [[Fast Talker|Fast Talker]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Lightning Bolt V1|Lightning Bolt V1]] By [Blockier](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Blockier)
+* [[Thunderfire|Thunderfire]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Yang|Yang]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
 * [[Yin|Yin]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
 
