@@ -1,0 +1,66 @@
+# Screenshot
+E-Tech Pistols
+![JakobsSpiker](http://i.imgur.com/dq51wGB.jpg)
+![TorgueDart](http://i.imgur.com/ZKs0gNJ.jpg)
+
+Blasters
+![JakobsBlaster](http://i.imgur.com/Ubolnj9.jpg)
+![TorgueBlaster](http://i.imgur.com/9eWTDNa.jpg)
+
+Splatguns
+![JakobsSplatgun](http://i.imgur.com/C7zjIdJ.jpg)
+![TorgueSplatgun](http://i.imgur.com/Zna8Gms.jpg)
+
+Railgun
+![Railgun](http://i.imgur.com/MvE9Z1r.jpg)
+
+E-Tech Launcher
+![Launcher](http://i.imgur.com/r5mgnPv.jpg)
+
+
+# Download
+[Jakobs & Torgue E-Tech Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Jakobs%26TorgueEtechs.txt)|
+----|
+
+## Description
+Enables Jakobs and Torgue Weapons to spawn with E-Tech variants.
+
+## Notes
+If using the Splitters mod, activate this mod before Splitters.
+The game will delete the weapons if you do not run the mod before loading a save file.
+Due to Darts/Spikers/Splat Guns using exclusively splash damage, the Jakobs variants of those will deal explosive damage.
+Due to Blasters not having splash damage, Torgue Blasters have had their ammo consumption reduced to one to compensate.
+These E-Techs operate in the same way Hyperion E-Tech Pistols can; they spawn on typical purple variants of the weapon, meaning Gemstone variants are possible (exclduing launchers of course).
+Also probably enables Jakobs Pepperboxes to spawn as a side-effect.
+
+## Gibbed Codes for the weapons.
+Jakobs Dart - BL2(hwAAAAA9bgCHRwRABgGFssOAhaEOAwLG/////xgw/v+3w5CB4RDj)
+
+Jakobs Spiker - BL2(hwAAAADe/ACHRwRABgGFssOAhZEOAwLG/////xgw/v+3w5CB0RDj)
+
+Jakobs Splat Gun - BL2(hwAAAABgPAAAqIJABgGFmkI5gzINRQEKG5T//wxQ/v+fQkGC4gvl)
+
+Jakobs Rail Gun - BL2(hwAAAABCuACEyIJBBgGFgoJhAKMJ5gXMBJj//15g/v+HgoEDIwvm)
+
+Torgue Dart - BL2(hwAAAACxagCFBwRACAGF2sOAhaEOIwLG/////yEw/v/fw7iB4RDj)
+
+Torgue Spiker - BL2(hwAAAABS+ACFBwRACAGF2sOAhZEOIwLG/////yEw/v/fw7iB0RDj)
+
+Torgue Splatter - BL2(hwAAAAA+qwAEiIJACAGFqkI5gzINRQEKG5T//xpQ/v+vQpGBwgvl)
+
+Torgue E-Tech Launcher - BL2(hwAAAABnrABBh4I/CAGFbqIYQ/GLggDFGgoIFBoo/v9zophBUYfi)
+
+## Gibbed Codes for Gemstone versions of the weapons.
+Jakobs Dart - BL2(hwAAAABxugmHhwEMBwGFssOAhaEOIwLG/////xgw/v+DINxA6BDj)
+
+Jakobs Spiker - BL2(hwAAAACSKAmHhwEMBwGFssOAhZEOIwLG/////xgw/v+DINxA2BDj)
+
+Jakobs Splat Gun - BL2(hwAAAAD7IgkA6AAMBwGFmkI5gzINRQEKG5T//wxQ/v97INxA6Avl)
+
+Jakobs Rail Gun - BL2(hwAAAAD6DQmE6AMMBwGFgoJhAKMJ5gXMBJj//15g/v/fINxAKAvm)
+
+Torgue Dart - BL2(hwAAAADqigmFZwEMCQGF2sOAhaEOIwLG/////yEw/v+HIORA6BDj)
+
+Torgue Spiker - BL2(hwAAAAAJGAmFZwEMCQGF2sOAhZEOIwLG/////yEw/v+HIORA2BDj)
+
+Torgue Splatter - BL2(hwAAAAA+qwAEiIJACAGFqkI5gzINRQEKG5T//xpQ/v+vQpGBwgvl)
