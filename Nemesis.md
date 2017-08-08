@@ -2,7 +2,7 @@
 ![Nemesis](http://i.imgur.com/guNQ6m3.jpg)
 
 # Download
-[Luck Cannon](https://githaub.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NemesisV2.txt)|
+[Luck Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NemesisV2.txt)|
 ----|
 
 ## Description
