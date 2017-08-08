@@ -2,7 +2,7 @@
 ![Friendly Fire](http://i.imgur.com/UfyNNgZ.jpg)
 
 # Download
-[Friendly Fire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FriendlyFirev2.txt)|
+[Friendly Fire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FriendlyFireV2.txt)|
 ----|
 
 ## Description
