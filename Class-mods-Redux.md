@@ -17,5 +17,3 @@ If using Sir Umnei's various class mods, load them after this one for them to Si
 If using my Allegiance COMs, load them after this mod to have to overwrite the changes to most Tiny Tina COMs.
 
 Credit and thanks to Sir Umnei for fixing the UI issues.
-
-    If a class mod replaces skills, I have given the variant of that class mod a new prefix to match it. Said prefixes are listed at the end of each of the upcoming, respective lines.
