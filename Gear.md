@@ -1,6 +1,6 @@
 [[← Go back|Borderlands-2]]
 
-* [[Accessories|Accessories]]
+* [[Accessories and Parts|Accessories and Parts]]
 * [[Assault Rifles|Assault-Rifles]]
 * [[COMs|COMs]]
 * [[Gear Packs|Gear-Packs]]
