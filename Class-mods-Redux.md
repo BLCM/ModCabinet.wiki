@@ -1,6 +1,6 @@
 # Screenshot
 Example of a COM;
-![COM](http://i.imgur.com/Ynqfqde.jpg)
+![COM](http://i.imgur.com/1LmO01d.jpg)
 
 Gallery of COMs;
 http://imgur.com/a/gtdyz
