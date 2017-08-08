@@ -13,7 +13,7 @@ Bandit Splitter
 ## Description
 Re-imagines Splat Guns into Splitters from Pre-Sequel, and then turned up a level. Also turns the Slow Hand and Retcher into Splitters.
 
-    Splitters are not quite the same as they were in Pre-Sequel; they have quite a few more projectiles than before, as well as only cost one ammo per shot. Stats should be similar otherwise.
+Splitters are not quite the same as they were in Pre-Sequel; they have quite a few more projectiles than before, as well as only cost one ammo per shot. Stats should be similar otherwise.
 
 ## Notes
 If using the Jakobs & Torgue E-techs mod, activate this file after it.
