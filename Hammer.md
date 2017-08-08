@@ -2,7 +2,7 @@
 ![Hammer](http://i.imgur.com/aUOORZ0.jpg)
 
 # Download
-[Hammer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Hammerv2.txt)|
+[Hammer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HammerV2.txt)|
 ----|
 
 ## Description
