@@ -44,13 +44,13 @@ Dahlminator;
 Burst-fires five shots instead of three.
 Increased charged shot damage.
 
-Logan's Gun
+Logan's Gun;
 Increased Projectile Speed.
 Increased Fire Rate.
 Increased Movement Speed while aiming down sights.
 Decreased delay between charged shots.
 
-Wanderlust
+Wanderlust;
 Charged Shot has significantly less delay.
 Slightly increased Damage.
 Charged shots cost one less ammo.
