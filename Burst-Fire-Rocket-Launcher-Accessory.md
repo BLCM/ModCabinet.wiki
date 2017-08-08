@@ -10,4 +10,4 @@ Replaces the accuracy accessory of Rocket Launchers. Changes it to give rocket l
 Comes with custom prefixes: Maliwan = Resurging, Tediore = Repeating, Torgue = Triple Entendre, Bandit = bang bang, Vladof = Troynoy.
 
 ## Note
-Atlas Reborn also has an optional prefix located at the bottom. Activate this file after Atlas Reborn to enable the prefix properly.
+Atlas Reborn also has an optional prefix located at the bottom of the file. Activate this file after Atlas Reborn to enable the prefix properly.
