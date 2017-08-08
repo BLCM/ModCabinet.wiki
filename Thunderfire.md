@@ -1,0 +1,19 @@
+# Screenshot
+![Thunderfire](http://i.imgur.com/RCxocv0.jpg)
+
+# Download
+[Thunderfire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ThunderfireV5.txt)|
+----|
+
+## Description
+Turns the Hellfire into a recreation of the Pre-Sequel Thunderfire.
+
+Features;
+Slightly decreased damage.
+Decreased fire rate.
+Low projectile spread.
+Heavily increased projectile speed.
+Projectile visually looks like a railgun beam.
+Dual element - Shock projectile, fire splash.
+Large splash radius.
+Significantly increased splash damage.
