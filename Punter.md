@@ -2,7 +2,7 @@
 ![Punter](http://i.imgur.com/CyxHUGT.jpg)
 
 # Download
-[Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Punterv3.txt)|
+[Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/PunterV3.txt)|
 ----|
 
 ## Description
