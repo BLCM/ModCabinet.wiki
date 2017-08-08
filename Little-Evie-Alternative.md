@@ -6,4 +6,4 @@
 ----|
 
 ## Description
-Change's the Little Evi's visuals to be less pink.
+Changes the Little Evie's visuals to be less pink.
