@@ -2,7 +2,7 @@
 ![Fusillade](http://i.imgur.com/LHnWKw6.jpg)
 
 # Download
-[Fusillade](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Fusilladev2.txt)|
+[Fusillade](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FusilladeV2.txt)|
 ----|
 
 ## Description
