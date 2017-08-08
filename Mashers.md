@@ -1,3 +1,13 @@
+# Screenshot
+A typical masher.
+![Masher](http://i.imgur.com/abUotJk.jpg)
+A Torgue masher.
+![Torgue](http://i.imgur.com/F7K09VL.jpg)
+A Maliwan masher.
+![Maliwan](http://i.imgur.com/2Rn8OqC.jpg)
+A Hyperion masher.
+![Hyperion](http://i.imgur.com/y0OOE5c.jpg)
+
 # Download
 [Mashers](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/MashersV3.txt) |
 ----|
@@ -21,7 +31,8 @@ Unkempt Harold Mashers only have 5 projectiles instead of 7 to keep the damage r
 
 Comes with custom prefixes: Jakobs = Mashin', Hyperion = Teamplay, Torgue = Septuple Penetrating, Bandit = buncha, Maliwan = Septenary, Dahl = Multitude, Tediore = Seven for One, Vladof = Bolshevik.
 
-NOTE: If using the 88 Fragnum replacer for the Unkempt Harold, there is a patch for it down below to make it function correctly as a Masher.
+## Note
+If using the 88 Fragnum replacer for the Unkempt Harold, there is a patch for it down below to make it function correctly as a Masher.
 
 If using the Community Patch, there is a fix for the Wanderlust to make it mash properly. Located at the bottom.
 
