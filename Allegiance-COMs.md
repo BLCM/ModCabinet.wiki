@@ -23,78 +23,126 @@ If using my Class Mods Redux pack, load them before this mod so this mod can ove
 Salvador Coms
 
 Bandit Butcher (Lawful Good)
-------
+
 Stat 1 - Max Spread 
+
 Stat 2 - Recoil Reduction 
+
 Stat 3 - Double-Shot Chance 
+
 Skill 1 - 5 Shots or 6
+
 Skill 2 - All in the Reflexes
+
 Skill 3 - Filled to the Brim
 
+
 Dahl Heavy Trooper (Lawful Neutral)
-------
+
 Stat 1 - Damage 
+
 Stat 2 - Burst-count 
+
 Stat 3 - 50% increased burst-fire count
+
 Skill 1 - I'm the Juggarnaut
+
 Skill 2 - Lay Waste
+
 Skill 3 - Quick Draw
 
+
 Hyperion Warmonger (Lawful Evil)
-------
+
 Stat 1 - Damage 
+
 Stat 2 - Accuracy Recovery 
+
 Stat 3 - Recoil Reduction 
+
 Skill 1 - Divergent Likeness
+
 Skill 2 - I'm Ready Already
+
 Skill 3 - Incite
+
 
 Jakobs Vaquero (Neutral Good)
-------
+
 Stat 1 - Max Spread
+
 Stat 2 - Reload Speed 
+
 Stat 3 - Shield Penetration Chance (35%, Unlisted)
+
 Skill 1 - I'm Your Huckleberry
+
 Skill 2 - Money Shot
+
 Skill 3 - Yippee Ki Yay
 
+
 Maliwan Eraser (True Neutral)
-------
+
 Stat 1 - Fire Rate 
+
 Stat 2 - Status Damage 
+
 Stat 3 - Status Chance
+
 Skill 1 - 5 Shots or 6
+
 Skill 2 - Asbestos
+
 Skill 3 - Incite
 
+
 Tediore Roughhouser (Neutral Evil)
-------
+
 Stat 1 - Fire Rate 
+
 Stat 2 - Critical Damage 
+
 Stat 3 - Reload Speed 
+
 Skill 1 - All in the Reflexes
+
 Skill 2 - Incite
+
 Skill 3 - Lock and Loaded
 
+
 Torgue Badass (Chaotic Good)
-------
+
 Stat 1 - Max Spread 
+
 Stat 2 - Recoil 
+
 Stat 3 - Explosive Damage 
+
 Skill 1 - 5 Shots or 6
+
 Skill 2 - Keep It Piping Hot
+
 Skill 3 - Out of Bubblegum
+
 
 Vladof Skirmisher (Chaotic Neutral)
-------
+
 Stat 1 - Reload Speed 
+
 Stat 2 - Magazine Size 
+
 Stat 3 - Ammo Regeneration
+
 Skill 1 - Lay Waste
+
 Skill 2 - Locked and Loaded
+
 Skill 3 - Out of Bubblegum
 
-==========
+
+
 Axton Coms
 
 
