@@ -1,4 +1,4 @@
-# Screenshots
+# Screenshot
 Example of a COM;
 ![COM](http://i.imgur.com/Ynqfqde.jpg)
 
