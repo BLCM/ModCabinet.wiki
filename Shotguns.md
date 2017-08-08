@@ -6,6 +6,7 @@
 * [[Company Man|Company Man]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Elemental Hearbreakers|Elemental-Heartbreakers]] by [BatManisgood](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/BatManisgood)
 * [[Friendly Fire|Friendly Fire]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Laser Disker|Laser Disker]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hal|Hal]] by [[00Schmidt|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/00Schmidt]]
 * [[Hammer|Hammer]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Moonface|Moonface]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
