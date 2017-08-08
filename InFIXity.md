@@ -2,7 +2,7 @@
 ![Infixity](http://i.imgur.com/RQXiiep.jpg)
 
 # Download
-[Infixity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Infixity.txt)|
+[Infixity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/InFIXity.txt)|
 ----|
 
 ## Description
