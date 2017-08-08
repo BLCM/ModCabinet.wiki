@@ -1,10 +1,3 @@
-# DOWNLOAD
-[Atlas Reborn](https://raw.githubusercontent.com/bugworm/BLCMods/master/Borderlands%202%20mods/Aaron0000/Atlas%20Reborn/AtlasRebornV2.txt) |
-----|
-
-# Description
-Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
-
 # Screenshots
 Common weapon
 ![Common weapon](https://i.imgur.com/UxAJ9m5.jpg)
@@ -16,8 +9,15 @@ Very rare weapon
 ![Very rare weapon](https://i.imgur.com/yndfCCJ.jpg)
 Gemstone weapon
 ![Gemstone weapon](https://i.imgur.com/vmaaXtZ.jpg)
-![Shield of Heracles](https://i.imgur.com/GUFw2g4.jpg)
-![Erinyes](https://i.imgur.com/bZOeMq3.jpg)
+
+More items - http://imgur.com/a/G7AlR
+
+# DOWNLOAD
+[Atlas Reborn](https://raw.githubusercontent.com/bugworm/BLCMods/master/Borderlands%202%20mods/Aaron0000/Atlas%20Reborn/AtlasRebornV2.txt) |
+----|
+
+# Description
+Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
 
 # List of changes
 All Vladof items (excluding class mods and some unique/seraph items) have been reskinned and renamed. This includes gemstone skins (now Orichalcum) and prefixes. Names are based off of Greek weapons and prefixes are based off of "superiority" as well as a few BL1 prefixes (List of Prefixes and Titles can be found below).
@@ -178,5 +178,4 @@ Gave Kitten a new, tighter spread and reduced the damage slightly to compensate.
 ### Hail
 Cut the arc of Hail in half.
 
-...I'm tired of copying info from this mod, lol
 
