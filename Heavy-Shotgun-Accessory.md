@@ -16,10 +16,10 @@ Increases reload time.
 Adds knockback.
 
 Prefixes:
-Bandit - stronk.
-Hyperion - Persuasive.
-Jakobs - Buckin'.
-Tediore - Industrial.
+Bandit - stronk,
+Hyperion - Persuasive,
+Jakobs - Buckin',
+Tediore - Industrial,
 Torgue - Girthy.
 
 ## Notes
