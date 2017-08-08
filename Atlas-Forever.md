@@ -171,7 +171,7 @@ Storm Front -> Steropes
 
 Pandemic -> Python
 
-## Ajustments
+## Adjustments
 ### Kitten
 Gave Kitten a new, tighter spread and reduced the damage slightly to compensate.
 
