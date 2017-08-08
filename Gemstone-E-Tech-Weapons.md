@@ -1,4 +1,4 @@
-# Screenshot
+# Screenshots
 Aquamarine Dart
 ![Gemstone E-Tech Pistol](http://i.imgur.com/wSEs7ma.jpg)
 Emerald Blaster
