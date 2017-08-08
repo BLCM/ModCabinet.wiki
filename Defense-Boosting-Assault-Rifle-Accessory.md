@@ -1,0 +1,14 @@
+# Screenshot
+![ToughARs](http://i.imgur.com/5ojCmk1.jpg)
+
+# Download
+[Tough ARs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ToughARs.txt)|
+----|
+
+## Description
+Replaces the foregrip accessory of Assault Rifles. Changes it to boost damage resistance instead of recoil reduction.
+
+Comes with custom prefixes: Jakobs = Hearty, Dahl = Hardened, Torgue = Meaty, Bandit = tuf stuf, Vladof = Resilient.
+
+## Note
+Atlas Reborn also has an optional prefix located at the bottom of the file. Activate this file after Atlas Reborn to enable the prefix properly.
