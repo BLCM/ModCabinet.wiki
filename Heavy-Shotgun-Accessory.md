@@ -16,11 +16,11 @@ Increases reload time.
 Adds knockback.
 
 Prefixes:
-Bandit - stronk
-Hyperion - Persuasive
-Jakobs - Buckin'
-Tediore - Industrial
-Torgue - Girthy
+Bandit - stronk.
+Hyperion - Persuasive.
+Jakobs - Buckin'.
+Tediore - Industrial.
+Torgue - Girthy.
 
 ## Notes
 Due to how the Carnage works, I'd have to add knockback to the projectile itself. Thus, the Carnage is unaffected and unmodified.
