@@ -1,3 +1,17 @@
+# Screenshots
+Common weapon
+![Common weapon](http://i.imgur.com/eTgCKNf.jpg)
+Uncommon weapon
+![Uncommon weapon](http://i.imgur.com/w0sUSyX.jpg)
+Rare weapon
+![Rare weapon](http://i.imgur.com/ajkLLhG.jpg)
+Very rare weapon
+![Very rare weapon](http://i.imgur.com/1mUdLYC.jpg)
+Gemstone weapon
+![Gemstone weapon](http://i.imgur.com/tAinuAw.jpg)
+
+More items - http://imgur.com/a/AfYpm
+
 # Download
 [S&S Forever](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/S%26SForeverV8.txt) |
 ----|
