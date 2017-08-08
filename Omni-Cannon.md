@@ -2,7 +2,7 @@
 ![Omni-Cannon](http://i.imgur.com/mlTS40j.jpg)
 
 # Download
-[Omni-Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Omni-Cannon.txt)|
+[Omni-Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/OmniCannon.txt)|
 ----|
 
 ## Description
