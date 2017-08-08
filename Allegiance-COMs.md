@@ -20,8 +20,7 @@ If using Sir Umnei's various class mods, load them after this one for them to Si
 If using my Class Mods Redux pack, load them before this mod so this mod can overwrite the changes made by Class Mods Redux.
 
 ## COMs
-SALVADOR COMS
-
+Salvador Coms
 
 Bandit Butcher (Lawful Good)
 ------
@@ -96,7 +95,7 @@ Skill 2 - Locked and Loaded
 Skill 3 - Out of Bubblegum
 
 ==========
-AXTON COMS
+Axton Coms
 
 
 Bandit Rebel (Lawful Good)
@@ -172,7 +171,7 @@ Skill 2 - Ranger
 Skill 3 - Quick Charge
 
 ==========
-ZER0 COMS
+Zer0 Coms
 
 
 Bandit Scourge (Lawful Good)
@@ -249,7 +248,7 @@ Skill 2 - Grim
 Skill 3 - Tw0 Fang
 
 ==========
-MAYA COMS
+Maya Coms
 
 
 Bandit Temptress (Lawful Good)
@@ -324,8 +323,8 @@ Skill 1 - Foresight
 Skill 2 - Immolate
 Skill 3 - Wreck
 
-==========
-GAIGE COMS
+
+Gaige Coms
 
 
 Bandit Tramp (Lawful Good)
@@ -400,8 +399,8 @@ Skill 1 - Cooking Up Trouble
 Skill 2 - The Better Half
 Skill 3 - Typecast Iconoclast
 
-==========
-KRIEG COMS
+
+Krieg Coms
 
 
 Bandit Boss (Lawful Good)
