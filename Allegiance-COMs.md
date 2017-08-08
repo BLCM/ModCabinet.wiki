@@ -22,7 +22,7 @@ If using my Class Mods Redux pack, load them before this mod so this mod can ove
 ## COMs
 Salvador Coms
 
-# Bandit Butcher (Lawful Good)
+### Bandit Butcher (Lawful Good)
 
 Stat 1 - Max Spread 
 
