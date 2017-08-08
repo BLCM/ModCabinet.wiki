@@ -1,4 +1,5 @@
 [← Go back](https://github.com/BLCM/ModCabinet/wiki/Gear)
+* [[Ammunition Regenerating Sniper Rifle Accessory|Ammunition Regenerating Sniper Rifle Accessory]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Burst-Fire Rocket Launcher Accessory|Burst-Fire Rocket Launcher Accessory]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Defense-Boosting Assault Rifle Accessory|Defense-Boosting Assault Rifle Accessory]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Double Anarchy|Double Anarchy]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
