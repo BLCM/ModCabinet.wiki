@@ -6,12 +6,7 @@
 ----|
 
 ## Description
-Turns the Longbow into the Omnicannon from Pre-Sequel.
-
-Features;
-Deals bonus explosive damage.
-Very low initial scope sway for a Hyperion rifle. 
-Reduced damage and magazine size...not. Increased damage instead.
+Turns the Longbow into the Omnicannon from Pre-Sequel. Also increased the base damage.
 
 ## Notes
 This mod makes it so that the Longbow can spawn with scopes. If you start a game with a Longbow that has a sight without having this mod active, return the sight back to the Longbow sight with Gibbed, or prepare to have your weapon deleted.
