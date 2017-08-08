@@ -2,7 +2,7 @@
 ![Boomacorn](http://i.imgur.com/5Wnpf0p.jpg)
 
 # Download
-[Boomacorn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Boomacornv2.txt)|
+[Boomacorn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BoomacornV2.txt)|
 ----|
 
 ## Description
