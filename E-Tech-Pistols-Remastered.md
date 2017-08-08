@@ -11,7 +11,6 @@ A Vladof Plasma Pistol.
 ## Description
 Overhauls the Darts into a more useful form, and replaces Spikers with a new type of weapon (Plasma Pistol). Also turns the Logan's Gun and Dahlminator into plasma pistols, and the Wanderlust into a hybrid of spiker and plasma pistol.
 
-#<Extended Description>
 
 PLASMA PISTOLS;
 Fires a Plasma projectile.
