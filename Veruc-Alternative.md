@@ -1,0 +1,9 @@
+# Screenshot
+![Veruc](http://i.imgur.com/eg62JR4.jpg)
+
+# Download
+[VerucAlternative](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/VerucAlternative.txt)|
+----|
+
+## Description
+Gives the Veruc a less purple skin, and gives it some proper Dahl camoflage.
