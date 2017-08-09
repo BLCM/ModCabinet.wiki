@@ -13,3 +13,8 @@ This mod gives you the ability to recall Deathtrap once you press your Action Sk
 
 Full Credit goes to [the_Nocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni).
 He found out how to make Deathtrap toggleable, and I just asked for the code.
+
+# Difference of Hotfix & Normal Files
+
+Normal files are really iffy, I included it but I should remove it.
+Please install the hotfix version, I recommend LightChaosman's Filter Tool, this makes your life a ton easier.
