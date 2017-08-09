@@ -18,3 +18,5 @@ He found out how to make Deathtrap toggleable, and I just asked for the code.
 
 Normal files are really iffy, I included it but I should remove it.
 Please install the hotfix version, I recommend LightChaosman's Filter Tool, this makes your life a ton easier.
+
+[Click here for the FilterTool video.](https://www.youtube.com/watch?v=zJ4qI4U_lE0)
