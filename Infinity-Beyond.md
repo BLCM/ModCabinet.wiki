@@ -1,6 +1,7 @@
-# Screenshot
+# Screenshots
 
-![Hard Reboot](http://i.imgur.com/2Hzg9gI.jpg)
+![Infinity](http://i.imgur.com/2Hzg9gI.jpg)
+![Comparison](http://i.imgur.com/PPUa5VK.jpg)
 
 # Download
 [Infinity Beyond](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/InfinityBeyond.txt)|
