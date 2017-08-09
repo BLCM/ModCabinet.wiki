@@ -2,7 +2,7 @@
 
 # Download
 
-[Mod Name](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/empireScum/SingularityUnforeseen.txt) |
+[Singularity Unf0reseen](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/empireScum/SingularityUnforeseen.txt) |
 ----|
 
 # Description
