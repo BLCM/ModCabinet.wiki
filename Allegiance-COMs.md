@@ -204,11 +204,11 @@ Stat 2 - Reload Speed
 
 Stat 3 - Shield Penetration Chance (35%, Unlisted)
 
-Skill 1 - Duty Calls
+Skill 1 - Able
 
-Skill 2 - Impact
+Skill 2 - Crisis Management
 
-Skill 3 - Crisis Management
+Skill 3 - Duty Calls
 
 ### Maliwan Terminator (True Neutral)
 
