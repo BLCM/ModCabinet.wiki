@@ -208,7 +208,7 @@ Skill 1 - Duty Calls
 
 Skill 2 - Impact
 
-Skill 3 - Ranger
+Skill 3 - Crisis Management
 
 ### Maliwan Terminator (True Neutral)
 
