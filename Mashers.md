@@ -41,3 +41,5 @@ If using the Revolvers patch, there is a fix for Maggie to make it mash properly
 If using the Violator replacer for the Pocket Rocket, there is a patch for it down below to make it function correctly as a Masher.
 
 If using Atlas Reborn, be sure to re-activate the Infinity masher fix line. That, or activate mashers after Atlas Reborn.
+
+If using the Infinity Beyond mod, there is a fix for the Infinity masher accessory located at the bottom of the file.
