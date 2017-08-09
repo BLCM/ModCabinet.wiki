@@ -10,6 +10,7 @@
 * [[H&K USP .45 ACP|H&K USP .45 ACP]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
 * [[Honest Fibbers|Honest Fibbers]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[InFIXity|InFIXity]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Infinity Beyond|Infinity Beyond]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Luck Cannon|Luck Cannon]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Nemesis|Nemesis]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Pepperbox|Pepperbox]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
