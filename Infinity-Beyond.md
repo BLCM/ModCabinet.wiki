@@ -19,4 +19,4 @@ DVA Infinity Accessory behaves like normal Double accessory now.
 
 ## Note
 A fix for the masher version of this Infinity is included at the bottom of the Masher mod file, enable it there.
-Overrides changes made by InFIXity. This is intentional.
+This mod (Infinity Beyond) also overrides changes made by InFIXity, this is intentional.
