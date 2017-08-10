@@ -1,5 +1,7 @@
 [[← Go back|Borderlands-2]]
 
+* [[Butt Stallion|Butt Stallion]] by [empireScum](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/empireScum)
+
 * [[DeputyBadgeDrop|DeputyBadgeDrop]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 
 * [[DoubleUVHMxp|DoubleUvhmxpByAxxroyTovu]] By [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]
