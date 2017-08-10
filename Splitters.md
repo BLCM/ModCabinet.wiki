@@ -17,5 +17,5 @@ Splitters are not quite the same as they were in Pre-Sequel; they have quite a f
 
 ## Notes
 If using the Jakobs & Torgue E-techs mod, activate this file after it.
-S&S Forever and Old Hyperion patches are at the bottom. Activate this file after those files.
+S&S Forever/S&S Lite and Old Hyperion patches are at the bottom. Activate this file after those files.
 Credits to Exotek for showing me how to change the crosshair back to default crosshairs.
