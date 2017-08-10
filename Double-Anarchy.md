@@ -1,4 +1,4 @@
-# Screenshot
+# Screenshots
 A Dahl SMG with an Anarchy barrel.
 ![DahlBarrel](http://i.imgur.com/W9iGnx7.jpg)
 A Hyperion SMG with a Double accessory.
@@ -17,4 +17,4 @@ Together they form Double Anarchies.
 Prefixes changed to match Pistol double accesory prefix.
 
 ## Note
-S&S Forever v8, Old Hyperion, and S&S/Old Compatibility fixes at the bottom of the file.
+S&S Forever v8/S&S Lite, Old Hyperion, and S&S/Old Compatibility fixes at the bottom of the file.
