@@ -23,6 +23,6 @@ Paintjob reminiscent of scribbles inside of an asylum room.
 
 ## Notes
 If using S&S Forever, activate this file after S&S Forever if you want to use this weapon instead of the S&S "Serpens".
-If using S&S Lite, simply activate this file after S&S Lite if you want to use this instead of the Serpens.
+If using S&S Lite, simply activate this file (without using the S&S Forever fix) after S&S Lite if you want to use this instead of the Serpens.
 There is an option to enable the Bane's SFX on the Madhous! at the bottom of the file.
 
