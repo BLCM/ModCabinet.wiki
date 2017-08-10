@@ -9,4 +9,5 @@
 * [[Quadtastic|Quadtastic]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Tediore REGENdaries|Tediore REGENdaries]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[S&S Forever|S&S-Forever]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[S&S Lite|S&S-Lite]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[UtilityPack|UtilityPack]] by [AxxroyToVu](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu)
