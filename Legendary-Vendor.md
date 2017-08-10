@@ -1,5 +1,5 @@
 # Download
-[[Legendary Vendor|https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/empireScum/SingularityUnforeseen.txt]] |
+[[Legendary Vendor|https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/empireScum/LegVendor.txt]] |
 ----|
 
 # Description
