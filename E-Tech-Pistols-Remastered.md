@@ -57,5 +57,5 @@ Charged shots cost one less ammo.
 
 ## Notes
 Technically, the "Charged" shots are (up-to) seven projectiles simply fired so fast, that they register as one projectile upon hitting something (kinda like shotguns.) Therefore, if you happen to see a spray of projectiles when using less accurate versions of the weapon or Anarchy, don't be surprised.
-If using S&S Forever, Old Hyperion, Atlas, or any combo of them, there are compatibility patches for each at the bottom.
+If using S&S Forever/Lite, Old Hyperion, Atlas, or any combo of them, there are compatibility patches for each at the bottom.
 
