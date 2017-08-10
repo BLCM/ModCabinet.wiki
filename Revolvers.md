@@ -23,4 +23,6 @@ If using the Luck Cannon, there is a fix for it at the bottom of the file.
 If using S&S Forever, these is a fix for it at the bottom of the file.
 If using the Defiler (my version), there is a fix for it at the bottom of the file.
 If using Atlas Reborn, there is a fix for it at the bottom of the file. There is also an additional option for the Aries.
-If using both Atlas and S&S at the same time, there is a combined fix at the bottom of the file.
+If using both Atlas and S&S Forever at the same time, there is a combined fix at the bottom of the file.
+If using S&S Lite, there is a fix for it at the bottom of the file.
+If using both Atlas and S&S Lite at the same time, there is a combined fix at the bottom of the file.
