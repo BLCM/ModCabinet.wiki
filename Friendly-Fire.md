@@ -17,4 +17,4 @@ Spread is in the shape of a smiley face.
 
 ## Note
 If using S&S Forever, there is a compatibility fix at the bottom of the file. Activate this file after S&S Forever.
-If using S&S Lite, simply activate this file after activating S&S Lite.
+If using S&S Lite, simply activate this file (without using the S&S Forever fix) after activating S&S Lite.
