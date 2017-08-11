@@ -6,4 +6,4 @@
 ----|
 
 ## Description
-iginally from pre-Sequel and appeared in the good ol' Unofficial Community Patch V1, now back and complete with skin. Replaces the Emperor.
+Originally from Pre-Sequel and appeared in the good ol' Unofficial Community Patch V1, now back and complete with skin. Replaces the Emperor.
