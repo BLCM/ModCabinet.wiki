@@ -22,7 +22,7 @@ Completely overhauls the Bandit manufacturer into S&S from Borderlands 1.
 # Differences between S&S Lite and S&S Forever
 Does not have the ammo drain mechanic of S&S Forever.
 Weapons cost ammo like normal but slowly regenerate ammo over time.
-No changes made to some of the accessories.
+No changes made to some of the accessories like in S&S Forever.
 
 
 ## List of Changes
