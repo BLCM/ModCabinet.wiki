@@ -13,7 +13,7 @@ Gemstone weapon
 More items - http://imgur.com/a/AfYpm
 
 # Download
-[S&S Forever](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/S%26SForeverV8.txt) |
+[S&S Forever](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/S&SForeverV8.txt) |
 ----|
 
 # Description
