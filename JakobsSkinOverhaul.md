@@ -14,7 +14,7 @@ Jakobs Skin Overhaul is a mod intended to change or overhaul most Jakobs skins
 
 # Changelog
 #### v1.2.2
-Added an option for shinier finishes on the Hawkeye and Citrines
+* Added an option for shinier finishes on the Hawkeye and Citrines
 #### v1.2.1
 * Fixed all the unloading issues...
 #### v1.2
