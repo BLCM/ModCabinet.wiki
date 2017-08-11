@@ -42,7 +42,7 @@ Skill 3 - Filled to the Brim
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate
 
 Stat 3 - 50% increased burst-fire count
 
@@ -172,7 +172,7 @@ Skill 3 - Ready
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate 
 
 Stat 3 - 50% increased burst-fire count
 
@@ -288,7 +288,7 @@ Skill 3 - Tw0 Fang
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate
 
 Stat 3 - 50% increased burst-fire count
 
@@ -405,7 +405,7 @@ Skill 3 - Kinetic Reflection
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate 
 
 Stat 3 - 50% increased burst-fire count
 
@@ -521,7 +521,7 @@ Skill 3 - The Better Half
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate
 
 Stat 3 - 50% increased burst-fire count
 
@@ -637,7 +637,7 @@ Skill 3 - Pain is Power
 
 Stat 1 - Damage 
 
-Stat 2 - Burst-count 
+Stat 2 - Fire Rate
 
 Stat 3 - 50% increased burst-fire count
 
