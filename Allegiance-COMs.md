@@ -56,7 +56,7 @@ Skill 3 - Quick Draw
 
 ### Hyperion Warmonger (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size
 
 Stat 2 - Accuracy Recovery 
 
@@ -184,7 +184,7 @@ Skill 3 - Steady
 
 ### Hyperion Leader (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size
 
 Stat 2 - Accuracy Recovery 
 
@@ -300,7 +300,7 @@ Skill 3 - Tw0 Fang
 
 ### Hyperion Sharpshooter (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size 
 
 Stat 2 - Accuracy Recovery 
 
@@ -417,7 +417,7 @@ Skill 3 - Mind's Eye
 
 ### Hyperion Repulser (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size
 
 Stat 2 - Accuracy Recovery 
 
@@ -533,7 +533,7 @@ Skill 3 - Phreshrunk Cyberpunk
 
 ### Hyperion Technician (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size
 
 Stat 2 - Accuracy Recovery 
 
@@ -649,7 +649,7 @@ Skill 3 - Pain is Power
 
 ### Hyperion Experiment (Lawful Evil)
 
-Stat 1 - Damage 
+Stat 1 - Mag Size
 
 Stat 2 - Accuracy Recovery 
 
