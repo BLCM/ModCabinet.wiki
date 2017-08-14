@@ -58,9 +58,8 @@ Aequitas -> Shield of Heracles
 
 ## Details
 ### Chimera
-Always spawns in non-elemental (Does not remove elemental versions, but always deals non-elemental damage on the bullet regardless. Using elemental versions will just lower the damage).
-
-Has three elements of splash damage activated simultaneously (Fire, Shock, Corrosive. 50%, grenade splash).
+Always spawns in Fire versions (Does not remove other versions, but using non-Fire versions is not advised).
+Has Shock and Corrosive splash damage.
 
 Consumes two ammo per shot.
 
@@ -69,12 +68,18 @@ Boosted base stats (Damage, accuracy, fire rate, magazine size, reload speed, re
 
 Further boosted Action Skill cooldown.
 
+Increased projectile speed.
+
+Only spawns in elemental versions (but should not remove non-elemental versions).
+
 ### Cyclops
 Always spawns with a Hyperion scope.
 
 x11.2 Zoom.
 
 +30% damage.
+
+Increased critical hit damage.
 
 Reduced minimum spread.
 
