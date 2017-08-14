@@ -17,7 +17,7 @@ In short, complete chaos.
 
 
 ## SEPARATED VERSIONS
-If you don't want the whole package, there are versions that only randomize weapons, shields, grenades, and relics
+If you don't want the whole package, there are versions that only randomize weapons, shields, grenades, and relics.
 
 ## DISAPPEARING WEAPONS/ITEMS
 If a weapon/item spawns with a barrel/part from a DLC, and the gun/item itself isn't from that DLC, the barrel/part will disappear the next time you load that save file.
