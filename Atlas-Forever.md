@@ -13,7 +13,7 @@ Gemstone weapon
 More items - http://imgur.com/a/G7AlR
 
 # DOWNLOAD
-[Atlas Reborn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AtlasRebornV2.txt) |
+[Atlas Reborn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AtlasRebornV3.txt) |
 ----|
 
 # Description
