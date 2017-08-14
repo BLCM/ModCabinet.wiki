@@ -12,7 +12,7 @@ http://imgur.com/a/mhrTH
 
 # Description
 Makes every weapon able to spawn with any barrel, element, accessory, etc. of their respective weapon type. Also enables two accessories on nearly all weapons.
-Shields, grenades, and relics are also randomized, to various degrees of effctiveness. Not everything will work correctly (or at all).
+Shields, grenades, and relics are also randomized, to various degrees of effectiveness. Not everything will work correctly (or at all).
 In short, complete chaos.
 
 
