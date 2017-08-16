@@ -3,7 +3,7 @@
 ----|
 
 ## Version
-v1.2.2.1
+v1.2.3
 
 # Description
 Jakobs Skin Overhaul is a mod intended to change or overhaul most Jakobs skins
@@ -13,6 +13,8 @@ Jakobs Skin Overhaul is a mod intended to change or overhaul most Jakobs skins
 ![](https://camo.githubusercontent.com/1d6c494d624b47ba34fd1a6c0372fb216237c892/687474703a2f2f692e696d6775722e636f6d2f38633033396f7a2e6a7067)
 
 # Changelog
+#### v1.2.3
+* Added an option to give the Skullmasher the shinier reflections and an e-tech barrel and projectiles
 #### v1.2.2.1
 * Fixed MORE UNLOADING ISSUES with the new option.
 #### v1.2.2
