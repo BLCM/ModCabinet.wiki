@@ -9,5 +9,6 @@
 * [[Laser Disker|Laser Disker]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hal|Hal]] by [[00Schmidt|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/00Schmidt]]
 * [[Hammer|Hammer]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Mam|Mam]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Moonface|Moonface]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Punter|Punter]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
