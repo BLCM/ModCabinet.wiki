@@ -15,3 +15,4 @@ Increased pagazine size.
 2% life steal.
 +50% Critical hit damage.
 Unique spread pattern.
+Only spawns in elements (but should not delete non-elemental versions).
