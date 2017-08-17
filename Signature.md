@@ -1,5 +1,5 @@
 # Screenshot
-![Signature](http://i.imgur.com/j04BcjG.jpg)
+![Signature](http://i.imgur.com/HGkSj01.jpg)
 
 # Download
 [Signature](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Signature.txt)|
