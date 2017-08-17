@@ -3,7 +3,7 @@
 ----|
 
 # Description
-Changes flicker to be add directly onto elemental chance.
+Changes flicker to add directly onto elemental chance.
 
 ### Installation Notes
 Use LightChaosMan's FilterTool to merge the hotfixes
