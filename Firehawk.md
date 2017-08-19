@@ -1,16 +1,19 @@
 # Screenshot
 
-![Firehawk](http://i.imgur.com/p6Qylpd.jpg)
+![Firehawk](http://imgur.com/Rq5OEkK)
 
 # Download
-[Firehawk](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FirehawkV2.txt)|
+[Firehawk](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FirehawkV3.txt)|
 ----|
 
 ## Description
-Turns Logan's Gun into a recreation of the Borderlands 1 Firehawk.
+Turns the Little Evie into a recreation of the Borderlands 1 Firehawk.
 
 Features;
 Projectiles are hawks, just like the Sand Hawk.
 Reduced base damage.
-Heavily increased DoT damage
-Significantly increased elemental chance.
+Increased damage over time and chance.
+Slightly increased accuracy.
++40% critical hit damage.
+Spawns only in fire, but will not delete shock versions if you have them.
+Retains Little Evie cooldown effect.
