@@ -1,6 +1,6 @@
 # Screenshot
 
-![Firehawk](http://imgur.com/Rq5OEkK)
+![Firehawk](http://i.imgur.com/Rq5OEkK.jpg)
 
 # Download
 [Firehawk](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FirehawkV3.txt)|
