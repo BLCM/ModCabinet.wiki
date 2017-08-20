@@ -1,5 +1,5 @@
 # Screenshot
-![Boomacorn](http://i.imgur.com/5Wnpf0p.jpg)
+![Boomacorn](http://i.imgur.com/A0u2I1a.jpg)
 
 # Download
 [Boomacorn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BoomacornV2.txt)|
