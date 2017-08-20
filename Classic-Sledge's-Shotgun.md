@@ -1,5 +1,5 @@
 # Screenshot
-![Classic Sledge's Shotgun](http://i.imgur.com/ySDLX4q.jpg)
+![Classic Sledge's Shotgun](http://i.imgur.com/7aWswso.jpg)
 
 # Download
 [Classic Sledge's Shotgun](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ClassicSledgeV3.txt)|
