@@ -1,6 +1,6 @@
 # Screenshot
 
-![Cyber Eagle](http://i.imgur.com/DXJrvjM.jpg)
+![Cyber Eagle](http://i.imgur.com/4Rebdqj.jpg)
 
 # Download
 [Cyber Eagle](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Cybereagle.txt)|
