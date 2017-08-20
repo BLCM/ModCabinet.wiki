@@ -1,5 +1,5 @@
 # Screenshot
-![Friendly Fire](http://i.imgur.com/UfyNNgZ.jpg)
+![Friendly Fire](http://i.imgur.com/TTGL1zZ.jpg)
 
 # Download
 [Friendly Fire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FriendlyFireV2.txt)|
