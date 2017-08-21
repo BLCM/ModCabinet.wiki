@@ -15,3 +15,6 @@ Is considered a bullet, but has no innate critical bonuses (body shots = critica
 Should only spawn with Jakobs parts and no accessory (but won't remove existing guns with those parts).
 
 Comes with an option for colors; Purple on the body of the gun, or the hot pink of the unicorn decal from Pre-Sequel.
+
+## Note
+To achieve the multi-element effect, the Boomacorn uses the splash damage of the Blockhead, Twister, Hornet, and Grog Nozzle. Any mods that affect those splashes in particular will affect this one.
