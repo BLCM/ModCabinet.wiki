@@ -1,5 +1,5 @@
 # Screenshot
-![Moonface](http://i.imgur.com/AWTHAJy.jpg)
+![Moonface](http://i.imgur.com/IiRln78.jpg)
 
 # Download
 [Moonface](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Moonface.txt)|
