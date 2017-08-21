@@ -1,5 +1,5 @@
 # Screenshot
-![Fast Talker](http://i.imgur.com/H31dHpg.jpg)
+![Fast Talker](http://i.imgur.com/bKbtpdC.jpg)
 
 # Download
 [Fast Talker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FastTalkerV2.txt)|
