@@ -1,5 +1,5 @@
 # Screenshot
-![Omni-Cannon](http://i.imgur.com/5oB7zR9.jpg)
+![Omni-Cannon](http://i.imgur.com/NRk9bQY.jpg)
 
 # Download
 [Omni-Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/OmniCannon.txt)|
