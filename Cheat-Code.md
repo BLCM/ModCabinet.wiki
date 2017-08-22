@@ -1,5 +1,5 @@
 # Screenshot
-![CheatCode](http://i.imgur.com/1kuoxZW.jpg)
+![CheatCode](http://i.imgur.com/XLgJMoc.jpg)
 
 # Download
 [Cheat Code](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CheatCode.txt)|
