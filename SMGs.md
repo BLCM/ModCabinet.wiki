@@ -1,5 +1,6 @@
 [[← Go back|Gear]]
 
+* [[Cheat Code|Cheat Code]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Destroyer|Destroyer]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Elysium|Elysium]] By [CMD_Obvious](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/CMD_Obvious)
 * [[Fast Talker|Fast Talker]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
