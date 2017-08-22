@@ -1,5 +1,5 @@
 # Screenshot
-![Melt](http://i.imgur.com/7T7HSo2.jpg)
+![Melt](http://i.imgur.com/ERkzBKD.jpg)
 
 # Download
 [Melt](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Melt.txt)|
