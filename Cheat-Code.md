@@ -6,7 +6,7 @@
 ----|
 
 ## Description
-Turns the Bane into the Pre-Sequel Cheat Code, with some added effects.
+Turns the Commerce into the Pre-Sequel Cheat Code, with some added effects.
 
 Features;
 Increased accuracy.
