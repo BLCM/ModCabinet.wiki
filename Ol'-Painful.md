@@ -1,5 +1,5 @@
 # Screenshot
-![OlPainful](http://i.imgur.com/MVq7oEL.jpg)
+![OlPainful](http://i.imgur.com/SYd4HQu.jpg)
 
 # Download
 [Ol' Painful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Ol'Painful.txt)|
