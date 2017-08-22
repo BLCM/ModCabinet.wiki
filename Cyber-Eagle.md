@@ -3,7 +3,7 @@
 ![Cyber Eagle](http://i.imgur.com/4Rebdqj.jpg)
 
 # Download
-[Cyber Eagle](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Cybereagle.txt)|
+[Cyber Eagle](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CybereagleV2.txt)|
 ----|
 
 ## Description
