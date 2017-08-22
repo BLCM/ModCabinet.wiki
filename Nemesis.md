@@ -15,8 +15,10 @@ Minor increase in accuracy.
 Increased elemental chance.
 Tighter minimum accuracy spread.
 25% chance to fire an extra shot.
-Dual element - Element of choice, slag splash.
+Dual element - Element of choice, shock splash.
 Aiming down sights and shooting will burst fire the entire magazine.
 Spread pattern is in the shape of a diamond.
 
+##Note
+Uses the splash of the Twister to achieve the shock splash regardless of element. Any mod that modifies the splash of thw Twister will end up modifying this mod too.
 
