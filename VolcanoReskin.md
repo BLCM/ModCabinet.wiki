@@ -1,5 +1,5 @@
 # Download
-[Jakobs Skin Overhaul](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/IK4MS/VolcanoReskin.txt)|
+[Volcano Reskin](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/IK4MS/VolcanoReskin.txt)|
 ----|
 
 ## Version
