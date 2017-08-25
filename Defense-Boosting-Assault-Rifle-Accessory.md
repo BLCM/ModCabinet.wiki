@@ -1,5 +1,5 @@
 # Screenshot
-![ToughARs](http://i.imgur.com/5ojCmk1.jpg)
+![ToughARs](http://i.imgur.com/U3rGRsY.jpg)
 
 # Download
 [Tough ARs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ToughARs.txt)|
