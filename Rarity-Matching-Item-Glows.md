@@ -11,4 +11,4 @@ Gives the glowy bits on weapons/grenades a change of color to match their rarity
 ## Notes
 Note;
 Torgue weapons may not change color properly, the reason is unknown currently.
-If you want to restore the elemental glows, find the section at the bottom labeled "Elemental Emissive Disablers" and delete the lines or add an # in front of them.
+If you want to disable the elemental glows, find the section at the bottom labeled "Elemental Emissive Disablers" and delete the # signs in front of the lines.
