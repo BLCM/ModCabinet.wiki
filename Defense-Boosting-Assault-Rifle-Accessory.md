@@ -6,7 +6,7 @@
 ----|
 
 ## Description
-Replaces the foregrip accessory of Assault Rifles. Changes it to boost damage resistance instead of recoil reduction.
+Replaces the foregrip accessory of Assault Rifles. Changes it to boost damage resistance (35%) instead of recoil reduction.
 
 Comes with custom prefixes: Jakobs = Hearty, Dahl = Hardened, Torgue = Meaty, Bandit = tuf stuf, Vladof = Resilient.
 
