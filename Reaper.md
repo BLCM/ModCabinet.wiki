@@ -1,5 +1,5 @@
 # Screenshot
-![Nemesis](http://i.imgur.com/ovlipc7.jpg)
+![Reaper](http://i.imgur.com/oZ5g39C.jpg)
 
 # Download
 [Reaper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Reaper.txt)|
