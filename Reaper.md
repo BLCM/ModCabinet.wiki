@@ -12,7 +12,7 @@ Features;
 +300% melee damage - Only spawns with a melee attachment.
 Very slow swap-from speed - Takes multiple seconds.
 Increases movement speed when wielded.
-1.5% Health leech.
+2% Health leech.
 Reduced bullet damage.
 Increased fire rate.
 Increased accuracy.
