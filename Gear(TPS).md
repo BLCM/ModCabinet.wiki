@@ -1,12 +1,13 @@
-*Accessories and Parts
-*Assault Rifles
-*COMs
-*Gear Packs
-*Grenades
-*Pistols
-*Relics
-*Rocket Launchers
-*Shields
-*Shotguns
-*SMGs
-*Snipers
+
+* [[Accessories and Parts|Accessories and Parts(TPS)]]
+* [[Assault Rifles|Assault-Rifles(TPS)]]
+* [[COMs|COMs(TPS)]]
+* [[Gear Packs|Gear-Packs(TPS)]]
+* [[Grenades|Grenades(TPS)]]
+* [[Pistols|Pistols(TPS)]]
+* [[Relics|Relics(TPS)]]
+* [[Rocket Launchers|Rocket-Launchers(TPS)]]
+* [[Shields|Shields(TPS)]]
+* [[Shotguns|Shotguns(TPS)]]
+* [[SMGs|SMGs(TPS)]]
+* [[Snipers|Snipers(TPS)]]
