@@ -1,5 +1,5 @@
 # Download
-[OP OPIE}(https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Pseudo%20OP%20Opie) |
+[OP OPIE](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Pseudo%20OP%20Opie) |
 ----|
 
 ## Description
