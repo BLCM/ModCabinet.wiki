@@ -1,7 +1,7 @@
 [[← Go back|BorderlandsTPS]]
 # Download
-[Community Patch](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch) | [Offline Version](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/OfflineCommunityPatch)
-----|----
+[Community Patch](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/CommunityPatch) | [Offline Version](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/OfflineCommunityPatch) | [Community Patch Legacy Mode]()https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Community%20Patch/Community%20Patch%20(LegacyMode)
+----|----|----
 
 # Team
 Jim Raven  (Loot Overhaul/Luneshines, General Buffs, Grenades , Coms, Customs, Oz kits, BL2 UCP Ports, Skill Tweaks)
