@@ -1,2 +1,2 @@
 
-[Movement Speed Freedom Oz kit](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Jim%20Raven/Movement%20speed%20OZ%20kit) By [Jim Raven](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Jim%20Raven)
+[[Movement Speed Freedom Oz kit| Movement Speed Freedom OZ Kit]] By [Jim Raven](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Jim%20Raven)
