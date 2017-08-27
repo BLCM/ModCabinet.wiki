@@ -5,7 +5,7 @@
 * [[Gear Packs|Gear-Packs(TPS)]]
 * [[Grenades|Grenades(TPS)]]
 * [[Pistols|Pistols(TPS)]]
-* [[Oz Kits|Oz Kits)]]
+* [[Oz Kits|Oz Kits]]
 * [[Rocket Launchers|Rocket-Launchers(TPS)]]
 * [[Shields|Shields(TPS)]]
 * [[Shotguns|Shotguns(TPS)]]
