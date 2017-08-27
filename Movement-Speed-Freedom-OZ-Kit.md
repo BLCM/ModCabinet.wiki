@@ -1,5 +1,6 @@
 #Download
-[Movement Speed For Freedom Oz Kit](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Movement%20speed%20OZ%20kit)
+[Movement Speed For Freedom Oz Kit](https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Movement%20speed%20OZ%20kit) |
+----|
 
 ##Description
  Takes the freedom Oz kit and tweaks it to have movement speed bonuses 
