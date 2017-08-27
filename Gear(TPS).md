@@ -5,6 +5,7 @@
 * [[COMs|COMs(TPS)]]
 * [[Gear Packs|Gear-Packs(TPS)]]
 * [[Grenades|Grenades(TPS)]]
+* [[Lasers|Lasers]]
 * [[Pistols|Pistols(TPS)]]
 * [[Oz Kits|Oz Kits]]
 * [[Rocket Launchers|Rocket-Launchers(TPS)]]
