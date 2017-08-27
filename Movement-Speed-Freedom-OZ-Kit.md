@@ -5,5 +5,7 @@
 
 ## Description
  Takes the freedom Oz kit and tweaks it to have movement speed bonuses 
- By Jim Raven                                                          
+
+ By Jim Raven                                                
+          
  Gib Code BLOZ(CgAAAADEPQAcFlh4ITBGYwDH////////////vwrHA8f///+/E8c=) 
