@@ -3,7 +3,7 @@
 ![Comparison](http://i.imgur.com/7E17Fob.jpg)
 
 # Download
-[Regen Snipers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ExplosiveElementParts.txt)|
+[Explosive Element Parts](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ExplosiveElementParts.txt)|
 ----|
 
 ## Description
