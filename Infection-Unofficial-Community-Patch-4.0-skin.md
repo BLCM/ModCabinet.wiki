@@ -1,5 +1,5 @@
 # Screenshot
-![Infection](http://i.imgur.com/YaxUSyU.jpg)
+![Infection](http://i.imgur.com/BWdd6K3.jpg)
 
 # Download
 [Infection Unofficial Community Patch 4.0 Skin.](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/InfectionUCP4Skin.txt)|
