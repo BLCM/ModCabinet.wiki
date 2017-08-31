@@ -92,8 +92,7 @@ Fires five small plasma projectiles.
 
 ### Orion
 Fires one round that divides into three upon impact with a surface.
-Duel element - Shock projectile, incendiary splash.
-Reduced ammo drain.
+Spawns in Shock only (but will not delete incendiary versions).
 Increased Accuracy.
 Increased elemental chance.
 
