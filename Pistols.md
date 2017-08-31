@@ -2,6 +2,7 @@
 
 * [[88 Fragnum|88 Fragnum]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Better E Tech Pistols|BetterETech PIstols]] By [Battle-bee](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Battle-Bee)
+* [[Clipper|Clipper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Cyber Eagle|Cyber Eagle]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Defiler|Defiler]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Discipline|Disicpline]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
