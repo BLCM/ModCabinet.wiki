@@ -7,7 +7,7 @@
 * [[Gemstones Redux|Gemstones Redux]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Goldfinger|Goldfinger]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hawkeye UCP|Hawkeye UCP]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Infection UCP 4.0|Infection UCP 4.0]] by [Aaron0000]
+* [[Infection UCP 4.0|Infection-Unofficial-Community-Patch-4.0-skin]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Jakobs Skin Overhaul|JakobsSkinOverhaul]] by [IK4MS](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/IK4MS)
 * [[Little Evie Alternative|Little Evie Alternative]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Norfleet Plus|Norfleet Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
