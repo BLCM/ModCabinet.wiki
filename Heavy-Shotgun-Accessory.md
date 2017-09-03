@@ -1,20 +1,27 @@
 # Screenshots
-![NonVertical](https://i.imgur.com/Q5Px3YQ.jpg)
-![Vertical](https://i.imgur.com/UfbzPJW.jpg)
+![Heavy](https://i.imgur.com/YvvMN1B.jpg)
 
 # Download
-[Vertical Grip Fix](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/VerticalGripFix.txt)|
+[Heavy Shotgun Accessory](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HeavyShotgunsV2.txt)|
 ----|
 
 ## Description
-Adjusts the Vertical Grip so that it gives 40% more projectiles instead of a flat +2 projectiles. It makes the Vertical Grip on shotguns with a high projectile count less redundant.
+Turns the vertical grip accessory into a bigger and badder accessory.
+
+Features;
+Increases projectile count by 50%.
+Reduces damage per pellet by 20%.
+Lowers accuracy and fire rate.
+Increases reload time.
+Adds knockback.
+
+Prefixes:
+Bandit - stronk
+Hyperion - Persuasive
+Jakobs - Buckin'
+Tediore - Industrial
+Torgue - Girthy
 
 ## Notes
-For shotguns with a very low projectile count, there are options to manually adjust the projectile count since otherwise they would not have an increased pellet count. The shotguns affected are;
-Retcher (Becomes an x3 projectile shotgun.)
-Slow Hand (Becomes an x3 projectile shotgun.)
-Carnage (Uses Unofficial Community Patch changes.)
-Swordsplosion (Becomes an x3 projectile shotgun.)
-Orphan Maker (Adjusted in such a way that it functions the same as before. 2 without Vertical Grip, 4 with the Vertical Grip.)
-Flakker (Uses Unofficial Community Patch changes.)
-
+Due to how the Carnage works, I'd have to add knockback to the projectile itself. Thus, the Carnage is unaffected and unmodified.
+If using S&S Forever, there is an optional prefix located at the bottom that can be enabled for it.
