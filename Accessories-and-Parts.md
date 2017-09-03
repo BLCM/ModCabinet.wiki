@@ -14,3 +14,4 @@
 * [[Slug Shotguns|Hyperion-Barrel Slug Shotguns]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Speed-Boosting Shotguns|Speed-Boosting Shotguns]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Splitters|Splitters]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Vertical Grip Fix|Vertical Grip Fix]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
