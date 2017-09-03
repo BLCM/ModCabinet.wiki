@@ -16,5 +16,6 @@ Slow Hand (Becomes an x3 projectile shotgun.)
 Carnage (Uses Unofficial Community Patch changes.)
 Swordsplosion (Becomes an x3 projectile shotgun.)
 Orphan Maker (Adjusted in such a way that it functions the same as before. 2 without Vertical Grip, 4 with the Vertical Grip.)
+Landscaper (Includes part of the Unofficial Community Patch changes.)
 Flakker (Uses Unofficial Community Patch changes.)
 
