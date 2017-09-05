@@ -1,5 +1,5 @@
 # Screenshot
-![Punter](http://i.imgur.com/CyxHUGT.jpg)
+![Punter](https://i.imgur.com/dFELiJH.jpg)
 
 # Download
 [Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/PunterV3.txt)|
@@ -13,7 +13,7 @@ Tripled projectile count.
 Reduced damage per pellet.
 Decreased accuracy.
 Magazine size is always 4, regardless of variants.
-+40% Critical Hit damage.
++50% Critical Hit damage. (Damage card may not be the same.)
 Decreased reload speed.
 Dramatically decreased fire rate.
 
