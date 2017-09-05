@@ -13,7 +13,7 @@ Tripled projectile count.
 Reduced damage per pellet.
 Decreased accuracy.
 Magazine size is always 4, regardless of variants.
-+50% Critical Hit damage. (Damage card may not be the same.)
++50% Critical Hit damage. (Damage card may not be correct.)
 Decreased reload speed.
 Dramatically decreased fire rate.
 
