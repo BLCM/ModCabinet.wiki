@@ -1,7 +1,7 @@
 # Screenshot
-Agility Relic
+Shock/Slag Bone of the Ancients
 ![Shock](https://i.imgur.com/b94OAxT.jpg)
-Heart of the Ancients
+Corrosive/Explosive Bone of the Ancients
 ![Corrosive](https://i.imgur.com/4RjQXDL.jpg)
 
 # Download
