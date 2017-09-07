@@ -1,0 +1,16 @@
+# Screenshot
+Agility Relic
+![Shock](https://i.imgur.com/b94OAxT.jpg)
+Heart of the Ancients
+![Corrosive](https://i.imgur.com/4RjQXDL.jpg)
+
+# Download
+[Better Bones of the Ancient Relics](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterBones.txt)|
+----|
+
+## Description
+Gives two out of three of the Bones of the Ancient a second element to boost. Gives them some extra use compared to the Incendiary relic, as well as allows boosting of the unboosted elements without having to recreate the relic (and thus deleting non-modded versions of the relic).
+
+Features;
+Shock Bones of the Ancients now boost slag damage too.
+Corrosive Bones of the Ancients now boost explosive damage too.
