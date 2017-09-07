@@ -9,7 +9,7 @@ Corrosive/Explosive Bone of the Ancients
 ----|
 
 ## Description
-Gives two out of three of the Bones of the Ancient a second element to boost. Gives them some extra use compared to the Incendiary relic, as well as allows boosting of the unboosted elements without having to recreate the relic (and thus deleting non-modded versions of the relic).
+Gives two out of three of the Bones of the Ancient a second element to boost. Gives them some extra use compared to the Incendiary relic, as well as allows boosting of the formerly Boneless elements without having to recreate the relic (and thus deleting non-modded versions of the relic).
 
 Features;
 Shock Bones of the Ancients now boost slag damage too.
