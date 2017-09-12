@@ -9,7 +9,7 @@ _Created by Kazy (Sheep)_
 [Slipless Crit](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/slipless_crit) |
 ----|
 ## Table of Contents
-• [Description](https://github.com/BLCM/ModCabinet/wiki/Araignée#description)
+• [Description](https://github.com/BLCM/ModCabinet/wiki/Slipless-Crit#description)
 
 ***
 
