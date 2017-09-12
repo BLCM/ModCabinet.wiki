@@ -7,7 +7,7 @@
 * [[Frostfire|Frostfire]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Lightning Bolt V1|Lightning Bolt V1]] By [Blockier](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Blockier)
 * [[Melt|Melt]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Slipless Crit|Slipless Crit]] By [KazySheep](https://github.com/BLCM/ModCabinet/wiki/Slipless-Crit)
+* [[Slipless Crit|Slipless Crit]] By [KazySheep](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Kazy)
 * [[Thunderfire|Thunderfire]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Torrent|Torrent]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Yang|Yang]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
