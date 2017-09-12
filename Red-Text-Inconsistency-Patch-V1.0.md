@@ -26,10 +26,10 @@ List of Items affected:
 # Trivia
 • There are three different variations of the Red Text in Borderlands 2. |
 ----|
-  • There are "De-saturated Red", "Saturated Red", and "Orange". |
+• There are "De-saturated Red", "Saturated Red", and "Orange". |
 ----|
-    • De-Saturated Red is commonly seen on Weapons and Class Mods, with the exception of Captain Scarlett's DLC, which saw the Saturated Red color used. |
+• De-Saturated Red is commonly seen on Weapons and Class Mods, with the exception of Captain Scarlett's DLC, which saw the Saturated Red color used. |
 ----|
-    • Saturated Red is commonly seen on Base Game Shields, with the exception of Captain Scarlett's DLC, which saw all Red Text use the Saturated Red color used. |
+• Saturated Red is commonly seen on Base Game Shields, with the exception of Captain Scarlett's DLC, which saw all Red Text use the Saturated Red color used. |
 ----|
-    • Orange saw is used on solely one weapon: The Maliwan Norfleet. There is no other instance of Orange "Red Text" used in the game. |
+• Orange saw is used on solely one weapon: The Maliwan Norfleet. There is no other instance of Orange "Red Text" used in the game. |
