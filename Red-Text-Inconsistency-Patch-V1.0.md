@@ -17,8 +17,42 @@ _Created by Kazy (Sheep)_
 
 # Description
 The Red Text Inconsistency Patch modifies all Red Text to consistently display the same-colored text, rather than multiple different variations.
-List of Items affected:
 
+List of Items Affected:
+* "De-saturated" Red Text
+  * Norfleet
+  * Impaler
+  * Hide of Terramorphous
+  * Neogenator
+  * Transformer
+  * Sham
+  * Flame of the Firehawk
+  * Whiskey Tango Foxtrot
+  * Black Hole
+  * Cradle
+  * Love Thumper
+  * 1340 Shield
+  * Pot 'O Gold
+  * Aequitas
+  * Order
+  * Deadly Bloom
+  * Little Evie
+  * Stinkpot
+  * Greed
+  * ERRORMESSAGE
+  * 12 Pounder
+  * Jolly Roger
+  * Orphan Maker
+  * Sand Hawk
+  * Pimpernel
+  * Rapier
+  * Captain Blade's Manly Man Shield
+  * Crossfire
+  * O-Negative
+  * Hoplite
+  * Big Boom Blaster
+  * Antagonist
+  * Blockade
 
 ### NOTES
 • Currently only in "De-saturated Red".
