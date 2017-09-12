@@ -10,11 +10,9 @@ _Created by Kazy (Sheep)_
 ----|
 ## Table of Contents
 
-----|
-• [Description](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#description) |
+• [Description](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#description)
 
-----|
-• [Trivia](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#trivia) |
+• [Trivia](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#trivia)
 ***
 
 
