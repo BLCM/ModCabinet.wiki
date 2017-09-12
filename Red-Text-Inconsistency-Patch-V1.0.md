@@ -1,4 +1,4 @@
-![Crit Image](http://i.imgur.com/WpBkyps.jpg)
+!["De-Saturated" Red Text on Jolly Roger](http://i.imgur.com/yP4XHE7.jpg)
 ### Global Effect
 > _Global Effect_
 
