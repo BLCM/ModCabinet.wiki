@@ -9,8 +9,11 @@ _Created by Kazy (Sheep)_
 [Red Text Inconsistency Patch V1.0](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Quality%20of%20Life%20Mods/RedTextFix.txt) |
 ----|
 ## Table of Contents
+
 ----|
 • [Description](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#description) |
+
+----|
 • [Trivia](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Patch-V1.0#trivia) |
 ***
 
