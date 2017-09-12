@@ -25,7 +25,6 @@ List of Items affected:
 
 # Trivia
 • There are three different variations of the Red Text in Borderlands 2. |
-----|
 • There are "De-saturated Red", "Saturated Red", and "Orange". |
 • De-Saturated Red is commonly seen on Weapons and Class Mods, with the exception of Captain Scarlett's DLC, which saw the Saturated Red color used. |
 • Saturated Red is commonly seen on Base Game Shields, with the exception of Captain Scarlett's DLC, which saw all Red Text use the Saturated Red color used. |
