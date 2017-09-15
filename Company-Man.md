@@ -1,5 +1,5 @@
 # Screenshot
-![Company Man](http://i.imgur.com/q1Cu7cH.jpg)
+![Company Man](https://i.imgur.com/SwVJbBG.jpg)
 
 # Download
 [Company Man](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CompanyMan.txt)|
