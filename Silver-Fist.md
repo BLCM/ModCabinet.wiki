@@ -6,4 +6,4 @@
 ----|
 
 ## Description
-Gives the Lady Fist a nice silver paint job reminiscent of the Company Man.
+Gives the Lady Fist a nice silver paint job.
