@@ -1,6 +1,6 @@
 # Screenshot
 Hyperion Splitter
-![Hyperion]https://i.imgur.com/qxG0G4I.jpg)
+![Hyperion](https://i.imgur.com/qxG0G4I.jpg)
 Tediore Splitter
 ![Tediore](https://i.imgur.com/VNBNm2V.jpg)
 Bandit Splitter
