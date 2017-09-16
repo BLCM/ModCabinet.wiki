@@ -1,4 +1,4 @@
-[[← Go back|Creators]]
+[[← Go back|content Creators]]
 
 ![Kazy (Sheep) Avatar](https://i.imgur.com/RNQxV7k.png) |
 ---|
