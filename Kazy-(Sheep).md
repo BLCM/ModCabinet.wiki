@@ -14,7 +14,6 @@ Kazy is a content creator for Borderlands 2. She's made notable achievements suc
 [• Description](https://github.com/BLCM/ModCabinet/wiki/Kazy-(Sheep)#description) |
 ----|
 [• List of Mods](https://github.com/BLCM/ModCabinet/wiki/Kazy-(Sheep)#list-of-mods) |
-----|
 [• Trivia](https://github.com/BLCM/ModCabinet/wiki/Kazy-(Sheep)#trivia) |
 
 ***
