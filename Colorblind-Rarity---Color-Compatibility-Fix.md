@@ -11,10 +11,10 @@ _Created by [[Kazy (Sheep)|Kazy (Sheep)]]_
 [![Araignée v1.0](https://i.imgur.com/xQWbG4u.png)](https://github.com/BLCM/BLCMods/raw/master/Borderlands%202%20mods/Kazy/Quality%20of%20Life%20Mods/Colorblind%20Rarity%20-%20Color%20Compatibility%20Fix/Colorblind_Rarity_-_Color_Compatibility_Fix.zip) |
 ----|
 ## Table of Contents
-[• Description](https://github.com/BLCM/ModCabinet/wiki/Araignée#description)
+[• Description](https://github.com/BLCM/ModCabinet/wiki/Colorblind-Rarity---Color-Compatibility-Fix#description)
 ----|
 [• How to Install](https://github.com/BLCM/ModCabinet/wiki/Colorblind-Rarity---Color-Compatibility-Fix#how-to-install) |
-[• **Trivia**](https://github.com/BLCM/ModCabinet/wiki/Araignée#trivia) |
+[• **Trivia**](https://github.com/BLCM/ModCabinet/wiki/Colorblind-Rarity---Color-Compatibility-Fix#trivia) |
 
 ***
 
