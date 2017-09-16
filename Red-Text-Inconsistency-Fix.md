@@ -1,3 +1,5 @@
+[[← Go back|Quality-Of-Life]]
+
 !["De-Saturated" Red Text on Jolly Roger](http://i.imgur.com/yP4XHE7.jpg)
 ### Global Effect
 > _Global Effect_
