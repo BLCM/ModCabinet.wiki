@@ -35,6 +35,74 @@ Kazy has made a few quite notable pieces of content, including but not limited t
 * Customization COM - Project SCOM
 * Customization Shield - Project Shield
 
+# List of Mods
+### A
+* [[All Fremington's|All Fremington's]]
+* [[Araignée|Araignée]]
+### B
+* 
+### C
+* [[Colorblind Rarity - Color Compatibility Fix|Colorblind Rarity - Color Compatibility Fix]]
+* [[Creamophobia|Creamophobia]]
+* [[Crux and Plague|Crux and Plague]]
+### D
+* 
+### E
+* 
+### F
+* 
+### G
+* 
+### H
+* 
+### I
+* 
+### J
+* [[Jack's Sidearm|Jack's Sidearm]]
+### K
+* 
+### L
+* [[Legendary Blister (Sheep)|Legendary Blister (Sheep)]]
+* [[Legendary Class Mod Reskin: Krieg the Psycho|Legendary Class Mod Reskin: Krieg the Psycho]]
+* [[Legendary Torch (Sheep)|Legendary Torch (Sheep)]]
+### M
+* 
+### N
+* 
+### O
+* 
+### P
+* [[Pearlescent Reskin|Pearlescent Reskin]]
+* [[Project SCOM|Project SCOM]]
+* [[Project Shield|Project Shield]]
+### Q
+* 
+### R
+* [[Red Text Inconsistency Fix|Red Text Inconsistency Fix]]
+### S
+* [[Slipless Crit|Slipless Crit]]
+* [[Snipelemental|Snipelemental]]
+* [[Spiker Infinity|Spiker Infinity]]
+### T
+* 
+### U
+* 
+### V
+* 
+### W
+* 
+### X
+* 
+### Y
+* 
+### Z
+* 
+### `#`
+* 
+
+***
+
 # Trivia
 * For the longest time, the Borderlands 2 Modding Community thought Kazy was Male.
   * This was partly due to previous conversations in which her girlfriend and fiancée, PulchraMors, had been brought up.
+* Her favorite animal is actually Goats, however, Sheep are `"a more adorable Goat"`.
