@@ -1,6 +1,6 @@
 [[← Go back|content Creators]]
 
-![Kazy (Sheep) Avatar](https://i.imgur.com/RNQxV7k.png) |
+![Kazy (Sheep) Avatar](https://i.imgur.com/fA4y9qp.png) |
 ---|
 [ [BLCM Folder](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Kazy) ] - [ [GitHub Account](https://github.com/CheshireKaz) ] |
 
