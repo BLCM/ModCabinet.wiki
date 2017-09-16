@@ -6,4 +6,5 @@
 * [[No Respec Cost|No Respec Cost]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[No Death Cost|No Death Cost]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Quicker Shop Resets|Quicker Shop Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
+* [[Red Text Inconsistency Fix|Red Text Inconsistency Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
 * [[Refill Vendors|RefillVendors]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]
