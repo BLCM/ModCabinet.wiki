@@ -2,6 +2,7 @@
 
 * [[AjaxOgre|Ajax-Ogre-By-Alex]] By [[Alex|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Alex]]
 * [[Ak-47|Ak-47]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
+* [[Araignee|Araignee]] by [Kazy (Sheep)](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Kazy)
 * [[Bastard|Bastard]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Darlin'|Darlin']] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Fusillade|Fusillade]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
