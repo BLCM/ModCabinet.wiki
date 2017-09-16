@@ -1,3 +1,5 @@
+[[← Go back|Kazy (Sheep)]]
+
 ![Araignée Image](https://cdn.discordapp.com/attachments/294502426302742529/334749644695273482/arignee.png)
 ### Legendary Dahl Assault Rifle
 > _Step into my parlor s'il vous plaît?_
