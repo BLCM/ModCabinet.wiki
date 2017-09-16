@@ -1,4 +1,4 @@
-[[← Go back|Kazy (Sheep)]]
+[[← Go back|Assault Rifles]]
 
 ![Araignée Image](https://cdn.discordapp.com/attachments/294502426302742529/334749644695273482/arignee.png)
 ### Legendary Dahl Assault Rifle
