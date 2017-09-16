@@ -11,9 +11,9 @@ _Created by [[Kazy (Sheep)|Kazy (Sheep)]]_
 V. 1.0: [![Red Text Fix](https://i.imgur.com/xQWbG4u.png)](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Quality%20of%20Life%20Mods/RedTextFix.txt)|
 ----|
 ## Table of Contents
-[• Description](https://github.com/BLCM/ModCabinet/wiki/Araignée#description)
+[• Description](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Fix#description)
 ----|
-[• **Trivia**](https://github.com/BLCM/ModCabinet/wiki/Araignée#trivia) |
+[• **Trivia**](https://github.com/BLCM/ModCabinet/wiki/Red-Text-Inconsistency-Fix#trivia) |
 
 ***
 
