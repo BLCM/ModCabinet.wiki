@@ -1,13 +1,13 @@
 # Screenshots
-A Dahl SMG with an Anarchy barrel.
-![DahlBarrel](http://i.imgur.com/W9iGnx7.jpg)
-A Hyperion SMG with a Double accessory.
-![HyperionAccessory](http://i.imgur.com/vAjZZJ8.jpg)
+A Dahl SMG with a Double accessory.
+![Double]([https://i.imgur.com/1tUpZZ2.jpg)
+A Hyperion SMG with an Anarchy barrel.
+![Anarchy](https://i.imgur.com/V2UQJkB.jpg)
 A complete Bandit Double Anarchy.
-![DoubleAnarchy](http://i.imgur.com/o9t125r.jpg)
+![DoubleAnarchy](https://i.imgur.com/Gwa3aIe.jpg)
 
 # Download
-[Double Anarchy](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/DoubleAnarchyV2.txt)|
+[Double Anarchy](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/DoubleAnarchyV4.txt)|
 ----|
 
 ## Description
@@ -17,4 +17,4 @@ Together they form Double Anarchies.
 Prefixes changed to match Pistol double accesory prefix.
 
 ## Note
-S&S Forever v8/S&S Lite, Old Hyperion, and S&S/Old Compatibility fixes at the bottom of the file.
+S&S Forever/S&S Lite and Old Hyperion fixes are at the bottom of the file.
