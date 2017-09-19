@@ -1,6 +1,6 @@
 # Screenshots
 A Dahl SMG with a Double accessory.
-![Double]([https://i.imgur.com/1tUpZZ2.jpg)
+![Double](https://i.imgur.com/1tUpZZ2.jpg)
 A Hyperion SMG with an Anarchy barrel.
 ![Anarchy](https://i.imgur.com/V2UQJkB.jpg)
 A complete Bandit Double Anarchy.
