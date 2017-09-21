@@ -1,7 +1,7 @@
 # Screenshots
-A Dahl (Improved) Dart.
+A Vladof (Improved) Dart.
 ![Improved Dart](https://i.imgur.com/WBhMkAm.jpg)
-A Dahl Plasma Pistol.
+A Vladof Plasma Pistol.
 ![Plasma Pistol](https://i.imgur.com/gJo6bqa.jpg)
 
 # Download
