@@ -13,6 +13,6 @@ Very rare weapon
 ----|
 
 ## Description
-Brings back some old gold from Borderlands Pre-Sequel in the form of the Old Hyperion weapons, both visually (for standard items) and statistically (all weapons).
+Brings back some old gold from Borderlands Pre-Sequel in the form of the Old Hyperion weapons, both visually and statistically for all standard Hyperion weapons.
 
 
