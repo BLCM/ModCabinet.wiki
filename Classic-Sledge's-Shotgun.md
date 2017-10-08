@@ -1,5 +1,6 @@
 # Screenshot
-![Classic Sledge's Shotgun](http://i.imgur.com/7aWswso.jpg)
+![Classic Sledge's Shotgun](https://i.imgur.com/NHxBRj1.jpg)
+![Yellow Skin](https://i.imgur.com/K5hmFFb.jpg)
 
 # Download
 [Classic Sledge's Shotgun](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ClassicSledgeV3.txt)|
@@ -18,6 +19,7 @@ Decreased reload speed.
 2-shot magazine regardless of variants; consumes one ammo per shot.
 Always spawns with a Bayonet (but does not erase non-bayonet variants).
 Knockback returns!
+Two options for skins.
 
 
 ## Notes
