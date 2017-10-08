@@ -19,7 +19,7 @@ Decreased reload speed.
 2-shot magazine regardless of variants; consumes one ammo per shot.
 Always spawns with a Bayonet (but does not erase non-bayonet variants).
 Knockback returns!
-Two options for skins.
+Two options for skins. Red skin on by default.
 
 
 ## Notes
