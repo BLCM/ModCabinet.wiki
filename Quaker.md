@@ -2,7 +2,7 @@
 ![Quaker](http://i.imgur.com/ZNvfBRq.jpg)
 
 # Download
-[Quaker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Quakerv3.txt)|
+[Quaker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/QuakerV3.txt)|
 ----|
 
 ## Description
