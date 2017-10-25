@@ -17,3 +17,6 @@ Projectile visually looks like a railgun beam.
 Dual element - Shock projectile, fire splash.
 Large splash radius.
 Significantly increased splash damage.
+
+Note;
+There is an option to change the splash damage into a nova. It is off by default since it can get annoying when aiming at enemies.
