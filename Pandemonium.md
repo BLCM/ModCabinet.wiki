@@ -6,18 +6,10 @@ http://imgur.com/a/mhrTH
 [Pandemonium](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium.txt) |
 ----|
 
-[Weapons Only](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium%20(Weapons%20Only).txt) | [Grenades Only](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium%20(Grenades%20Only).txt) | [Relics Only](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium%20(Relics%20Only).txt) | [Shields Only](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium%20(Shields%20Only).txt)
-----|----|----|----
-
-
 # Description
 Makes every weapon able to spawn with any barrel, element, accessory, etc. of their respective weapon type. Also enables two accessories on nearly all weapons.
 Shields, grenades, and relics are also randomized, to various degrees of effectiveness. Not everything will work correctly (or at all).
 In short, complete chaos.
-
-
-## SEPARATED VERSIONS
-If you don't want the whole package, there are versions that only randomize weapons, shields, grenades, and relics.
 
 ## DISAPPEARING WEAPONS/ITEMS
 If a weapon/item spawns with a barrel/part from a DLC, and the gun/item itself isn't from that DLC, the barrel/part will disappear the next time you load that save file.
