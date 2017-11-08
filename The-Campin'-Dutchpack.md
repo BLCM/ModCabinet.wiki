@@ -6,10 +6,7 @@ https://imgur.com/a/Bvmlb
 ----|
 
 # Description
-Replaces a large number of items in the game with ports and interpretations of ThaCampin'Dutchman's arsenal from Borderlands 1. Contents include;
-48 weapons
-7 shields
-17 Class Mods
+Replaces a large number of items in the game with ports and interpretations of ThaCampin'Dutchman's arsenal from Borderlands 1. Contents include 48 weapons, 7 shields, and 17 Class Mods. More details in the download link.
 
 Notes;
 Some items have options available to them, such as which item it replaces, or an alternate skin and such.
