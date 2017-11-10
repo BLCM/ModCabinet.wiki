@@ -6,7 +6,7 @@
 ----|
 
 ## Description
-Turns the Landscaper into a recreation of the Borderlands 1 Hammer.
+Turns the Landscaper (or the Hammer) into a recreation of the Borderlands 1 Hammer.
 
 Features;
 Increased projectile count.
