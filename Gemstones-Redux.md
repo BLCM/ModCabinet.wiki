@@ -1,19 +1,19 @@
 # Screenshot
-![Tiger's Eye](http://i.imgur.com/9igrp4y.jpg)
-![EmeraldImproved](http://i.imgur.com/tH6rNx8.jpg)
-![Ruby](http://i.imgur.com/fG8ewh8.jpg)
+![Tiger's Eye]([img]https://i.imgur.com/sKVZQgo.jpg)
+![Malachite](https://i.imgur.com/aCmjj9S.jpg)
+![Ruby](https://i.imgur.com/wnQwjEY.jpg)
 ![Gold](http://i.imgur.com/IOuG7wO.jpg)
 ![Sapphire](http://i.imgur.com/AbB1kaB.jpg)
 ![Opal](http://i.imgur.com/VhavVCJ.jpg)
 ![Hematite](http://i.imgur.com/d7Zpvux.jpg)
-![Alexandrite](http://i.imgur.com/Fk0em0j.jpg)
+![Alexandrite](https://i.imgur.com/09W7PmJ.jpg)
 
 # Download
-[Gemstones Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstonesReduxV2.txt)|
+[Gemstones Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstonesReduxV3.txt)|
 ----|
 
 ## Description
-Replaces most of the gemstones with a new gem/mineral, and otherwise improves Emerald.
+Replaces the gemstone weapons with new gems/minerals.
 
 ### Bandit — Tiger's Eye — Orangish
 ### Dahl — Emerald — Green
