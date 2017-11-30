@@ -1,5 +1,5 @@
 # Screenshot
-![Tiger's Eye]([img]https://i.imgur.com/sKVZQgo.jpg)
+![Tiger's Eye](https://i.imgur.com/sKVZQgo.jpg)
 ![Malachite](https://i.imgur.com/aCmjj9S.jpg)
 ![Ruby](https://i.imgur.com/wnQwjEY.jpg)
 ![Gold](http://i.imgur.com/IOuG7wO.jpg)
