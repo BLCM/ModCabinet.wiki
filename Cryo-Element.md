@@ -12,11 +12,11 @@ Features; +125% movement slowdown, +250% melee damage, +200% explosive damage, +
 Includes reskins for the Grog Nozzle and Slagga (which was renamed to Freeza). Off by default.
 
 It also includes Pre-Sequel weapon replacers for the following (all of which are off by default);
-Chulainn - Frostfire
-Pyrophobia - Cryophobia
-Fastball - Snowball (but still able to spawn in the other elements)
-Gub - Zim
-Lascaux - Fridgia
+Chulainn - Frostfire.
+Pyrophobia - Cryophobia.
+Fastball - Snowball (but still able to spawn in the other elements).
+Gub - Zim.
+Lascaux - Fridgia.
 
 Credits;
 Aaron for the basic functions/attributes, the Pre-Sequel item ports, the reskins, some gfx, and prefix/title name changes.
