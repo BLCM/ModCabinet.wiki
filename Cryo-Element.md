@@ -1,5 +1,11 @@
 # Screenshots
-https://imgur.com/a/X74eB
+![Freeza](https://i.imgur.com/g9BzydW.jpg)
+![Grog](https://i.imgur.com/MC69itv.jpg)
+![Fridgia](https://i.imgur.com/z61MNBN.jpg)
+![Snowball](https://i.imgur.com/B7ubPgG.jpg)
+![Zim](https://i.imgur.com/3DAyq6A.jpg)
+![Frostfire](https://i.imgur.com/zYuhU6c.jpg)
+![Cryophobia](https://i.imgur.com/7aFDCsG.jpg)
 
 # DOWNLOAD
 [Cryo Element](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CryoElement.txt) |
