@@ -2,7 +2,7 @@
 ![CHOPPER](https://i.imgur.com/bbZZATX.jpg)
 
 # Download
-[Goldfinger](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ChopperStyleCHOPPER.txt)|
+[Chopper-Style CHOPPER](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ChopperStyleCHOPPER.txt)|
 ----|
 
 ## Description
