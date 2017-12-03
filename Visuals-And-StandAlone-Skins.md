@@ -7,7 +7,7 @@
 * [[Gemstones Redux|Gemstones Redux]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Goldfinger|Goldfinger]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hawkeye UCP|Hawkeye UCP]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Chopper-Style CHOPPER|Chopper CHOPPER]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Chopper-Style CHOPPER|Chopper-Style CHOPPER]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Jakobs Skin Overhaul|JakobsSkinOverhaul]] by [IK4MS](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/IK4MS)
 * [[Little Evie Alternative|Little Evie Alternative]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Norfleet Plus|Norfleet Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
