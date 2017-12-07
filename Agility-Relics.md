@@ -12,7 +12,7 @@ Heart of the Ancients
 Replaces the largely uselss Tenacity relics with Agility relics; Relics that increase your movement speed and jump height. Also adjusts the Heart of the Seraph relics to boost speed and jump height as well.
 
 NOTE;
-Movement speed won't appear on the UI of the relic unless you have the Community Patch activated.
+If you have the version of the Opportunity relic that buffs shop timer instead of movement speed from the Unofficial Community Patch, the movement speed would not appear correctly on the relic. So there's an option to enable those UI bits without implementing the movement speed buffs of the alternate Opportunity relic (Enabled by default. It'll still make shop timers go faster, but you won't be able to see it as a stat on the relic.)
 
 Credits;
 Nocturni - For making the jump attribute a reality.
