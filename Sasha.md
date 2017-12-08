@@ -1,9 +1,9 @@
 # Screenshot
 
-![Sasha](http://i.imgur.com/zP5djhP.jpg)
+![Sasha](https://i.imgur.com/puY9hUb.jpg)
 
 # Download
-[Sasha](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SashaV2.txt)|
+[Sasha](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SashaV3.txt)|
 ----|
 ## Description
 Turns the CHOPPER into a weapon inspired by the Heavy's weapon of choice.
