@@ -16,6 +16,7 @@
 * [[Nemesis|Nemesis]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Pepperbox|Pepperbox]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Reaper|Reaper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Smasher|Smasher]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Scorcher|Scorcher]] By [AxxroyTovu](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu)
 * [[T4s-R|T4s-R]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Teapot Remastered|Teapot Remastered]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
