@@ -1,8 +1,8 @@
 # Screenshots
-Common weapon
-![Standard damage comparison](https://i.imgur.com/HJKZY47.jpg)
-Uncommon weapon
-![Shotgun damage comparison](https://i.imgur.com/qzAuayI.jpg)
+Standard weapons
+![Standard](https://i.imgur.com/HJKZY47.jpg)
+Shotguns
+![Shotgun](https://i.imgur.com/qzAuayI.jpg)
 
 
 # Download
