@@ -1,5 +1,5 @@
 # Screenshots
-![Hawk](https://i.imgur.com/b5AtHOT.jpg)
+![Hawk](https://imgur.com/AorUrD8.jpg)
 ![Shiny](https://imgur.com/1PuysDo.jpg)
 
 # Download
