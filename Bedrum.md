@@ -1,5 +1,5 @@
 # Screenshot
-![Bedrum](http://i.imgur.com/aY0EyCh.jpg)
+![Bedrum](https://imgur.com/erDBvhT.jpg)
 
 # Download
 [Bedrum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Bedrum.txt)|
