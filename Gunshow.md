@@ -10,7 +10,7 @@
 Turns Gwen's Head into a joke weapon
 
 Features;
-As many firing modes as I could cram into one gun.
+Lots of firing modes in one gun.
 
 ## Note
 Uses the Hammer Buster firing mode (Hammer Buster has been given a normal firing mode.)
