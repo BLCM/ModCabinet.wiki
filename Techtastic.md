@@ -1,7 +1,7 @@
 # Screenshots
 ![Hawk](https://imgur.com/AorUrD8.jpg)
 ![Shiny](https://imgur.com/1PuysDo.jpg)
-![Chop](https://imgur.com/5lPIdRb.jpg)
+![Shred](https://imgur.com/jzpIj9l.jpg)
 ![Patriot](https://imgur.com/8eTQXmt.jpg)
 
 # Download
