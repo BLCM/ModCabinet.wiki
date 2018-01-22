@@ -4,12 +4,285 @@
 ----|----
 
 ## Version
-v3.1
+v4.0
 
 # Description
 Community patch is a pack of many balance fixes, improved drop pools for many bosses, som quality of life stuff like eridium autopickup etc. Many mods is written with community patch in mind, so this is pretty much must-have mod.
 
 # Changelog
+#### v4.0
+
+## Items
+### Weapons
+
+1.	Actual weapon buffs (Morningstar, Orc, Grog Nozzle, Ogre and Evil Smasher) now have their buffs tracked in the buff bar.
+2.	Buffed Hyperion matching Grip bonus.
+
+### Assault Rifles
+
+1.	Reverted the Ogres buff.
+2.	Fixed the Stompers Critical Hit Damage and made it a Gatling Gun.
+3.	Removed the Self Damage from the Boom Puppy and further buffed it.
+4.	Buffed the Scorpio.
+5.	Buffed the Seeker even further.
+
+### Snipers
+
+1.	Gave the Chère-amie Splash Damage, gave it proper matching Barrel bonuses, increased its Healing to 4% and gave it the Maliwan crosshair when aiming down sights (Reduced Transfusion heals from 15% to 7% to compensate).
+2.	Made the Storm deal actual Splash Damage.
+3.	Buffed the Buffalo.
+
+### Launchers
+
+1.	Increased the 12 Pounders Magazine Size by 1.
+2.	Made the Ahab deal Explosive Damage.
+3.	Made the Hive consume 2 Ammo per Shot instead of 4.
+4.	Buffed the Bunnys Damage, Fire Rate and Magazine Size and removed the Self Damage.
+5.	Buffed the Mongol.
+
+### Shotguns
+
+1.	Made the Flayer an optional replacement (can be enabled with the Filter Tool).
+2.	Removed the Critical Hit Damage Prefix from E-Tech shotguns and the Carnage because they cant Crit (existing E-Tech shotguns and Carnages with Critical Hit Damage Prefix arent affected by this).
+3.	Reverted the Twister buff.
+4.	Made the Slow Hand / Retcher / SWORDSPLOSION!!! always have 3 Projectiles regardless of Prefix.
+5.	Further buffed the Carnages Vertical Grip Damage increase.
+6.	Removed the Damage Penalty of the Triquetra.
+7.	Buffed the Tidal Wave.
+8.	Buffed Hyperion Shotguns with Torgue/Bandit Barrels.
+
+### Pistols
+
+1.	Made the projectiles of E-Tech Spikers and the Dahlminator detonate instantly.
+2.	Reverted the Hornet buff.
+3.	Reduced the Weapon Spread Pattern of the Infinity.
+4.	Buffed the Stalker.
+5.	Buffed the Rex.
+6.	Buffed the Pocket Rocket.
+7.	Buffed the Shotgun Fibber.
+
+### SMGs
+
+1.	The Torrent returns as an optional replacement for the Emperor (can be enabled with the Filter Tool).
+2.	Fixed the Orc being treated as a Dahl weapon instead of a Bandit weapon.
+3.	Halved the chance for the Crit to drop out of your hands.
+4.	Buffed Tediore SMG Barrels.
+5.	Made the Bone Shredder consume 2 Ammo per Shot and slightly reduced its Accuracy.
+
+### Shields
+
+1.	Made the Naught an optional replacement (can be enabled with the Filter Tool).
+2.	Made the Bigg Thumppr an optional replacement (can be enabled with the Filter Tool).
+3.	Added an optional module to reduce the visual clutter of the Flame of the Firehawk. (Thanks the_Nocturni!)
+4.	Fixed a typo on Shields with the Grounded Prefix.
+5.	Removed the Self Damage of the Cradle, made the shield toss faster and set the Shield Recharge Delay to a fixed 0.86 seconds.
+6.	Buffed the Pot o Gold. Has a chance to drop Eridium now and a very rare chance to drop an Eridium Stack.
+
+### Grenades
+
+1.	Halved the Contraband Sky Rockets self damage.
+2.	Buffed Captain Blades Midnight Stars damage by 200% and increased its Blast Radius by 68.75%.
+3.	Buffed MIRV Grenades.
+4.	Buffed the Nasty Surprise.
+5.	Buffed the Breath of Terra.
+6.	Buffed the Rolling Thunder.
+7.	Buffed the Kiss of Death.
+8.	Buffed the Leech.
+
+### Relics
+
+1.	Made the Movement Speed change to the Lucrative Opportunity optional (can be enabled with the Filter Tool).
+2.	Buffed the original Lucrative Opportunity to reduce Shop Timer Rate down to ~15 seconds.
+
+### COMs
+
+1.	Fixed the Class Mod Titles of changed COMs.
+2.	Changed the Slayer of Terramorphous COMs to boost Incendiary Damage instead of Burn Damage, boosting both Impact and Damage over Time.
+3.	Implemented SirUmneis Presentation Arrays and Icons for COMs.
+
+#### Axton COMs
+
+1.	Axtons Slayer of Terramorphous COM now boosts Sentry, Able, Impact, Battlefront and Pressure instead of Onslaught, Able, Impact, Healthy and Preparation.
+2.	Legendary Grenadier COM returns as an optional replacement for the Legendary Pointman COM (can be enabled with the Filter Tool).
+3.	Shock Trooper COM now boosts Kill Skill Duration and Shield Recharge Rate.
+
+#### Maya COMs
+
+1.	Mayas Slayer COM now boosts Inertia, Immolate, Helios, Chain Reaction and Blight Phoenix instead of Ward, Inertia, Minds Eye, Wreck and Elated.
+
+#### Salvador COMs
+
+1.	Raider COM boosts Weapon Accuracy in general instead of Assault Rifle Weapon Accuracy.
+2.	Renegade COM now boosts Pistol Accuracy instead of reducing it.
+
+#### Zer0 COMs
+
+1.	Zer0s Slayer COM now boosts 0ne Sh0t 0ne Kill, Grim, Ambush, Innervate and Killing Bl0w instead of HeadSh0t, 0ne Sh0t 0ne Kill, Fast Hands, Grim and Killing Bl0w.
+2.	Stalker COM now boosts Vel0city instead of C0unter Strike.
+3.	Infiltrator COM now boosts Rising Sh0t and Backstab instead of Unf0reseen and Ir0n Hand.
+4.	Shot COM now boosts Vel0city instead of 0ptics.
+5.	Rogue COM now boosts Fearless instead of Like The Wind.
+
+#### Gaige COMs
+
+1.	Gaiges Slayer COM now boosts Electrical Burn, Evil Enchantress, Interspersed Outburst, Preshrunk Cyberpunk and Typecast Iconoclast instead of Cooking Up Trouble, Fancy Mathematics, The Better Half, Interspersed Outburst and Preshrunk Cyberpunk.
+2.	Reverted the Prodigy COM change from a previous patch version (boosts More Pep again instead of Smaller, Lighter, Faster)
+
+#### Krieg COMs
+
+1.	Kriegs Slayer COM now boosts Blood Filled Guns, Feed the Meat, Burn Baby Burn, Pain is Power and Elemental Elation instead of Feed the Meat, Thrill of the Kill, Strip the Flesh, Burn Baby Burn and Flame Flare.
+
+### Visuals
+
+1.	Implemented Sheeps Legendary COM Reskin to make them resemble more like their non-Legendary counterparts.
+2.	Fixed an issue with Tunguskas Elemental Glow color.
+3.	Fixed the skin of purple Bandit grenades.
+4.	Gave the CHOPPER a new skin (Thanks Aaron0000!).
+5.	Gave the Infection a new skin (Thanks Aaron0000!).
+6.	Fixed the Cobras skin (Thanks Aaron0000!).
+7.	Fixed the Interfacers skin (Thanks Aaron0000!).
+8.      Gave Seraph Shields pink emissive glow instead of purple (Thanks Aaron0000!).
+9.	Gave some Relics better glow (Thanks Mike!).
+
+
+## LOOT, DROP AND GENERAL CHANGES
+### General Changes
+
+1.	Added an optional module to make Ammo Purchases refill the whole Ammo type with one purchase (Thanks Jim Raven!)  (can be enabled with the Filter Tool).
+2.	Added new Items to the loading screen display and removed White / Green items from them.
+3.	Made Assault Rifle Ammo Drops give you to 21/42 Ammo instead of 18/36.
+4.	Made Hyperion Chests have Shields in them sometimes.
+5.	Made Hyperion Contract #873 repeatable.
+6.	Made Walking The Dog repeatable.
+7.	Made Treasure of The Sands repeatable.
+8.	Made You. Will. Die. (Seriously.) be level 38 in Normal Mode, making Terramorphous the Invincible level 40 in Normal Mode.
+9.	Fixed the Hyperius Gate Glitch (more or less).
+10.	Made Buttstalion only drop Rares and above Gear.
+11.	Made the Bagman respawn.
+12.	Made No-Beard respawn.
+13.	Made Deckhand respawn.
+14.	Made Benny The Booster respawn.
+15.	Made Toothless Terry respawn.
+16.	Made Der Monstrositat respawn.
+17.	Made Rakkanoth respawn.
+18.	Made Arguk the Butcher respawn.
+19.	Made Sully the Blacksmith respawn.
+20.	Made Axel, Tribute of Opportunity respawn.
+21.	Made Rose, Tribute of Opportunity respawn.
+22.	Made BLNG Loader respawn.
+
+### Loot and Drop Changes
+
+1.	Made Knuckledragger able to world drop.
+2.	Made Boll able to world drop.
+3.	Made the Torgue DLC Vault Explosion drop E-Techs and increased its Legendary drop chance.
+4.	Flinter no longer drops the Volcano.
+5.	The Sheriff of Lynchwood no longer drops the Fire Bee.
+6.	Badass Pirates no longer drop the Stinkpot.
+7.	Cursed Pirates no longer drop Cursed Gear.
+8.	H3RL-E no longer drops the Pimpernel and the Sand Hawk.
+9.	Arizona no longer drops the Flakker.
+10.	Dribbles no longer drops the Badaboom.
+11.	Mister Boney Pants Guy no longer drops the Gub.
+12.	Hyperius the Invincible no longer drops the Fibber and instead has a chance to drop the Black Hole now.
+13.	Hyperius the Invincible now has a chance to drop any of the DLC 1 Seraph Items.
+14.	Master Gee the Invincible now has a chance to drop any of the DLC 1 Seraph Items.
+15.	Pyro Pete now has a chance to drop any of the DLC 2 Seraph Items.
+16.	Dexiduous the Invincible no longer drops the Hive, Lady Fist and Flayer / Tidal Wave.
+17.	Moved most of Zer0s Heads and Skins to Bad Maw (to basically allow all of the following loot pool changes).
+18.	Fixed loot pool changes affecting vanilla drop chances (eg. Shredifier on Bone Head affecting the Bone Shredder drop chance)
+19.	Dexiduous the Invincible now always drop one DLC 3 Seraph item.
+20.	Warlord Slog now always drops the Orc.
+21.	Made the Tiny Tina DLC Dragons Raid always drop 4 Gemstone Weapons and added the Seeker to the loot pool.
+22.	Flinter has a chance to drop the RokSalt now.
+23.	Madame Von Bartlesby has a chance to drop the Teapot now.
+24.	Prospector Zeke has a chance to drop the Pitchfork and the Fluster Cluck now.
+25.	Smash-Head has a chance to drop the Roaster now.
+26.	Mobley and Gettle have a chance to drop Moxxis Endowment now.
+27.	Old Slappy has a chance to drop the Octo now.
+28.	Henry has a chance to drop the Deadly Bloom now.
+29.	Son of Mothrakk has a chance to drop the Trespasser now.
+30.	Mad Dog has a chance to drop the Bane now.
+31.	Deputy Winger has a chance to drop the Deputys Badge and the Order now.
+32.	Geary has a chance to drop the Volcano now.
+33.	Mortar has a chance to drop the Evil Smasher now.
+34.	Dukinos Mom has a chance to drop the Buffalo now.
+35.	Saturn has a chance to drop the Lady Fist and the Tidal Wave / Flayer now.
+36.	Grendel has a chance to drop the Rapier now.
+37.	Tinkles has a chance to drop the Orphan Maker now.
+38.	Deckhand has a chance to drop the Jolly Roger now.
+39.	Benny The Booster has a chance to drop the Sand Hawk now.
+40.	Toothless Terry has a chance to drop the Pimpernel now.
+41.	P3RV-E has a chance to drop the Bad Touch now.
+42.	H3RL-E has a chance to drop Captain Blades Midnight Star and Captain Blades Manly Man Shield now.
+43.	Motor Mama has a chance to drop the Kitten now.
+44.	Dribbles has a chance to drop the Stomper now.
+45.	Der Monstrositat has a chance to drop the CHOPPER now.
+46.	Mister Boney Pants Guy has a chance to drop the Bunny now.
+47.	Unmotivated Golem has a chance to drop the SWORDSPLOSION!!! now.
+48.	King Aliah, King Crono, King Nazar and King Seth have a chance to drop the Emperor now.
+49.	Mimics have a chance to drop the Fibber now.
+50.	Arguk the Butcher has a chance to drop the Crit now.
+51.	Sully the Blacksmith has a chance to drop the Fire Bee now.
+52.	Fiona, Tribute of Sanctuary has a chance to drop the Scorpio now.
+53.	Max, Tribute of Sanctuary has a chance to drop the Lucrative Opportunity now.
+54.	Strip, Tribute of Southern Shelf has a chance to drop the Bonus Package and the KerBlaster now.
+55.	Flay, Tribute of Southern Shelf has a chance to drop the Thunderball Fists and the Hornet now.
+56.	Fuse, Tribute of Frostburn has a chance to drop the HellFire and the Neogenator now.
+57.	Cynder, Tribute of Frostburn has a chance to drop the Pyrophobia and the Flame of the Firehawk now.
+58.	Garret, Tribute of Lynchwood has a chance to drop the Order and the Deputys Badge now.
+59.	Annie, Tribute of Lynchwood has a chance to drop the Law and the Sheriffs Badge now.
+60.	Axel, Tribute of Opportunity has a chance to drop the Nasty Surprise, the Invader and Shield 1340 now.
+61.	Rose, Tribute of Opportunity has a chance to drop the Bitch, the Black Hole and Shotgun 1340 now.
+62.	Moretus, Tribute of Sawtooth Cauldron has a chance to drop the Evil Smasher now.
+63.	Sigmand has a chance to drop the Landscaper now.
+64.	Ikaroa has a chance to drop the Veritas now.
+65.	Moby has a chance to drop the Aequitas now.
+66.	Fire Crakn has a chance to drop the Chulainn now.
+67.	Rue, The Love Thresher has a chance to drop the Triquetra now.
+68.	Drunk Thresher have a chance to drop the Sloth now (Yeah, boozell do that to ya).
+69.	BLNG Loader has a chance to drop Sledges Shotgun now.
+70.	Bridget Hodunk has a chance to drop the Kiss of Death now.
+71.	Colin Zaford has a chance to drop the Rubi now.
+
+## CHARACTER SKILLS
+
+1.	Fixed lots of Skill Presentations and Descriptions.
+
+### Axton
+
+1.	Grenadier: Now also boosts Grenade Damage by 3% per point.
+2.	Double Up: Increased the Turret Slag Chance by 50%.
+3.	Overload: Now also boosts Ammo Carrying Capacity by 3% per point.
+4.	Last Ditch Effort: Now also boosts Fight For Your Life Time by 8% per point.
+5.	Phalanx Shield: Increased the size of the shield by 25%.
+
+### Maya
+
+1.	Quicken: Now also boosts Weapon Swap Speed by 6% per point.
+2.	Sustenance: Increased Health Regeneration to up to 0.6% per point instead of 0.4%.
+
+### Salvador
+No changes.
+
+### Zer0
+
+1.	Fixed 0ptics Aim Steadiness not working properly.
+2.	0ne Sh0t 0ne Kill: Now appears in the buff bar.
+3.	Grim: Reduced Action Skill Cooldown Rate to 2% per point instead of 4%.
+4.	Like The Wind: No longer increases Gun / Melee damage, instead adds chance to avoid Elemental Status Effects by 5% per point.
+
+### Gaige
+
+1.	Shock and AAAGGGGHHH: Reduced Reload Speed to 10% instead of 25%.
+2.	Smaller, Lighter, Faster: Increased Reload Speed from 6% per point to 8%.
+
+### Krieg
+
+1.	Reduced the blinding effect on Silence the Voices.
+2.	Flame Flare: Now also boosts Burn Damage Resistance by 15% per point.
+
+
 Full changelog version made by Kooby containing all Borderlands 2 Community Patch changes. 
 
 Note: Missing numbers mean it's not a percent increase but an attribute/type change. For other missing stuff, blame Shadow and/or the_Nocturni :]
