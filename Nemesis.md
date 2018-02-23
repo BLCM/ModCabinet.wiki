@@ -8,7 +8,7 @@
 ## Description
 Replaces the "Shotgun" Fibber. Barrel will look like a Dahl barrel.
 
-If you don't want to use the visuals or name/red text, disable the lines mentioned in the file.
+If you don't want to use the name/red text, disable the lines mentioned in the file.
 
 Features;
 Minor increase in accuracy.
@@ -19,6 +19,6 @@ Dual element - Element of choice, shock splash.
 Aiming down sights and shooting will burst fire the entire magazine.
 Spread pattern is in the shape of a diamond.
 
-##Note
+## Note
 Uses the splash of the Twister to achieve the shock splash regardless of element. Any mod that modifies the splash of thw Twister will end up modifying this mod too.
 
