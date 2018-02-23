@@ -1,11 +1,13 @@
 # Screenshot
 
 "Shotgun" Fibber
-!["Shotgun" Fibber](http://i.imgur.com/oalhWWQ.jpg)
+!["Shotgun" Fibber](https://i.imgur.com/L7eshlh.jpg)
 "Ricochet" Fibber
-!["Ricochet" Fibber](http://i.imgur.com/GjZ1u80.jpg)
+!["Ricochet" Fibber](https://i.imgur.com/6g8rYAd.jpg)
 "Critical" Fibber
-!["Critical" Fibber](http://i.imgur.com/Jba4jIJ.jpg)
+!["Critical" Fibber](https://i.imgur.com/imqhRJl.jpg)
+Fibbers
+!![Fibbers](https://i.imgur.com/lV9fMe1.jpg)
 
 # Download
 [Honest Fibbers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HonestFibbers.txt)|
