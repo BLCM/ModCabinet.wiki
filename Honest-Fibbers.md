@@ -7,7 +7,7 @@
 "Critical" Fibber
 !["Critical" Fibber](https://i.imgur.com/imqhRJl.jpg)
 Fibbers
-!![Fibbers](https://i.imgur.com/lV9fMe1.jpg)
+![Fibbers](https://i.imgur.com/lV9fMe1.jpg)
 
 # Download
 [Honest Fibbers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HonestFibbers.txt)|
