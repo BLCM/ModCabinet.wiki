@@ -3,9 +3,9 @@
 "Shotgun" Fibber
 !["Shotgun" Fibber](https://i.imgur.com/L7eshlh.jpg)
 "Ricochet" Fibber
-!["Ricochet" Fibber](https://i.imgur.com/6g8rYAd.jpg)
+!["Ricochet" Fibber](https://i.imgur.com/K418KlN.jpg)
 "Critical" Fibber
-!["Critical" Fibber](https://i.imgur.com/imqhRJl.jpg)
+!["Critical" Fibber](https://i.imgur.com/dvcnI0p.jpg)
 Fibbers
 ![Fibbers](https://i.imgur.com/lV9fMe1.jpg)
 
