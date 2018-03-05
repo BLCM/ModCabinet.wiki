@@ -1,4 +1,4 @@
 [[← Go back|Borderlands-2]]
 
-* [Peaceful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads/Peaceful.txt) by [MagicGonads](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads)
 * [BL2 Better Loot](https://github.com/BLCM/ModCabinet/wiki/BL2-Better-Loot) by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
+* [Peaceful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads/Peaceful.txt) by [MagicGonads](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads)
