@@ -1,0 +1,17 @@
+# Download / Detailed Info
+
+[Guaranteed Varkid Evolution](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Guaranteed%20Varkid%20Evolution) |
+----|
+
+**Current Version:** v1.0.0
+
+# Description
+
+This is a mod which sets the evolution probability of varkids to 100% regardless of player count and playthrough. This means that every varkid will be sure to evolve to its next stage, so long as it remains in a combat state. This would be mostly useful if you're looking to farm Vermivorous but don't want to gamble on the spawn each time.
+
+See the above link for a README with full details.
+
+# Changelog
+
+**v1.0.0**, February 26, 2018:
+ * Initial public release
