@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.1.0
+**Current Version:** v1.1.1
 
 # Description
 
@@ -12,6 +12,9 @@ This mod aims to make loot in Borderlands 2 "better" in general. It's essentiall
 See the link above for a very thorough README containing all the details of what exactly the mod does.
 
 # Changelog
+
+**v1.1.1**, March 7, 2018 (commit `ac9af0507b5b28f51e00f15e047cb019b1fc93e9`):
+ * Fixed unlocking early-game elements for Maliwan Aquamarine Snipers on Windows
 
 **v1.1.0**, March 1, 2018 (commit `fc80506d9615f662faec63eadf3fdf0fae5e9d37`):
  * Added "Reasonable Drops" Variant, suffixed original with "Lootsplosion"
