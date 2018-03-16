@@ -4,6 +4,7 @@
 # Download
 [Burst-Fire Launchers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BurstFireRockets.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/BurstFireRockets.txt)|
 
 ## Description
 Replaces the accuracy accessory of Rocket Launchers. Changes it to give rocket launchers a 3-round burst fire at the cost of reduced damage and accuracy.
