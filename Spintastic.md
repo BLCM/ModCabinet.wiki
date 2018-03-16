@@ -6,6 +6,7 @@
 # Download
 [Spintastic](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Spintastic.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Spintastic.txt)|
 
 ## Description
 Vladof barrels just seem to make everything better (unless you're the Buffalo), so I made a lot of guns have Vladof barrels
