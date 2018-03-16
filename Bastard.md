@@ -4,6 +4,7 @@
 # Download
 [Bastard](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Bastardv3.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/BastardV3)|
 
 ## Description
 Recreates the Bastard Legendary Torgue Assault Rifle from Borderlands 1. Replaces the Boom Puppy.
