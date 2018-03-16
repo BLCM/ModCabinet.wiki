@@ -4,6 +4,7 @@
 # Download
 [Quaker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/QuakerV3.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Quakerv3.txt)|
 
 ## Description
 Turns the Roaster into the Quake Rocket Launcher (more or less).
