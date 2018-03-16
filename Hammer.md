@@ -4,6 +4,7 @@
 # Download
 [Hammer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HammerV3.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/HammerV3.txt)|
 
 ## Description
 Turns the Landscaper (or the Hammer) into a recreation of the Borderlands 1 Hammer.
