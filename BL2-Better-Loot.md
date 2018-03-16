@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.1.1
+**Current Version:** v1.2.0
 
 # Description
 
@@ -12,6 +12,29 @@ This mod aims to make loot in Borderlands 2 "better" in general. It's essentiall
 See the link above for a very thorough README containing all the details of what exactly the mod does.
 
 # Changelog
+
+**v1.2.0**, March 16, 2018 (commit `f5cb4c8cb8db8ad86ce24c69e2bdf2f0af98448e`):
+ * Fixed an issue where *Plan B* and *Bright Lights, Flying City* wouldn't reward
+   Weapon Slot SDUs on Playthrough 1.
+ * Buffed "weighted" pools used by some enemies for drops, to be in line with the rest
+   of the mod's drop weights (Marauders being the most obvious example).
+ * Changes in the "Reasonable Drops" variant:
+   * Nerfed chances of bosses dropping unique gear
+   * Nerfed relic drops a bit
+ * Set Grenades and Rocket Ammo to be available in the early game, both from vendors
+   and world drops
+ * Buffed Knuckledragger's drops: will drop from the badass pool, and his custom
+   pistol drops will use our improved weights rather than the vanilla game weights.
+ * Buffed the early-game shotgun chest (on leaving Windshear Waste) to use our
+   custom weights rather than the vanilla game weights.
+ * Enforced our blue-rarity lockers a little more thoroughly -- previously it was
+   just SMGs/Pistols forced to blue, and other item types (shields, grenades) pulled
+   from our main pools.
+ * Dumpsters, Bandit Coolers, and Cardboard Boxes will only ever spawn common weapons,
+   when they spawn weapons (previously they used the vanilla game's probabilities for
+   rarity)
+ * Refactor a lot of probability variables *(shouldn't actually have an effect on the
+   mod, though it was a pretty big internal change)*
 
 **v1.1.1**, March 7, 2018 (commit `ac9af0507b5b28f51e00f15e047cb019b1fc93e9`):
  * Fixed unlocking early-game elements for Maliwan Aquamarine Snipers on Windows
