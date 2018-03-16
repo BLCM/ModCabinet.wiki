@@ -4,6 +4,7 @@
 # Download
 [Heavy Shotgun Accessory](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HeavyShotgunsV2.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/HeavyShotgunsV2.txt)|
 
 ## Description
 Turns the vertical grip accessory into a bigger and badder accessory.
