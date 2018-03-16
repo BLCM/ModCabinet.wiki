@@ -4,6 +4,7 @@ https://imgur.com/a/Bvmlb
 # DOWNLOAD
 [The Campin' Dutchpack](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/TheCampin'Dutchpack.txt) |
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/TheCampin'Dutchpack.txt)|
 
 # Description
 Replaces a large number of items in the game with ports and interpretations of ThaCampin'Dutchman's arsenal from Borderlands 1. Contents include 48 weapons, 7 shields, and 17 Class Mods. More details in the download link.
