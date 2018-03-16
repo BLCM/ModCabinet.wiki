@@ -11,6 +11,7 @@ A Hyperion masher.
 # Download
 [Mashers](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/MashersV4.txt) |
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/MashersV4.txt)|
 
 # Description
 Changes the double accessory of all pistols into the (in)famous Masher accessory.
