@@ -5,6 +5,7 @@
 # Download
 [Classic Sledge's Shotgun](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ClassicSledgeV3.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/ClassicSledgeV3.txt)|
 
 ## Description
 Turns Sledge's Shotgun into a recreation of his weapon from Borderlands 1.
