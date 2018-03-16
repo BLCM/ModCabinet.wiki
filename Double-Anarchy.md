@@ -9,6 +9,7 @@ A complete Bandit Double Anarchy.
 # Download
 [Double Anarchy](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/DoubleAnarchyV4.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DoubleAnarchyv4.txt)|
 
 ## Description
 Changes the accuracy accessory of SMGs into the Double Accessory from Borderlands 1.
