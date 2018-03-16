@@ -5,6 +5,7 @@ http://imgur.com/a/mhrTH
 # Download
 [Pandemonium](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pandemonium.txt) |
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pandemonium.txt)|
 
 # Description
 Makes every weapon able to spawn with any barrel, element, accessory, etc. of their respective weapon type. Also enables two accessories on nearly all weapons.
