@@ -4,6 +4,7 @@
 # Download
 [Violator](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Violator.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Violator.txt)|
 
 ## Description
 Turns the Pocket Rocket into the Borderlands 1 Violator.
