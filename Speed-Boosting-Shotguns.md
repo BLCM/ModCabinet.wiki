@@ -4,6 +4,7 @@
 # Download
 [Speed Shotguns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SpeedShotguns.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/SpeedShotguns.txt)|
 
 ## Description
 Replaces the shotgun shell accessory of Shotguns. Changes it to boost movement speed instead of general boosts to stats.
