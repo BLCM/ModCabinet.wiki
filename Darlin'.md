@@ -4,6 +4,7 @@
 # Download
 [Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Darlin.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Darlin.txt)|
 
 ## Description
 Turns the Stomper into a "Moxxi" Jakobs Assault Rifle.
