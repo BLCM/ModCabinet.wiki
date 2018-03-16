@@ -8,6 +8,7 @@ Shotguns
 # Download
 [Jakobs Elements](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/JakobsElements.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/JakobsElements.txt)|
 
 ## Description
 Enables elemental parts to spawn on most Jakobs weaponry (with a doubled elemental damage penalty) excluding Common weapons and the Gearbox Sniper Rifle, Greed, Twister, Stinkpot, and Cobra.
