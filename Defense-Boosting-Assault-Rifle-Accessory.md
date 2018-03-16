@@ -4,6 +4,7 @@
 # Download
 [Tough ARs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ToughARs.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/ToughARs.txt)|
 
 ## Description
 Replaces the foregrip accessory of Assault Rifles. Changes it to boost damage resistance (35%) instead of recoil reduction.
