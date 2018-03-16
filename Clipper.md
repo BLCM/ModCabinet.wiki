@@ -4,6 +4,7 @@
 # Download
 [Clipper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Clipper.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Clipper.txt)|
 
 ## Description
 Turns the Tinderbox into a recreation of Nine Toe's signature sidearm, the Clipper.
