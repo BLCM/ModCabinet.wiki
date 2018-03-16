@@ -1,5 +1,5 @@
 # Screenshot
-![Punter](https://i.imgur.com/dFELiJH.jpg)
+![Punter](https://imgur.com/UNrWPGM.jpg)
 
 # Download
 [Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/PunterV3.txt)|
