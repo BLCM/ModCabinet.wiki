@@ -2,7 +2,7 @@
 ![Tiger's Eye](https://i.imgur.com/sKVZQgo.jpg)
 ![Malachite](https://i.imgur.com/aCmjj9S.jpg)
 ![Ruby](https://i.imgur.com/wnQwjEY.jpg)
-![Gold](http://i.imgur.com/IOuG7wO.jpg)
+![Gold](https://imgur.com/RkMReaC.jpg)
 ![Sapphire](http://i.imgur.com/AbB1kaB.jpg)
 ![Opal](http://i.imgur.com/VhavVCJ.jpg)
 ![Hematite](http://i.imgur.com/d7Zpvux.jpg)
