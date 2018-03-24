@@ -1,5 +1,5 @@
 # Gallery
-![THunderball Fists](https://imgur.com/6tfYHh3)
+![Thunderball Fists](https://imgur.com/6tfYHh3.jpg)
 https://imgur.com/a/cL4kY
 
 # Download
