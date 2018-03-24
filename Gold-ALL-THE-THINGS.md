@@ -1,0 +1,10 @@
+# Gallery
+https://imgur.com/a/cL4kY
+
+# Download
+[Gold ALL THE THINGS](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GoldALLTHETHINGS.txt)|
+----|
+
+## Description
+Makes every unique/legendary/pearlescent/seraph weapon golden. Because every game needs a gold pack (or something).
+Credits to Dave for the original UCP Gen 1 Pearlescent skins.
