@@ -1,6 +1,7 @@
 # Screenshots
 ![Revolver](https://i.imgur.com/mZSbW8r.jpg)
-[Gallery](https://imgur.com/a/gP1p6)
+[Gallery](https://imgur.com/a/gP1p6)|
+----|
 
 # Download
 [Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/RevolversV10.txt)|
