@@ -1,13 +1,15 @@
-# Screenshot
+# Screenshots
 ![Revolver](https://i.imgur.com/mZSbW8r.jpg)
+[Gallery](https://imgur.com/a/gP1p6)
 
 # Download
-[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/RevolversV9.txt)|
+[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/RevolversV10.txt)|
 ----|
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/RevolversV9.txt)|
 
 ## Description
-Changes the Jakobs pistol barrel to behave like the Revolvers of Borderlands 1. Includes options for Maggie, Greed, Rex, Unforgiven, and Unofficial Community Patch Judge (Off by default).
+Changes the Jakobs pistol barrel to behave like the Revolvers of Borderlands 1. Includes options for turning many pistols in the game (Borderlands 2 version only currently, but has some options for Jakobs pistols in Pre-Sequel) into Revolvers (and turns Gwen's Head into the Borderlands 1 Anaconda.) Off by default.
+
 
 Features;
 High damage.
