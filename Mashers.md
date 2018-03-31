@@ -25,7 +25,7 @@ Comes with custom prefixes: Jakobs = Mashin', Hyperion = Teamplay, Torgue = Sept
 NOTES:
 If using the 88 Fragnum replacer for the Unkempt Harold, there is a patch for it down below to make it function correctly as a Masher.
 If using the Community Patch, there is a fix for the Wanderlust to make it mash properly. Located at the bottom.
-If using the Revolvers patch, there is a fix for Maggie to make it mash properly. Located at the bottom.
+If using the Revolvers patch, there is a fix for Maggie and Unkempt Harold to make them mash properly. Located at the bottom.
 If using the Violator replacer for the Pocket Rocket, there is a patch for it down below to make it function correctly as a Masher.
 If using Atlas Reborn, be sure to re-activate the Infinity masher fix line. That, or activate mashers after Atlas Reborn.
 If using Infinity Beyond, be sure to re-activate the Infinity masher fix line. That, or activate mashers after Infinity Beyond.
