@@ -10,5 +10,3 @@
 * [[Quality of Life|Quality-Of-Life(TPS)]]
 * [[Visuals And Standalone Skin|Visuals-And-StandAlone-Skins(TPS)]]
 * [[Cheat Mods|Cheat-Mods(TPS)]]
-* [[WIP or In Need of Feedback|WIP(TPS)]]
-* [[Modders Resources|Modders-Resources(TPS)]]
