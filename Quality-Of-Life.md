@@ -5,6 +5,7 @@
 * [[Colorblind Rarity - Color Compatibility Fix|Colorblind Rarity - Color Compatibility Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
 * [[No Respec Cost|No Respec Cost]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[No Death Cost|No Death Cost]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
+* [[No Wasted COMs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Quicker Shop Resets|Quicker Shop Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Red Text Inconsistency Fix|Red Text Inconsistency Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
 * [[Refill Vendors|RefillVendors]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]
