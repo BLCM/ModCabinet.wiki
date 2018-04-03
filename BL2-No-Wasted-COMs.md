@@ -1,6 +1,6 @@
 # Download / Detailed Info
 
-[No Wasted COMs](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/No%20Wasted%20COMs) |
+[BL2 No Wasted COMs](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20No%20Wasted%20COMs) |
 ----|
 
 **Current Version:** v1.0.0
