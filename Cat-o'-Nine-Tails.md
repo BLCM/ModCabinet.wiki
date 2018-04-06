@@ -2,7 +2,7 @@
 ![Cat](http://i.imgur.com/RyexTDI.jpg)
 
 # Download
-[Bastard](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CatO'NineTails.txt)|
+[Cat o' Nine Tails](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CatO'NineTails.txt)|
 ----|
 
 ## Description
