@@ -4,6 +4,7 @@
 # Download
 [Synergizer](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Synergizer.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Synergizer.txt)|
 
 ## Description
 Turns Logan's Gun into a legendary "Synergy" (Vladof-barrel Hyperion) pistol.
