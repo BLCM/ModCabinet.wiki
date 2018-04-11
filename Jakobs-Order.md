@@ -15,4 +15,4 @@ Existing Orders will remain Vladof.
 Can spawn with elemental capacitors, unlike the Rough Rider.
 
 Note;
-There is an option to give the Order a Jakobs skin similar to the Rough Rider. This will however affect all Rare Roid shields.
+The Order uses the rare Roid skin, so using this mod's skin will affect all Rare Roid shields, unless you use the alternative skin which only recolors the Order instead of changing the pattern on it.
