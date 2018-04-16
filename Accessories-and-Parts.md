@@ -10,6 +10,7 @@
 * [[Gemstone E-Tech Weapons|Gemstone E-Tech Weapons]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Jakobs & Torgue E-Tech Weapons|Jakobs & Torgue E-Tech Weapons]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Mashers|Mashers]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Ordered Up|Ordered Up]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Prefix Rework|PrefixRework]] By [AngrierPat](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat)
 * [[Revolvers|Revolvers]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Slug Shotguns|Hyperion-Barrel Slug Shotguns]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
