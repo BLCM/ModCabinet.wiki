@@ -27,4 +27,5 @@ If using S&S Forever, these is a fix for it at the bottom of the file.
 If using the Defiler (my version), there is a fix for it at the bottom of the file.
 If using Atlas Reborn's Aries, there is a fix for it at the bottom of the file.
 If using the Cyber Eagle, there is a fix for it at the bottom.
+If using the Discipline, there is a revolver fix for it at the bottom.
 If using the Triple from The Campin' Dutchpack, there are fixes for it at the bottom.
