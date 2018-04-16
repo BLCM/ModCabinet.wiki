@@ -1,5 +1,5 @@
 # Download
-[Law'd & Ordered Up](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Law'd&OrderedUp.txt)|
+[Lawed & Ordered Up](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Lawed&OrderedUp.txt)|
 ----|
 
 ## Description
