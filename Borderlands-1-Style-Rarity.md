@@ -1,0 +1,20 @@
+# Screenshots
+![Rarities](https://i.imgur.com/0UejFZQ.jpg)
+![Three Shades](https://i.imgur.com/xjfrflR.jpg)
+![Mod Support](https://i.imgur.com/rvn8Yyk.jpg)
+
+
+# DOWNLOAD
+[Borderlands-1 Style Rarity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BL1StyleRarity.txt) |
+----|
+
+# Description
+Each rarity now has three shades indicating loot quality (lighter, medium, darker). Weapon and Item parts will affect the rarity to varying degrees (generally speaking, the better the part (excluding grips), the more it affects rarity.)
+
+Rarity order is White, Green, Blue, Purple, E-Tech, Gemstone (Unofficial Community Patch), E-Tech Gemstones (for use with the Gemstone E-Techs mod), Uniques (Color is Pre-Sequel's oxygen canister rarity color), Moxxi (optional), Ancient relic rarity, Legendary, Seraph, Pearlescent.
+
+Override options - Overwrite the rarity of any item with either Unique, Legendary, Seraph, or Pearlescent. Meaning you can get almost any modded weapon/item to be the appropriate rarity without worrying about issues cropping up (unless it mods "BaseRarity" instead of "rarity".)
+
+Easy to adjust the colors - Just look in the "Rarity Breakdown" for clues on what colors what.
+
+Options for mint money and "Moxxi" rarity items (Pulled from Koby's Rarity Color Fix. Thanks Koby)
