@@ -1,6 +1,6 @@
 # Screenshots
-![Rarities](https://i.imgur.com/0UejFZQ.jpg)
 ![Three Shades](https://i.imgur.com/xjfrflR.jpg)
+![Rarities](https://i.imgur.com/0UejFZQ.jpg)
 ![Mod Support](https://i.imgur.com/rvn8Yyk.jpg)
 
 
