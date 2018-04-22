@@ -5,7 +5,7 @@
 
 
 # DOWNLOAD
-[Borderlands-1 Style Rarity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BL1StyleRarity.txt) |
+[Borderlands-1-Style Rarity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BL1StyleRarity.txt) |
 ----|
 
 # Description
