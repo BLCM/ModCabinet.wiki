@@ -15,6 +15,6 @@ Rarity order is White, Green, Blue, Purple, E-Tech, Gemstone (Unofficial Communi
 
 Override options - Overwrite the rarity of any item with either Unique, Legendary, Seraph, or Pearlescent. Meaning you can get almost any modded weapon/item to be the appropriate rarity without worrying about issues cropping up (unless it mods "BaseRarity" instead of "rarity"). Be sure to load this mod after all of the mods you use that mod weapons/items for the overrides to work properly.
 
-Easy to adjust the colors - Just look in the "Rarity Breakdown" for clues on what colors what.
+Easy to adjust the colors - Just look in the "Rarity Breakdown" for clues on what colors what things.
 
 Options for mint money and "Moxxi" rarity items (Pulled from Koby's Rarity Color Fix. Thanks Koby)
