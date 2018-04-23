@@ -1,5 +1,6 @@
 [[← Go back|Borderlands-2]]
 
+* [[Bee-Themed Bee|Bee-Themed Bee]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[BL1Colors|BL1Colors]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Cobra Plus|Cobra Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Dahl Skins|DahlSkins]] by [AngrierPat](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat)
