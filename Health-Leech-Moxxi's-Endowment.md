@@ -1,8 +1,8 @@
 # Screenshot
-![Endowment](http://i.imgur.com/5idKUx8.jpg)
+![Endowment](http://i.imgur.com/IKVNM5P.jpg)
 
 # Download
-[Health-Leech Endowment](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HealthEndowment.txt)|
+[Healthy Endowment](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HealthyEndowment.txt)|
 ----|
 
 ## Description
