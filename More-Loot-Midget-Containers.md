@@ -3,7 +3,7 @@
 [More Loot Midget Containers](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/More%20Loot%20Midget%20Containers) |
 ----|
 
-**Current Version:** v1.0.1
+**Current Version:** v1.0.2
 
 # Description
 
@@ -30,6 +30,9 @@ Number of containers changed on each map:
 * **Wildlife Exploitation Preserve**: 105
 
 # Changelog
+
+**v1.0.2**, April 25, 2018:
+ * Renamed mod file to have a `.txt` extension.
 
 **v1.0.1**, April 2, 2018:
  * Added in a bunch more containers which my generation code missed.  D'oh.
