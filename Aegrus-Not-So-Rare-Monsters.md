@@ -3,7 +3,7 @@
 [Aegrus Not-So-Rare Monsters](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Aegrus%20Not-So-Rare%20Monsters) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.0.1
 
 # Description
 
@@ -16,6 +16,11 @@ mission without having to do any extra farming.
 See the above link for a README with full details.
 
 # Changelog
+
+**v1.0.1**, April 25, 2018:
+ * Tweaked comments in the mod file a bit, to look better inside FT/BLCMM.
+ * Removed the `Transient.SparkServiceConfiguration_6` set statements at the
+   bottom of the file, to enforce needing to run this via FT/BLCMM.
 
 **v1.0.0**, February 26, 2018:
  * Initial public release
