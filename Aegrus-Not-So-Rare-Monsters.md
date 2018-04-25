@@ -3,7 +3,7 @@
 [Aegrus Not-So-Rare Monsters](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Aegrus%20Not-So-Rare%20Monsters) |
 ----|
 
-**Current Version:** v1.0.1
+**Current Version:** v1.0.2
 
 # Description
 
@@ -16,6 +16,9 @@ mission without having to do any extra farming.
 See the above link for a README with full details.
 
 # Changelog
+
+**v1.0.2**, April 25, 2018:
+ * Renamed file to have a .txt extension.
 
 **v1.0.1**, April 25, 2018:
  * Tweaked comments in the mod file a bit, to look better inside FT/BLCMM.
