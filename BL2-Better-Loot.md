@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.2.0
+**Current Version:** v1.2.1
 
 # Description
 
@@ -12,6 +12,11 @@ This mod aims to make loot in Borderlands 2 "better" in general. It's essentiall
 See the link above for a very thorough README containing all the details of what exactly the mod does.
 
 # Changelog
+
+**v1.2.1**, April 25, 2018:
+ * Fixed an error in the Torgue Token quantity improvement section.
+ * Fixed a conflict between our "Force Alignment COMs Blue And Higher" section and
+   our "Exhaustive Weapon/Item Part Unlocks" section.
 
 **v1.2.0**, March 16, 2018 (commit `f5cb4c8cb8db8ad86ce24c69e2bdf2f0af98448e`):
  * Fixed an issue where *Plan B* and *Bright Lights, Flying City* wouldn't reward
