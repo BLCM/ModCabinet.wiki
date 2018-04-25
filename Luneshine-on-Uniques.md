@@ -3,7 +3,7 @@
 [Luneshine on Uniques](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Luneshine%20on%20Uniques) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.0.1
 
 # Description
 
@@ -26,6 +26,9 @@ Specifically, this mod alters the parts pool for the following weapons:
 * The ZX-1
 
 # Changelog
+
+**v1.0.1**, April 25, 2018:
+ * Renamed mod file to have a `.txt` extension.
 
 **v1.0.0**, March 30, 2018:
  * Initial public release
