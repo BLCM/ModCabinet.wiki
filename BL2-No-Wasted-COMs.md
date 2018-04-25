@@ -3,7 +3,7 @@
 [BL2 No Wasted COMs](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20No%20Wasted%20COMs) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.0.1
 
 # Description
 
@@ -14,6 +14,9 @@ Once a character has joined the game, the pools will not automatically "shrink" 
 Also, note that whatever character you have on the main menu counts as "joining the game." If you start the game with a Siren at the main menu, execute the mod, then switch to a Mechromancer, the mod will set the game to drop both Siren and Mechromancer COMs.
 
 # Changelog
+
+**v1.0.1**, April 25, 2018:
+ * Changed mod to have a `.txt` extension
 
 **v1.0.0**, April 3, 2018:
  * Initial public release
