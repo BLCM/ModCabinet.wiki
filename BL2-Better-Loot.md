@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.2.1
+**Current Version:** v1.2.2
 
 # Description
 
@@ -12,6 +12,9 @@ This mod aims to make loot in Borderlands 2 "better" in general. It's essentiall
 See the link above for a very thorough README containing all the details of what exactly the mod does.
 
 # Changelog
+
+**v1.2.2**, April 25, 2018:
+ * Changed mod filenames to have a `.txt` extension.
 
 **v1.2.1**, April 25, 2018:
  * Fixed an error in the Torgue Token quantity improvement section.
