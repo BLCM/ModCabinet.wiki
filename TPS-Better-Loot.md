@@ -3,7 +3,7 @@
 [TPS Better Loot](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.0.2
+**Current Version:** v1.0.3
 
 # Description
 
@@ -12,6 +12,9 @@ This mod aims to make loot in The Pre-Sequel "better" in general. It's essential
 See the link above for a very thorough README containing all the details of what exactly the mod does.
 
 # Changelog
+
+**v1.0.3**, April 25, 2018:
+ * Renamed mod files to have a `.txt` extension.
 
 **v1.0.2**, April 12, 2018:
  * Fixed Iwajira / Volcantis / Odjurymir's drop pool so that the Hail isn't vastly
