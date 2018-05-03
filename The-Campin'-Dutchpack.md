@@ -2,7 +2,7 @@
 https://imgur.com/a/Bvmlb
 
 # DOWNLOAD
-[The Campin' Dutchpack](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/TheCampin'Dutchpack.txt) |
+[The Campin' Dutchpack](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/TheCampin'DutchpackV2.txt) |
 ----|
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/TheCampin'Dutchpack.txt)|
 
