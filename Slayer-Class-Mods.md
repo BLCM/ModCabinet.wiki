@@ -54,5 +54,6 @@ PURR LIKE A DEAD KITTEN  [Slayer of the Seraphs: BL2(BwAAAACxkgYtAVsQMBFQ6P//AUE
 
 ## Credits
 Kazy - For making Skin COMs a thing, and helping me with some Skin COM issues.
+
 Apocalyptech - For making all the item drops and loot pool adjustments happen.
 
