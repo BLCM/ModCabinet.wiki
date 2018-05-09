@@ -18,3 +18,5 @@ Override options - Overwrite the rarity of any item with either Unique, Legendar
 Easy to adjust the colors - Just look in the "Rarity Breakdown" for clues on what colors what things.
 
 Options for mint money and "Moxxi" rarity items (Pulled from Koby's Rarity Color Fix. Thanks Koby.)
+
+Options for fixing the rarity of my "Slayer of Crawmerax/Slayer of the Seraph skin COMs" at the bottom, as well as instructions for doing the same for other skin/head COMs.
