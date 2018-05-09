@@ -19,18 +19,23 @@ Turns a dozen skins in the game into "Slayer of Crawmerax" and "Slayer of the Se
 Salvador
 Blanco y Turquesa [Slayer of Crawmerax: BL2(BwAAAAAwJAARAiIQYBBQ6P//AUEAwf///////////38Dwf8/AME=) ]
 Red Herring  [Slayer of the Seraphs: BL2(BwAAAAD4NAA/An4QIBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
+
 Axton
 Do or Die [Slayer of Crawmerax: BL2(BwAAAAC9owARBSIoQBBQ6P//AUEAwf///////////38Dwf8/AME=) ]
 Red Fraction  [Slayer of the Seraphs: BL2(BwAAAADgrAA/BX4oIBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
+
 Zer0
 Cool as Ice [Slayer of Crawmerax: BL2(BwAAAAA25QARACIAwBBQ6P//AUEAwf///////////38Dwf8/AME=) ]
 Rosy Cheeks  [Slayer of the Seraphs: BL2(BwAAAAA/lAA/AH4AIBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
+
 Maya
 Classy [Slayer of Crawmerax: BL2(BwAAAABvGQARBCIgABFQ6P//AUEAwf///////////38Dwf8/AME=) ]
 A Rose is a Rose  [Slayer of the Seraphs: BL2(BwAAAABt5AA/BH4gIBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
+
 Gaige
 Steampunky [Slayer of Crawmerax: BL2(BwAAAADsNAINABsAsBBQ6P//AUEAwf///////////38Dwf8/AME=) ]
 Pure Velvet  [Slayer of the Seraphs: BL2(BwAAAABj1AI5AHMAMBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
+
 Krieg
 STILL HEAR THE SCREAMIES [Slayer of Crawmerax: BL2(BwAAAACCsgYKARUQMBBQ6P//AUEAwf///////////38Dwf8/AME=) ]
 PURR LIKE A DEAD KITTEN  [Slayer of the Seraphs: BL2(BwAAAACxkgYtAVsQMBFQ6P//AUEAwf///////////38Dwf8/AME=) ]
