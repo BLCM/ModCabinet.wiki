@@ -6,7 +6,7 @@ Gallery - http://imgur.com/a/4TF9w
 ----|
 
 ## Description
-Gives the glowy bits on weapons/grenades a change of color to match their rarity. You can have it apply to non-elemental versions only (On by default, applies to weapons only), or all versions.
+Gives the glowy bits on weapons/grenades a change of color to match their rarity. You can have it apply to non-elemental versions only (On by default for everything except Jakobs, applies to weapons only), or all versions.
 
 Notes;
 Gemstone glows override the elemental glows, there isn't a way around this.
