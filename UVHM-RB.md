@@ -44,27 +44,27 @@ Ancient Dragons of Destruction have nerfed health to accomodate the Slag Changes
 ## Elemental Changes
 Adjusts the elemental damage bonuses/weaknesses to not be so stringent on matching bonuses to deal adequate damage. The bonuses and weaknesses are>
 
-Incendiary
+### Incendiary
 
 Deals 1.3 times damage on flesh targets in Normal Vault Hunter mode, 1.45 in TVHM/UVHM.
 
 Deals 75% damage to shields in Normal Vault Hunter mode, 50% in TVHM/UVHM.
 
-Shock
+### Shock
 
 Deals 1.5 times damage on shielded targets in Normal Vault Hunter mode, 2 in TVHM/UVHM.
 
-Corrosive
+### Corrosive
 
 Deals 90% damage to flesh targets in Normal Vault Hunter Mode, 80% in TVHM/UVHM.
 
 Deals 75% damage to shields in Normal Vault Hunter mode, 50% in TVHM/UVHM.
 
-Explosive
+### Explosive
 
 Deals 78%~ damage to shields in Normal Vault Hunter Mode, 70% in TVHM/UVHM.
 
-Slag
+### Slag
 
 Increases damage dealt to enemies by 15%.
 
