@@ -3,7 +3,7 @@
 ----|
 
 # Description
-Heavily reduces the health-sponginess of enemies to eliminate the need for slag. Purple weapons should generally be effective at level 72 as long as your build is decent.
+Heavily reduces the health-sponginess (and health regen) of enemies to eliminate the need for slag. Purple weapons should generally be effective at level 72 as long as your build is decent.
 
 Adjusts enemy shields to warrant use of Shock more often.
 
