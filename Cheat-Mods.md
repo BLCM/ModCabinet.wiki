@@ -2,4 +2,5 @@
 
 * [[BL2 Better Loot]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[BL2 Movement Speed Cheats]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
+* [[Candy Saver|Candy Saver]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [Peaceful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads/Peaceful.txt) by [MagicGonads](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/MagicGonads)
