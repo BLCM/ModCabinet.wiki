@@ -1,0 +1,11 @@
+# Screenshots
+![Slugs](https://i.imgur.com/n2qdkPb.jpg)
+![Comparison](https://i.imgur.com/tcQcH0v.jpg)
+
+# Download
+[Slug Shotguns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SlugShotgunAccessory.txt)|
+----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/SlugShotgunAccessory.txt)|
+
+## Description
+Changes the shotgun accuracy accessory to fire one single, powerful pellet per barrel instead of multiple weaker pellets. Damage decreases slightly on lower-count barrels while increases slightly on higher-count barrels. Accuracy increases and mag size decreases more noticeably on higher-count barrels. Tighter spread and lower recoil.
