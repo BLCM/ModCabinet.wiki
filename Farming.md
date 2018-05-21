@@ -10,3 +10,4 @@
 * [[Guaranteed Varkid Evolution]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
 * [[Legendary Vendor|Legendary Vendor]] by [empireScum](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EmpireScum)
 * [[More Loot Midget Containers]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
+* [[More Muscles]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
