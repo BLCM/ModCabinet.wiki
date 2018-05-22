@@ -14,7 +14,7 @@ Enables Health-Scaling in the Overpowered Levels.
 Compatible with Koby's Level 1 UVHM Mod. Load this one after it.
 
 ## Specific Enemy Health Adjustments
-Adjusts certain enemies that had extra health/shield bonuses in UVHM to accomodate for the reduced damage output with slag, or otherwise make them less annoying to fight. Said enemies are;>
+Adjusts certain enemies that had extra health/shield bonuses in UVHM to accomodate for the reduced damage output with slag, or otherwise make them less annoying to fight. Said enemies are;
 
 Rabid Enemies have less health. Rabid Stalkers also now only move at Rabid Skag speed. (Rabid Skag - x5 (from x8), Rabid Stalker - x4 (from x5))
 
