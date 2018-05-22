@@ -3,7 +3,7 @@
 ![Malachite](https://i.imgur.com/aCmjj9S.jpg)
 ![Ruby](https://i.imgur.com/wnQwjEY.jpg)
 ![Gold](https://imgur.com/RkMReaC.jpg)
-![Sapphire](http://i.imgur.com/AbB1kaB.jpg)
+![Sapphire](http://i.imgur.com/t8alHVT.jpg)
 ![Opal](http://i.imgur.com/VhavVCJ.jpg)
 ![Hematite](http://i.imgur.com/d7Zpvux.jpg)
 ![Alexandrite](https://i.imgur.com/09W7PmJ.jpg)
