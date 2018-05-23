@@ -1,11 +1,11 @@
 # Screenshot
 ![Tiger's Eye](https://i.imgur.com/sKVZQgo.jpg)
 ![Malachite](https://i.imgur.com/aCmjj9S.jpg)
-![Ruby](https://i.imgur.com/wnQwjEY.jpg)
+![Ruby](https://i.imgur.com/ui7JhNO.jpg)
 ![Gold](https://imgur.com/RkMReaC.jpg)
 ![Sapphire](http://i.imgur.com/t8alHVT.jpg)
 ![Opal](http://i.imgur.com/VhavVCJ.jpg)
-![Hematite](http://i.imgur.com/d7Zpvux.jpg)
+![Hematite](http://i.imgur.com/Ce7Ipge.jpg)
 ![Alexandrite](https://i.imgur.com/09W7PmJ.jpg)
 
 # Download
