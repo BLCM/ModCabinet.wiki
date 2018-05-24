@@ -3,7 +3,7 @@
 [Gallery](https://imgur.com/a/gP1p6)
 
 # Download
-[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/RevolversV10.txt)|
+[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Revolvers(JakobsBarrelVersion).txt)|
 ----|
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/RevolversV9.txt)|
 
