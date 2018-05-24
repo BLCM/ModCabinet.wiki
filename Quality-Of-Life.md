@@ -1,6 +1,7 @@
 [[← Go back|Borderlands-2]]
 
 * [[Aesthetic Stocks|AestheticStocks]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
+* [[BL2 Early Bloomer]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
 * [[BL2 No Wasted COMs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Cheaper Gambling|CheaperGambling]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Colorblind Rarity - Color Compatibility Fix|Colorblind Rarity - Color Compatibility Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
