@@ -5,7 +5,7 @@
 # Download
 [Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Revolvers(JakobsBarrelVersion).txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/RevolversV9.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Revolvers(JakobsBarrelVersion).txt)|
 
 ## Description
 Changes the Jakobs pistol barrel to behave like the Revolvers of Borderlands 1. Includes options for turning many pistols in the game (Borderlands 2 version only currently, but has some options for Jakobs pistols in Pre-Sequel) into Revolvers (and turns Gwen's Head into the Borderlands 1 Anaconda.) Off by default.
