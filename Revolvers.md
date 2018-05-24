@@ -28,7 +28,7 @@ Averages six shots a clip (five for Maliwan).
 
 Double accessory is turned into a Masher accessory that only "mashes" the Revolvers, is a normal Double accessory otherwise.
 
-Accuracy accessory is turned into an accessory that behaves like Mag5 from Borderlands 1 (High damage, two-shots before reloading. Slower reloads, tighter crosshairs.) Behaves like a normal accuracy accessory for non-Revolvers.
+Accuracy accessory is turned into an accessory that behaves like Mag5 from Borderlands 1 (High damage, two-shots before reloading. Slower reloads, tighter crosshairs). Behaves like a normal accuracy accessory for non-Revolvers.
 
 
 ## Notes
