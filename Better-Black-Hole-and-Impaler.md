@@ -1,6 +1,6 @@
 # Screenshot
-![BlackHole](https://i.imgur.com/rnL1BZv.jpg)
-![Impaler](https://i.imgur.com/rnL1BZv.jpg)
+![BlackHole](https://i.imgur.com/S7nBqQ3.jpg)
+![Impaler](https://i.imgur.com/QrFq1XW.jpg)
 
 # Download
 [Better Black Hole and Impaler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterBlackHoleAndImpaler.txt)|
