@@ -20,6 +20,6 @@ Can spawn in all elements, unlike the Pre-Sequel version.
 ## Notes
 Dave's is a hand-made replication of the Kaneda's Laser, while mine is basically a direct-port within limitations (GFX and SFX aren't perfect). Pick your poison (although Dave's will crash the game when used with a Pocket Rocket mod.)
 
-Uses and modifies the unused Harpoon Gun firing mode for everything. As long as there isn't a mod that modifies the Harpoon Gun, there should be no problems with conflicts.
+Uses and modifies the unused Harpoon Gun firing mode and explosion for everything. As long as there isn't a mod that modifies the Harpoon Gun, there should be no problems with conflicts.
 
 For some odd reason, activating the mod twice will cause the explosion to stop working. So don't activate this twice or more.
