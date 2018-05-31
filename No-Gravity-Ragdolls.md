@@ -14,10 +14,10 @@ Be sure to merge this with your main Patch file, since it uses hotfixes and such
 If you want to change how long the ragdolls last or flop around, look for these lines inside the WillowGame.ini file, located at C:\Users\ (Username)\Documents\My Games\borderlands 2\willowgame\Config ;
 
 SecondsBeforeConsideringRagdollRemoval=600.0     
-(How long in seconds ragdolls last in seconds.)
+(How long in seconds ragdolls last.)
 
 SecondsBeforeVisibleRagdollRemoval=600.0     
-(How long in seconds ragdolls in seconds until you can't see them)
+(How long in seconds ragdolls until you can't see them)
 
 SecondsBetweenRagdollRemovalAttempts=1.0     
 (How long in seconds goes between each attempt of the game to remove a ragdoll once the lifespan is up.)
