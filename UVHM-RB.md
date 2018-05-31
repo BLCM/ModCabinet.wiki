@@ -11,7 +11,7 @@ Slag no longer increases damage output by 200%/300%. Now only increases damage o
 
 Enables Health-Scaling in the Overpowered Levels.
 
-"Digi" enemies now have proper elemental weaknesses.
+"Digi" enemies now have proper elemental weaknesses and resistances.
 
 Compatible with Koby's Level 1 UVHM Mod. Load this one after it.
 
