@@ -11,7 +11,7 @@ Makes most freshly-made ragdolls and such float weightlessly. Some have not been
 Be sure to merge this with your main Patch file, since it uses hotfixes and such.
 
 ## Adjusting Ragdoll Lifespan and how long they flop around
-If you want to change how long the ragdolls last or flop around, look for these lines inside the WillowGame.ini file, located at C:\Users\(Username)\Documents\My Games\borderlands 2\willowgame\Config ;
+If you want to change how long the ragdolls last or flop around, look for these lines inside the WillowGame.ini file, located at C:\Users\ (Username)\Documents\My Games\borderlands 2\willowgame\Config ;
 
 SecondsBeforeConsideringRagdollRemoval=600.0
 
