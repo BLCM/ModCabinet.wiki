@@ -1,9 +1,9 @@
 # DOWNLOAD
-[UVHM-RB](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/UVHM-RB.txt) |
+[UVHM-RB](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/UVHM-RB-V2.txt) |
 ----|
 
 # Description
-Heavily reduces the health-sponginess (and passive enemy health regen) of enemies to eliminate the need for slag. Purple weapons should generally be effective at level 72 as long as your build is decent.
+Heavily reduces the health-sponginess (and removes passive enemy health regen) of enemies to eliminate the need for slag. Purple weapons should generally be effective at level 72 as long as your build is decent.
 
 Adjusts enemy shields to warrant use of Shock more often.
 
@@ -11,18 +11,26 @@ Slag no longer increases damage output by 200%/300%. Now only increases damage o
 
 Enables Health-Scaling in the Overpowered Levels.
 
+"Digi" enemies now have proper elemental weaknesses.
+
 Compatible with Koby's Level 1 UVHM Mod. Load this one after it.
 
-## Specific Enemy Health Adjustments
+## Specific Enemy Adjustments
 Adjusts certain enemies that had extra health/shield bonuses in UVHM to accomodate for the reduced damage output with slag, or otherwise make them less annoying to fight. Said enemies are;
 
 Rabid Enemies have less health. Rabid Stalkers also now only move at Rabid Skag speed. (Rabid Skag - x5 (from x8), Rabid Stalker - x4 (from x5))
+
+Badass Pyro Threshers have had their novas nerfed. Radius is reduced to 2,000 from 6,144 (Tunguska's epxlosion is 1,800, for comparison) and Now only has a 50% chance of applying DoTs.
 
 Juggernauts/Orczerkers recieve a small health nerf. (x8 (from x10))
 
 Witch Doctors have nerfed health to accomodate the Slag Changes. (Badass Health is unchanged. Fire/Shock - x2.2 (from x5), Slag - x2.0 (from x4), Slow - x1.8 (from x4.66), Vampire - x1.8 (from x4))
 
 The Ghost Kings no longer resist Shock, Corrosive, and Slag damage, putting them in line with most skeletal enemies.
+
+Digistruct Scorch has nerfed health to make it a bit less spongy. (x25 (from x40. Normal Scorch has x10, for comparison.))
+
+Digistruct Black Queen has nerfed health to make it a bit less spongy. (x35 (from x50. Normal Black Queen has x16, for comparison.))
 
 Terramorphous has nerfed health to accomodate the Slag Changes. (x300 (from x1000))
 
