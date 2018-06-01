@@ -1,5 +1,6 @@
 # Screenshot
-![Hot](http://i.imgur.com/paPzggO.jpg)
+![Thunderfire](http://i.imgur.com/paPzggO.jpg)
+Alternative skin;
 ![Hot](http://i.imgur.com/RCxocv0.jpg)
 
 # Download
@@ -21,4 +22,4 @@ Significantly increased splash damage.
 
 Note;
 There is an option to change the splash damage into a nova. It is off by default since it can get annoying when aiming at enemies.
-There are two skins - One similar to the Pre-Sequel Thunderfire's skin, and a custom alternative.
+There are two skins - One similar to the Pre-Sequel Thunderfire's skin, and a custom alternative skin.
