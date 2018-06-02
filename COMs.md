@@ -6,4 +6,3 @@
 * [[Maya|Maya(COMs)]]
 * [[Salvador|Salvador(COMs)]]
 * [[Zer0|Zer0(COMs)]]
-* [[Other|Other]]
