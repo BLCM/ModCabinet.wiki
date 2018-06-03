@@ -19,7 +19,7 @@ Pitchfork bullets move faster. Can also no longer get multiple amp damage boosts
 
 Sand Hawk can no longer get multiple amp damage boosts. It also starts out smaller than normal and gets larger as it flies away.
 
-###The firing modes that are freed up by this mod are;
+### The firing modes that are freed up by this mod are;
 
 GD_Weap_AssaultRifle.FiringModes.Bullet_Assault_Hammerbuster
 
