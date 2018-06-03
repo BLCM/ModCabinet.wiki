@@ -24,6 +24,8 @@ Sand Hawk can no longer get multiple amp damage boosts. It also starts out small
 
 GD_Weap_AssaultRifle.FiringModes.Bullet_Assault_Hammerbuster
 
+GD_Weap_Pistol.FiringModes.Bullet_Pistol_Dahl_Hornet
+
 GD_Weap_Pistol.FiringModes.Bullet_Pistol_Dahl_Teapot
 
 GD_Weap_Launchers.FiringModes.FM_Alien_Maliwan_Norfleet
