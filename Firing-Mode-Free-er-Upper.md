@@ -5,7 +5,8 @@
 ## Description
 (Everything is disabled by default. Use the Filtertool to enable things.)
 
-Frees up some somewhat unnecessary firing modes so that they can be used for other weapons, as well as adjusting said weapons (as needed) to be as close to their Unofficial Community Patch version as possible (expect some differences in things like tracers, or splash radius for most of them with splash). There are a few minor changes due to doing this;
+Frees up some somewhat unnecessary firing modes so that they can be used for other weapons, as well as adjusting said weapons (as needed) to be as close to their Unofficial Community Patch version as possible (expect some differences in things like tracers, or splash radius for most of them with splash).
+### There are a few minor changes due to doing this;
 
 Infection and Little Evie no longer arc.
 
