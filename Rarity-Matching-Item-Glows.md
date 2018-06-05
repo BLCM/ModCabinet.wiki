@@ -11,4 +11,4 @@ Gives the glowy bits on weapons/grenades a change of color to match their rarity
 Notes;
 Gemstone glows override the elemental glows, there isn't a way around this.
 
-If you're using mods that change the rarity of a weapon, there are overrides that allow you to change the glow to match the rarity of your modded weapon (Unique, Legendary, Pearlescent, Seraph, or the Uniques from my BL1-Style Rarities).
+If you're using mods that change the rarity of a weapon or grenade, there are overrides that allow you to change the glow to match the rarity of your modded weapon (Unique, Legendary, Pearlescent, Seraph, or the Uniques from my BL1-Style Rarities).
