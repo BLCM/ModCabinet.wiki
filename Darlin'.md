@@ -5,7 +5,7 @@
 [Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Darlinv2.txt)|
 ----|
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DarlinV2.txt)|
-https://imgur.com/MVq7oEL
+
 ## Description
 Turns the Stomper into a "Moxxi" Gatling Gun.
 
