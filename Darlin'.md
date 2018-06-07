@@ -7,7 +7,7 @@
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DarlinV2.txt)|
 
 ## Description
-Turns the Stomper into a "Moxxi" Gatling Gun.
+Turns the Stomper (or Wallop) into a "Moxxi" Gatling Gun.
 
 Features;
 +50% critical hit damage (not-multiplicative).
