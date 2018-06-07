@@ -1,16 +1,17 @@
 # Screenshot
-![Darlin'](http://i.imgur.com/MVq7oEL.jpg)
+![Darlin'](http://i.imgur.com/uU3zxF3.jpg)
 
 # Download
-[Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Darlin.txt)|
+[Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Darlinv2.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Darlin.txt)|
-
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DarlinV2.txt)|
+https://imgur.com/MVq7oEL
 ## Description
-Turns the Stomper into a "Moxxi" Jakobs Assault Rifle.
+Turns the Stomper into a "Moxxi" Gatling Gun.
 
 Features;
-Base stats equal to a purple Jakobs-barrel Assault Rifle.
-Increased stability.
-+70% critical hit damage (not-multiplicative).
-3.5% Life-steal.
++50% critical hit damage (not-multiplicative).
+2.0% Life-steal.
+
+Note;
+Has two different skins. One is the default gatling gun skin, while the other one is the old Dahl-barrel skin this used to have (still functions like a Gatling Gun though.)
