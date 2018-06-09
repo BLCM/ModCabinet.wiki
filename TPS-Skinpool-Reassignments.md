@@ -1,0 +1,24 @@
+# Download / Detailed Info
+
+[TPS Skinpool Reassignments](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Skinpool%20Reassignments) |
+----|
+
+**Current Version:** v1.0.0
+
+# Description
+
+This mod serves the same purpose as BL2 UCP's "`Loot Pool & Drop Changes ->
+Skinpool Fixes (Don't uncheck this)`" section, but for TPS.  Specifically, it
+frees up 624 skin/head pools for use by TPS mods.  This is possible because the
+default skin/head pool structure uses an effectively unnecessary intermediate
+pool inbetween the pool that's actually used for drops and the skins/heads
+themselves.
+
+See https://github.com/BLCM/BLCMods/wiki/TPS-Custom-Skin-and-Head-Pool-Registry
+for a registry of TPS Skin Pools, if you'd like to use one of these pools in
+a TPS mod.
+
+# Changelog
+
+**v1.0.0**, June 9, 2018:
+ * Initial public release
