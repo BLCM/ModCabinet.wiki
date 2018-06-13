@@ -1,5 +1,5 @@
 # Screenshot
-![Entendre](http://i.imgur.com/wLGWJOD.jpg)
+![Entendre](http://i.imgur.com/DngnjQS.jpg)
 
 # Download
 [Entendre](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Entendre.txt)|
