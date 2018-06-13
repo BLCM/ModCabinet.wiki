@@ -8,7 +8,8 @@
 ## Description
 Turns the Chulainn into a Moxxi plasma caster.
 
-Features;
+Features
+--------
 Two projectiles with reduced damage that orbit around each other during flight (though they may overlap sometimes instead).
 
 Dual element - Explosive projectile, slag splash.
