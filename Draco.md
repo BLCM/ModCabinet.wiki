@@ -1,5 +1,5 @@
 # Screenshot
-![Draco](http://i.imgur.com/LHnWKw6.jpg)
+![Draco](http://i.imgur.com/Y2jwZtU.jpg)
 
 # Download
 [Draco](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Draco.txt)|
