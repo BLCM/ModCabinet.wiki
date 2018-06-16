@@ -42,6 +42,8 @@ Jakobs Splat Gun - BL2(hwAAAABgPAAAqIJABgGFmkI5gzINRQEKG5T//wxQ/v+fQkGC4gvl)
 
 Jakobs Rail Gun - BL2(hwAAAABCuACEyIJBBgGFgoJhAKMJ5gXMBJj//15g/v+HgoEDIwvm)
 
+Jakobs Blaster - BL2(hwAAAADmhwCCpgI/BgGFzmIYxECNgQHDIYb//x0Y/v/TYsjC0Izh)
+
 Torgue Dart - BL2(hwAAAACxagCFBwRACAGF2sOAhaEOIwLG/////yEw/v/fw7iB4RDj)
 
 Torgue Spiker - BL2(hwAAAABS+ACFBwRACAGF2sOAhZEOIwLG/////yEw/v/fw7iB0RDj)
@@ -49,6 +51,8 @@ Torgue Spiker - BL2(hwAAAABS+ACFBwRACAGF2sOAhZEOIwLG/////yEw/v/fw7iB0RDj)
 Torgue Splatter - BL2(hwAAAAA+qwAEiIJACAGFqkI5gzINRQEKG5T//xpQ/v+vQpGBwgvl)
 
 Torgue E-Tech Launcher - BL2(hwAAAABnrABBh4I/CAGFbqIYQ/GLggDFGgoIFBoo/v9zophBUYfi)
+
+Torgue Blaster - BL2(hwAAAAAUqwCDxgI/CAGF1mIgxECNgQHDIYb//xUY/v/bYjDD0Izh)
 
 ## Gibbed Codes for Gemstone versions of the weapons.
 Jakobs Dart - BL2(hwAAAABxugmHhwEMBwGFssOAhaEOIwLG/////xgw/v+DINxA6BDj)
@@ -59,8 +63,12 @@ Jakobs Splat Gun - BL2(hwAAAAD7IgkA6AAMBwGFmkI5gzINRQEKG5T//wxQ/v97INxA6Avl)
 
 Jakobs Rail Gun - BL2(hwAAAAD6DQmE6AMMBwGFgoJhAKMJ5gXMBJj//15g/v/fINxAKAvm)
 
+Jakobs Blaster - BL2(hwAAAACZMAmCpgMMBwGFzmIYxECNgQHDIYb//xkY/v/XINxA2Izh)
+
 Torgue Dart - BL2(hwAAAADqigmFZwEMCQGF2sOAhaEOIwLG/////yEw/v+HIORA6BDj)
 
 Torgue Spiker - BL2(hwAAAAAJGAmFZwEMCQGF2sOAhZEOIwLG/////yEw/v+HIORA2BDj)
 
 Torgue Splatter - BL2(hwAAAAA+qwAEiIJACAGFqkI5gzINRQEKG5T//xpQ/v+vQpGBwgvl)
+
+Torgue Blaster - BL2(hwAAAAAr9gmD5gIMCQGF1mIgxECNgQHDIYb//xQY/v+/IORA2Izh)
