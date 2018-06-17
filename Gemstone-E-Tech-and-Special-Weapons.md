@@ -9,6 +9,8 @@ Quartz Splasher Blashter
 ![Gemstone Splatgun](http://i.imgur.com/cFf8PB0.jpg)
 Garnet Moloko
 ![Gemstone Railgun](http://i.imgur.com/NyIy3AW.jpg)
+Gemstone Seraph and Legendary
+![Gemstones](http://i.imgur.com/echbhUw.jpg)
 
 # Download
 [Gemstone E-Tech and Special Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstoneEtechAndSpecialWeapons.txt)|
