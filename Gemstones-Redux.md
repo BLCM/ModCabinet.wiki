@@ -6,7 +6,7 @@
 ![Sapphire](http://i.imgur.com/t8alHVT.jpg)
 ![Opal](http://i.imgur.com/VhavVCJ.jpg)
 ![Hematite](http://i.imgur.com/Ce7Ipge.jpg)
-![Alexandrite](https://i.imgur.com/09W7PmJ.jpg)
+![Alexandrite](https://i.imgur.com/FNaoACm.jpg)
 
 # Download
 [Gemstones Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstonesReduxV3.txt)|
