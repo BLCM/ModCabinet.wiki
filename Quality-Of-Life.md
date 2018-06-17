@@ -1,6 +1,7 @@
 [[← Go back|Borderlands-2]]
 
 * [[Aesthetic Stocks|AestheticStocks]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
+* [[AutoPickerUpper|AutoPickerUpper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[BL2 Early Bloomer]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
 * [[BL2 No Wasted COMs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Cheaper Gambling|CheaperGambling]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
