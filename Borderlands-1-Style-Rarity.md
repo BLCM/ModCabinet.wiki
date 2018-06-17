@@ -20,3 +20,7 @@ Easy to adjust the colors - Just look in the "Rarity Breakdown" for clues on wha
 Options for mint money and "Moxxi" rarity items (Pulled from Koby's Rarity Color Fix. Thanks Koby.)
 
 Options for fixing the rarity of my "Slayer of Crawmerax/Slayer of the Seraph skin COMs" at the bottom, as well as instructions for doing the same for other skin/head COMs.
+
+NOTE;
+
+To fix a few misc. items, hotfixes were required. Be sure to merge this file with your main patch file using the FilterTool.
