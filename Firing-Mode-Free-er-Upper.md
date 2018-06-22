@@ -71,3 +71,5 @@ GD_Orchid_RaidWeapons.Shotgun.Spitter.Orchid_Seraph_Spitter_FireMode (Retcher)
 GD_Sage_RaidWeapons.FiringModes.Bullet_Pistol_Maliwan_Infection
 
 GD_Sage_Weapons.FiringModes.Bullet_Plasma_YellowJacket
+
+GD_Weap_AssaultRifle.FiringModes.Bullet_Blaster_Dahl
