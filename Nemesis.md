@@ -1,5 +1,5 @@
 # Screenshot
-![Nemesis](http://i.imgur.com/guNQ6m3.jpg)
+![Nemesis](http://i.imgur.com/LP9h716.jpg)
 
 # Download
 [Nemesis](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NemesisV3.txt)|
