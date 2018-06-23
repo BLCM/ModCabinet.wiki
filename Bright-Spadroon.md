@@ -9,8 +9,7 @@
 Turns the Crit into a recreation of the Pre-Sequel's Bright Spadroon.
 
 Features;
-High damage (no continuous firing bonus) and fire rate, massive magazine size, faster reload speed, lowered chance of causing status effects. Minimal range. Spawns in any Maliwan-element instead of just shock (because red, green, and purple lightsabers exist). High chance of reflecting bullets while wielded.
-
+High damage (no continuous firing bonus) and fire rate, massive magazine size, faster reload speed, lowered chance of causing status effects. Minimal range. Spawns in any Maliwan-element instead of just shock (because red, green, and purple lightsabers exist).
 
 Notes;
 Does not spawn with the accelerated part, but doesn't delete said versions. 
