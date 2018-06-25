@@ -1,5 +1,5 @@
 # Screenshot
-![Amulet](http://i.imgur.com/Cv27NC3.jpg)
+![Amulet](http://i.imgur.com/lcxH3ft.jpg)
 
 # Download
 [Better Mysterious Amulet](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterMysteriousAmulet.txt)|
