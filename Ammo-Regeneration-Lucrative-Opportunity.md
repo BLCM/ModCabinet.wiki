@@ -1,9 +1,9 @@
 # Screenshot
-![Opportunity](http://i.imgur.com/TTRcw3p.jpg)
+![Opportunity](http://i.imgur.com/xXzPQ7C.jpg)
 
 # Download
-[Ammo-Regen Opportunity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AmmoOpportunity.txt)|
+[Ammo-Regen Opportunity](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AmmoOpportunityV2.txt)|
 ----|
 
 ## Description
-Changes the Lucrative Opportunity relic to regenerate ammo (excluding rocket launchers and grenades).
+Changes the Lucrative Opportunity relic to regenerate ammo (including rocket launchers and grenades, at a slower rate).
