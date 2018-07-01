@@ -48,3 +48,4 @@ If using my Discipline mod, there is a fix for it at the bottom.
 
 If using the Triple from The Campin' Dutchpack mod, there is a fix for each version of it at the bottom.
 
+Thanks to Koby (modified code) and Hemaxhu (original code), Jakobs pistols have had their animations adjusted to better fit the feel of a slow-powerful gun, instead of fanning the hammer.
