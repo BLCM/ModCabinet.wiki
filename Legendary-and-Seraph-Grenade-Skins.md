@@ -9,7 +9,7 @@
 ![NastySurprise](http://i.imgur.com/IoPuN9F.jpg)
 ![Pandemic](http://i.imgur.com/NGkvJZM.jpg)
 ![Quasar](http://i.imgur.com/kFD9smQ.jpg)
-![RollingThunder](http://i.imgur.com/xHpe56X.jpg)
+![RollingThunder](http://i.imgur.com/e93ttom.jpg)
 ![StormFront](http://i.imgur.com/kJuZB4B.jpg)
 ![MagicMissile](http://i.imgur.com/ReMMzR7.jpg)
 ![Crossfire](http://i.imgur.com/F6rGeEj.jpg)
