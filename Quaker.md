@@ -15,5 +15,4 @@ Large projectile count, increased overall damage.
 Effective for both combat AND rocket jumping.
 
 ## Note
-Can safely be used with S&S Forever. Activate after S&S Forever if you wish to use this instead of the S&S "Centaurus".
-
+Can safely be used with S&S Forever or S&S Lite.
