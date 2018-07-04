@@ -32,7 +32,7 @@ Atlas weapons have the feature of increasing action skill cooldown while held.
 # Reticle
 If you're having issues with reticles disappearing, it is a known issue. Due to gearbox wizardry, depending on the grip of a weapon, and the barrel of said weapon, the scoped view will have missing parts when using the Atlas logo. Find this line in the file:
 `GD_Manufacturers.Manufacturers.Vladof FlashLabelName Atlas`
-and disable it or use BLCMM/FilterTool.
+and disable it or use BLCMM.
 # Replacers & Renamings
 ## Replacers
 Infinity -> Chimera
