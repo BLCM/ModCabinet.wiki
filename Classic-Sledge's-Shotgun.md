@@ -24,7 +24,7 @@ Two options for skins. Red skin on by default.
 
 
 ## Notes
-If using S&S Forever, there is a compatibility version at the bottom of the file. Activate this version after S&S Forever if you would rather use this weapon instead of the S&S "Perseids".
+If using S&S Forever, there is a compatibility version at the bottom of the file.
 If using the Quadtastic mod, there is a compatibility fix for it located at the bottom.
-If using both S&S and Quadtastic, there is a combined fix at the bottom.
+If using both S&S Forever and Quadtastic, there is a combined fix at the bottom.
 If using S&S Lite, simply activate this file (without using the S&S Forever fix) after having activated S&S Lite if you would rather use this instead of the Perseids. Use the Quadtastic version if using Quadtastic Sledge's Shotgun.
