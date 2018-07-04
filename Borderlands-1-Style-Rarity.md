@@ -23,4 +23,4 @@ Options for fixing the rarity of my "Slayer of Crawmerax/Slayer of the Seraph sk
 
 NOTE;
 
-To fix a few misc. items, hotfixes were required. Be sure to merge this file with your main patch file using the FilterTool.
+To fix a few misc. items, hotfixes were required. Be sure to merge this file with your main patch file using the Borderlands Community Mod Manager (BLCMM).
