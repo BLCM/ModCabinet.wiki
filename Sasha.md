@@ -23,4 +23,3 @@ Movement speed penalty when wielded.
 ## Notes
 To make the skin work, the material of the master material for blue/rare Vladof weapons was used. There's a fix included in the skin, make sure to activate it.
 If using S&S Forever, there is a fix for it at the bottom of the file. Activate this fix after S&S Forever is activated.
-If using S&S Lite, simply activate this file (do not use the S&S Forever fix) after S&S Lite.
