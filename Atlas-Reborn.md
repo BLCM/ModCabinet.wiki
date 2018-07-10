@@ -13,9 +13,9 @@ Gemstone weapon
 More items - http://imgur.com/a/G7AlR
 
 # DOWNLOAD
-[Atlas Reborn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AtlasRebornV3.txt)|
+[Atlas Reborn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/AtlasRebornV3.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/AtlasRebornV3.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Manufacturer%20Changes/AtlasRebornV3.txt)|
 
 # Description
 Completely overhauls the Vladof manufacturer into Atlas from Borderlands 1.
