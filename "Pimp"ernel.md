@@ -2,7 +2,7 @@
 ![Pimp](http://i.imgur.com/QPGVsVY.jpg)
 
 # Download
-["Pimp"ernel](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/PIMPernel.txt)|
+["Pimp"ernel](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/PIMPernel.txt)|
 ----|
 
 ## Description
