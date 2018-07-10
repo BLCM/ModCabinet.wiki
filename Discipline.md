@@ -3,7 +3,7 @@
 ![Discipline](http://i.imgur.com/mInFCtz.jpg)
 
 # Download
-[Discipline](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Discipline.txt)|
+[Discipline](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/Discipline.txt)|
 ----|
 
 ## Description
