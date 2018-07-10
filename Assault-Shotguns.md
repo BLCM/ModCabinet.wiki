@@ -3,9 +3,9 @@
 ![Comparison](https://i.imgur.com/zpnwXe3.jpg)
 
 # Download
-[Assault Shotguns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AssaultShotguns.txt)|
+[Assault Shotguns](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/AssaultShotguns.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/AssaultShotguns.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/AssaultShotguns.txt)|
 
 ## Description
 Changes the normal Hyperion barrel to be similar to Borderlands 1's Assault Shotguns, as well as give them a new title.
