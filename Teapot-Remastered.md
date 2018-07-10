@@ -3,7 +3,7 @@
 ![Teapot](http://i.imgur.com/WVh1XGK.jpg)
 
 # Download
-[Teapot Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/TeapotRemastered.txt)|
+[Teapot Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/TeapotRemastered.txt)|
 ----|
 
 ## Description
