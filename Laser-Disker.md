@@ -2,7 +2,7 @@
 ![Laser Disker](https://imgur.com/yvhaVwe.jpg)
 
 # Download
-[Laser Disker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/LaserDiskerV3.txt)|
+[Laser Disker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/LaserDiskerV3.txt)|
 ----|
 
 ## Description
