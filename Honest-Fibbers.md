@@ -10,9 +10,9 @@ Fibbers
 ![Fibbers](https://i.imgur.com/lV9fMe1.jpg)
 
 # Download
-[Honest Fibbers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HonestFibbers.txt)|
+[Honest Fibbers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/HonestFibbers.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/HonestFibbers.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pistols/HonestFibbers.txt)|
 
 ## Description
 Makes the Fibbers display their real stats. Also gives each fibber a separate barrel to make them more distinguishable from one another.
