@@ -9,7 +9,7 @@
 ![Alexandrite](https://i.imgur.com/FNaoACm.jpg)
 
 # Download
-[Gemstones Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstonesReduxV3.txt)|
+[Gemstones Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/GemstonesReduxV3.txt)|
 ----|
 
 ## Description
