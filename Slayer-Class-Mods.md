@@ -9,7 +9,7 @@ Gallery of COMs;
 https://imgur.com/a/9yszNBW
 
 # Download
-[Slayer COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/SlayerCOMs.txt)|
+[Slayer COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/SlayerCOMs.txt)|
 ----|
 
 ## Description
