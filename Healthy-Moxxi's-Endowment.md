@@ -2,7 +2,7 @@
 ![Endowment](http://i.imgur.com/IKVNM5P.jpg)
 
 # Download
-[Healthy Endowment](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HealthyEndowment.txt)|
+[Healthy Endowment](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Relics/HealthyEndowment.txt)|
 ----|
 
 ## Description
