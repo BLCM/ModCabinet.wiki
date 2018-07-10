@@ -3,7 +3,7 @@
 ![Luck Cannon](http://i.imgur.com/COmiTb6.jpg)
 
 # Download
-[Luck Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/LuckCannon.txt)|
+[Luck Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/LuckCannon.txt)|
 ----|
 
 ## Description
