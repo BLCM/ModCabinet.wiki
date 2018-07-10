@@ -3,7 +3,7 @@
 https://imgur.com/a/cL4kY
 
 # Download
-[Gold ALL THE THINGS](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GoldALLTHETHINGS.txt)|
+[Gold ALL THE THINGS](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/GoldALLTHETHINGS.txt)|
 ----|
 
 ## Description
