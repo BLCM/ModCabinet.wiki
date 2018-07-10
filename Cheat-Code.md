@@ -2,7 +2,7 @@
 ![CheatCode](https://i.imgur.com/OCT2gwc.jpg)
 
 # Download
-[Cheat Code](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CheatCodeV2.txt)|
+[Cheat Code](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/CheatCodeV2.txt)|
 ----|
 
 ## Description
