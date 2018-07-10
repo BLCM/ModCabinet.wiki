@@ -2,7 +2,7 @@
 ![Cobra](http://i.imgur.com/Je3IBV2.jpg)
 
 # Download
-[Cobra Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CobraPlus.txt)|
+[Cobra Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/CobraPlus.txt)|
 ----|
 
 ## Description
