@@ -2,7 +2,7 @@
 ![Aries](http://i.imgur.com/KCd233K.jpg)
 
 # Download
-[Aries](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Aries.txt)|
+[Aries](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/Aries.txt)|
 ----|
 
 ## Description
