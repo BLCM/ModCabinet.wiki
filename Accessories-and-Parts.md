@@ -7,7 +7,7 @@
 * [[Double Anarchy|Double Anarchy]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[E-Tech Pistols Remastered|E-Tech Pistols Remastered]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Explosive Element Parts|Explosive Element Parts]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Gemstone E-Tech Weapons|Gemstone E-Tech Weapons]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Gemstone E-Tech and Special Weapons|Gemstone E-Tech and Special Weapons]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Heavy Shotgun Accessory|Heavy Shotgun Accessory]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Jakobs & Torgue E-Tech Weapons|Jakobs & Torgue E-Tech Weapons]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Lawed & Ordered Up|Lawed & Ordered Up]] By [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
