@@ -2,9 +2,9 @@
 ![Darlin'](http://i.imgur.com/uU3zxF3.jpg)
 
 # Download
-[Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Darlinv2.txt)|
+[Darlin'](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/DarlinV2.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DarlinV2.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/DarlinV2.txt)|
 
 ## Description
 Turns the Stomper (or Wallop) into a "Moxxi" Gatling Gun.
