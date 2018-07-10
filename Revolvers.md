@@ -4,7 +4,7 @@
 [Gallery](https://imgur.com/a/ixEuYea)
 
 # Download
-[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Revolvers.txt)|
+[Revolvers](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/Revolvers.txt)|
 ----|
 
 ## Description
