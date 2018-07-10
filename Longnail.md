@@ -2,7 +2,7 @@
 ![Longnail](http://i.imgur.com/rZk3WZp.jpg)
 
 # Download
-[Longnail](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/LongnailV2.txt)|
+[Longnail](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/LongnailV2.txt)|
 ----|
 
 ## Description
