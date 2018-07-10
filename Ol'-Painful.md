@@ -2,7 +2,7 @@
 ![OlPainful](http://i.imgur.com/SYd4HQu.jpg)
 
 # Download
-[Ol' Painful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Ol'Painful.txt)|
+[Ol' Painful](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Ol'Painful.txt)|
 ----|
 
 ## Description
