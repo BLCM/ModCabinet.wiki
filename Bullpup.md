@@ -2,7 +2,7 @@
 ![Bullpup](http://i.imgur.com/PnCVe6n.jpg)
 
 # Download
-[Bullpup](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Bullpup.txt)|
+[Bullpup](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/Bullpup.txt)|
 ----|
 
 ## Description
