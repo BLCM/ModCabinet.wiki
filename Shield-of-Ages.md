@@ -2,7 +2,7 @@
 ![Shield of Ages](http://i.imgur.com/qSANQYi.jpg)
 
 # Download
-[Shield of Ages](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ShieldOfAgesV3.txt)|
+[Shield of Ages](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shields/ShieldOfAgesV3.txt)|
 ----|
 
 ## Description
