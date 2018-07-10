@@ -2,7 +2,7 @@
 ![Amulet](http://i.imgur.com/lcxH3ft.jpg)
 
 # Download
-[Better Mysterious Amulet](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterMysteriousAmulet.txt)|
+[Better Mysterious Amulet](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Relics/BetterMysteriousAmulet.txt)|
 ----|
 
 ## Description
