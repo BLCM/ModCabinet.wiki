@@ -1,7 +1,6 @@
 [[← Go back|Borderlands-2]]
 
 * [[Bee-Themed Bee|Bee-Themed Bee]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Better Seraph Shield Skins|Better Seraph Shield Skins]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[BL1Colors|BL1Colors]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Cobra Plus|Cobra Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Dahl Skins|DahlSkins]] by [AngrierPat](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat)
@@ -11,8 +10,6 @@
 * [[Gold ALL THE THINGS|Gold ALL THE THINGS]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Hawkeye UCP|Hawkeye UCP]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Jakobs Skin Overhaul|JakobsSkinOverhaul]] by [IK4MS](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/IK4MS)
-* [[Legendary and Seraph Grenade Skins|Legendary and Seraph Grenade Skins]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Legendary Shield Recolors|Legendary Shield Recolors]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Little Evie Alternative|Little Evie Alternative]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Norfleet Plus|Norfleet Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Orphan Blinger|Orphan Blinger]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
