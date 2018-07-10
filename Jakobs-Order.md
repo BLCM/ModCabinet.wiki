@@ -2,7 +2,7 @@
 ![Order](https://i.imgur.com/iY4JO8J.jpg)
 
 # Download
-[Jakobs Order](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/JakobsOrder.txt)|
+[Jakobs Order](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shields/JakobsOrder.txt)|
 ----|
 
 ## Description
