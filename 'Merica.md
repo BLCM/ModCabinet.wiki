@@ -2,7 +2,7 @@
 !['Merica](http://i.imgur.com/1LtYwMt.jpg)
 
 # Download
-['Merica](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HammerV3.txt)|
+['Merica](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/Merica.txt)|
 ----|
 
 ## Description
