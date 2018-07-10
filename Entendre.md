@@ -2,7 +2,7 @@
 ![Entendre](http://i.imgur.com/DngnjQS.jpg)
 
 # Download
-[Entendre](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Entendre.txt)|
+[Entendre](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Entendre.txt)|
 ----|
 
 ## Description
