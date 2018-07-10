@@ -7,7 +7,7 @@ Sniper Rifle
 ![Sniper](http://i.imgur.com/BMUII5d.jpg)
 
 # Download
-[Gearbox Guns Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GearboxGunsPlus.txt)|
+[Gearbox Guns Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/GearboxGunsPlus.txt)|
 ----|
 
 ## Description
