@@ -9,7 +9,7 @@ Very rare weapon
 ![Very rare weapon](http://i.imgur.com/0OwWbSe.jpg)
 
 # Download
-[Old Hyperion](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/OldHyperion%20(Pre-Sequel%20style).txt)|
+[Old Hyperion](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/OldHyperion%20(Pre-Sequel%20style).txt)|
 ----|
 
 ## Description
