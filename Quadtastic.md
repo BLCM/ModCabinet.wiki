@@ -6,9 +6,9 @@
 ![Land](http://i.imgur.com/6edsBu7.jpg)
 
 # Download
-[Quadtastic](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Quadtastic.txt)|
+[Quadtastic](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/Quadtastic.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Quadtastic.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Gear%20Packs/Quadtastic.txt)|
 
 ## Description
 When one's not enough, two is too few, and three has fleas, do more with four.
