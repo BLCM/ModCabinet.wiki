@@ -3,7 +3,7 @@
 ![Impaler](https://i.imgur.com/jQzz99s.jpg)
 
 # Download
-[Better Black Hole and Impaler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterBlackHoleAndImpaler.txt)|
+[Better Black Hole and Impaler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shields/BetterBlackHoleAndImpaler.txt)|
 ----|
 
 ## Description
