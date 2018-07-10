@@ -1,5 +1,5 @@
 # Download
-[Firing Mode Free-er Upper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FiringMode-Free-er-Upper.txt)|
+[Firing Mode Free-er Upper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/FiringMode-Free-er-Upper.txt)|
 ----|
 
 ## Description
