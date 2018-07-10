@@ -2,7 +2,7 @@
 ![Bedrum](https://imgur.com/erDBvhT.jpg)
 
 # Download
-[Bedrum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Bedrum.txt)|
+[Bedrum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/Bedrum.txt)|
 ----|
 
 ## Description
