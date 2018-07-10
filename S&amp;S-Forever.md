@@ -15,6 +15,7 @@ More items - http://imgur.com/a/AfYpm
 # Download
 [S&S Forever](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S&SForeverV8.txt) |
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Manufacturer%20Changes/S&SForeverV8.txt)|
 
 # Description
 S&S FOREVER 8.0
