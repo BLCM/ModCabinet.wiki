@@ -2,7 +2,7 @@
 ![Omni-Cannon](http://i.imgur.com/Vmf9kDE.jpg)
 
 # Download
-[Omni-Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/OmniCannon.txt)|
+[Omni-Cannon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/OmniCannon.txt)|
 ----|
 
 ## Description
