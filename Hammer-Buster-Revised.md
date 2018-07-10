@@ -2,7 +2,7 @@
 ![Hammer Buster Revised](http://i.imgur.com/ssdEpQU.jpg)
 
 # Download
-[Hammer Buster Revised](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HammerBusterRevised.txt)|
+[Hammer Buster Revised](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/HammerBusterRevised.txt)|
 ----|
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/HammerBusterRevised.txt)|
 
