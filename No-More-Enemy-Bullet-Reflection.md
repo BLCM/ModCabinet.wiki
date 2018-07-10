@@ -1,5 +1,5 @@
 # Download
-[No More Enemy Bullet Reflection](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NoMoreEnemyBulletReflection.txt)|
+[No More Enemy Bullet Reflection](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/NoMoreEnemyBulletReflection.txt)|
 ----|
 
 ## Description
