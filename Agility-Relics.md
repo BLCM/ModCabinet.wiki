@@ -5,7 +5,7 @@ Heart of the Ancients
 ![Heart](http://i.imgur.com/sslNayw.jpg)
 
 # Download
-[Agility Relics](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AgilityRelics.txt)|
+[Agility Relics](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Relics/AgilityRelics.txt)|
 ----|
 
 ## Description
