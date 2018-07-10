@@ -2,7 +2,7 @@
 ![Order](https://i.imgur.com/rnL1BZv.jpg)
 
 # Download
-[Osmosis](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Osmosis.txt)|
+[Osmosis](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shields/Osmosis.txt)|
 ----|
 
 ## Description
