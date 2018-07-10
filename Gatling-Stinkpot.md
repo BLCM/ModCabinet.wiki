@@ -2,7 +2,7 @@
 ![Gatling Stinkpot](http://i.imgur.com/U0z5Noz.jpg)
 
 # Download
-[Gatling Stinkpot](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GatlingStinkpotV2.txt)|
+[Gatling Stinkpot](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/GatlingStinkpotV2.txt)|
 ----|
 
 ## Description
