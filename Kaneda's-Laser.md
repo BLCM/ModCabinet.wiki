@@ -2,7 +2,7 @@
 ![Kaneda's Laser](http://i.imgur.com/90dYbFQ.jpg)
 
 # Download
-[Kaneda's Laser](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/KanedasLaserV2.txt)|
+[Kaneda's Laser](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/KanedasLaserV2.txt)|
 ----|
 
 ## Description
