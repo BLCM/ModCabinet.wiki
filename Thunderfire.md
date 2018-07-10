@@ -4,7 +4,7 @@ Alternative skin;
 ![Hot](http://i.imgur.com/RCxocv0.jpg)
 
 # Download
-[Thunderfire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ThunderfireV5.txt)|
+[Thunderfire](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/ThunderfireV5.txt)|
 ----|
 
 ## Description
