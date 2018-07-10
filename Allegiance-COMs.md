@@ -6,7 +6,7 @@ Gallery of COMs;
 http://imgur.com/a/DbPPL
 
 # Download
-[Allegiance COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AllegianceCOMs.txt)|
+[Allegiance COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/AllegianceCOMs.txt)|
 ----|
 
 ## Description
