@@ -6,7 +6,7 @@
 ![Mongol](https://imgur.com/YQAaYCQ.jpg)
 
 # Download
-[Techtastic](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Techtastic.txt)|
+[Techtastic](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/Techtastic.txt)|
 ----|
 
 ## Description
