@@ -6,7 +6,7 @@
 ![Devastator](http://i.imgur.com/1Tfqgv2.jpg)
 
 # Download
-[Seraph Skins DLC1 Style](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SeraphSkinsDLC1Style.txt)|
+[Seraph Skins DLC1 Style](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/SeraphSkinsDLC1Style.txt)|
 ----|
 
 ## Description
