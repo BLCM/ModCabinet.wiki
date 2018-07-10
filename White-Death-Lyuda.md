@@ -2,7 +2,7 @@
 ![WhiteDeath](http://i.imgur.com/KKMdbk5.jpg)
 
 # Download
-[White Death](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/WhiteDeath.txt)|
+[White Death](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/WhiteDeath.txt)|
 ----|
 
 ## Description
