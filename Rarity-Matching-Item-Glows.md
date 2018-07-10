@@ -2,7 +2,7 @@
 Gallery - http://imgur.com/a/4TF9w
 
 # Download
-[Rarity-Matching Item Glows](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/RarityMatchingItemGlowsV3.txt)|
+[Rarity-Matching Item Glows](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/RarityMatchingItemGlowsV3.txt)|
 ----|
 
 ## Description
