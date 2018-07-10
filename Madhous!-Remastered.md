@@ -3,7 +3,7 @@
 ![Madhous! Remastered](http://i.imgur.com/XHBXHOj.jpg)
 
 # Download
-[Madhous! Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/MadhousRemastered.txt)|
+[Madhous! Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/MadhousRemastered.txt)|
 ----|
 
 ## Description
