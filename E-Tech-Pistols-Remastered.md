@@ -5,7 +5,7 @@ A Vladof Plasma Pistol.
 ![Plasma Pistol](https://i.imgur.com/gJo6bqa.jpg)
 
 # Download
-[E-Tech Pistols Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ETechPistolsRemasteredV4.txt)|
+[E-Tech Pistols Remastered](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/ETechPistolsRemasteredV4.txt)|
 ----|
 
 ## Description
