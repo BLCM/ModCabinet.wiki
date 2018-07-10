@@ -2,7 +2,7 @@
 ![Fast Talker](http://i.imgur.com/bKbtpdC.jpg)
 
 # Download
-[Fast Talker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FastTalkerV2.txt)|
+[Fast Talker](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/FastTalkerV2.txt)|
 ----|
 
 ## Description
