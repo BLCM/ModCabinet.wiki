@@ -3,7 +3,7 @@
 ![Firing](http://i.imgur.com/hcezErt.jpg)
 
 # Download
-[Electrum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Electrum.txt)|
+[Electrum](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Electrum.txt)|
 ----|
 
 ## Description
