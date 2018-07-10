@@ -3,9 +3,9 @@
 ![Gunshow](https://imgur.com/zBpx4EK.jpg)
 
 # Download
-[Gunshow](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gunshow.txt)|
+[Gunshow](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/Gunshow.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Gunshow.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pistols/Gunshow.txt)|
 
 ## Description
 Turns Gwen's Head into a joke weapon
