@@ -2,7 +2,7 @@
 ![Fist](https://i.imgur.com/OfC6IjU.jpg)
 
 # Download
-[Silver Fist](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SilverFist.txt)|
+[Silver Fist](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/SilverFist.txt)|
 ----|
 
 ## Description
