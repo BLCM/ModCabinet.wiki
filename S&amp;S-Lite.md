@@ -13,7 +13,7 @@ Gemstone weapon
 More items - http://imgur.com/a/AfYpm
 
 # Download
-[S&S Lite](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/S&SLite.txt) |
+[S&S Lite](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S&SLite.txt) |
 ----|
 
 # Description
