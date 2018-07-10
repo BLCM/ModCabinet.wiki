@@ -4,7 +4,7 @@
 # Download
 [Hammer Buster Revised](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HammerBusterRevised.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/HammerBusterRevised.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/HammerBusterRevised.txt)|
 
 ## Description
 Every other Jakobs Legendary weapon is a shotgun, or a pseudo-shotgun. Just completing the ensemble.
