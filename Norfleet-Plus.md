@@ -2,7 +2,7 @@
 ![NorfleetPlus](http://i.imgur.com/4Doe4wy.jpg)
 
 # Download
-[Norfleet Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NorfleetPlus.txt)|
+[Norfleet Plus](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/NorfleetPlus.txt)|
 ----|
 
 ## Description
