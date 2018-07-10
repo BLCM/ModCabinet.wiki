@@ -2,7 +2,7 @@
 ![COMs](http://i.imgur.com/kjTh5jy.jpg)
 
 # Download
-[More COM Skill Scaling](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/MoreCOMSkillScaling.txt)|
+[More COM Skill Scaling](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/MoreCOMSkillScaling.txt)|
 ----|
 
 ## Description
