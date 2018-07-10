@@ -4,7 +4,7 @@
 ![Drop](https://i.imgur.com/ZywBge0.jpg)
 
 # Download
-[Smasher](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Smasher.txt)|
+[Smasher](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/Smasher.txt)|
 ----|
 
 ## Description
