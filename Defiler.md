@@ -3,9 +3,9 @@
 ![Defiler](http://i.imgur.com/LEDsWG8.jpg)
 
 # Download
-[Defiler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/DefilerV3.txt)|
+[Defiler](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/DefilerV3.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/DefilerV3.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pistols/DefilerV3.txt)|
 
 ## Description
 Turns the Infection into the Borderlands 1 Defiler.
