@@ -4,9 +4,9 @@
 ![Comparison](http://i.imgur.com/PPUa5VK.jpg)
 
 # Download
-[Infinity Beyond](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/InfinityBeyond.txt)|
+[Infinity Beyond](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/InfinityBeyond.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/InfinityBeyond.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pistols/InfinityBeyond.txt)|
 
 ## Description
 Takes the Infinity up a notch.
