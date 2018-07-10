@@ -2,7 +2,7 @@
 ![BeeBee](http://i.imgur.com/EcbONyp.jpg)
 
 # Download
-[Bee-Themed Bee](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BeeThemedBee.txt)|
+[Bee-Themed Bee](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/BeeThemedBee.txt)|
 ----|
 
 ## Description
