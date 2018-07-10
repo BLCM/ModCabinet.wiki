@@ -2,7 +2,7 @@
 ![Draco](http://i.imgur.com/Y2jwZtU.jpg)
 
 # Download
-[Draco](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Draco.txt)|
+[Draco](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Draco.txt)|
 ----|
 
 ## Description
