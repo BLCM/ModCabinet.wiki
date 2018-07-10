@@ -3,7 +3,7 @@
 ![Hard Reboot](http://i.imgur.com/nbdsmpx.jpg)
 
 # Download
-[Hard Reboot](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/HardReboot.txt)|
+[Hard Reboot](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/HardReboot.txt)|
 ----|
 
 ## Description
