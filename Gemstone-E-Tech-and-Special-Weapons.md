@@ -13,7 +13,7 @@ Gemstone Seraph and Legendary
 ![Gemstones](http://i.imgur.com/echbhUw.jpg)
 
 # Download
-[Gemstone E-Tech and Special Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/GemstoneEtechAndSpecialWeapons.txt)|
+[Gemstone E-Tech and Special Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/GemstoneEtechAndSpecialWeapons.txt)|
 ----|
 
 ## Description
