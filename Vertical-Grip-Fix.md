@@ -3,9 +3,9 @@
 ![Vertical](https://i.imgur.com/UfbzPJW.jpg)
 
 # Download
-[Vertical Grip Fix](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/VerticalGripFix.txt)|
+[Vertical Grip Fix](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/VerticalGripFix.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/VerticalGripFix.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/VerticalGripFix.txt)|
 
 ## Description
 Adjusts the Vertical Grip so that it gives 40% more projectiles instead of a flat +2 projectiles. It makes the Vertical Grip on shotguns with a high projectile count less redundant.
