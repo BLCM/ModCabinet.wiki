@@ -1,6 +1,6 @@
 # Screenshot
 Example of a Crawmerax COM;
-![Craw](http://i.imgur.com/XH92Vtv.jpg)
+![Craw](http://i.imgur.com/ivBUL45.jpg)
 
 Example of a Seraph COM;
 ![Seraph](http://i.imgur.com/ChxnN8D.jpg)
@@ -9,7 +9,7 @@ Gallery of COMs;
 https://imgur.com/a/9yszNBW
 
 # Download
-[Slayer COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SlayerCOMs.txt)|
+[Slayer COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/SlayerCOMs.txt)|
 ----|
 
 ## Description
