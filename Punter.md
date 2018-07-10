@@ -2,9 +2,9 @@
 ![Punter](https://imgur.com/UNrWPGM.jpg)
 
 # Download
-[Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/PunterV3.txt)|
+[Punter](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/PunterV3.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Punterv3.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Shotguns/Punterv3.txt)|
 
 ## Description
 Replaces the Hydra with a "true" Hammerlock shotgun.
