@@ -2,7 +2,7 @@
 ![Berrigan](http://i.imgur.com/l8CA19l.jpg)
 
 # Download
-[Berrigan](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Berriganv2.txt)|
+[Berrigan](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/Berriganv2.txt)|
 ----|
 
 ## Description
