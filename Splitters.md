@@ -7,7 +7,7 @@ Bandit Splity Shoty
 ![Bandit](https://i.imgur.com/toJcV2b.jpg)
 
 # Download
-[Splitters](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/SplittersV6.txt)|
+[Splitters](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/SplittersV6.txt)|
 ----|
 
 ## Description
