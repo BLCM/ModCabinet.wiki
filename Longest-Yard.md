@@ -2,7 +2,7 @@
 ![Longest Yard](http://i.imgur.com/hE7vfqa.jpg)
 
 # Download
-[Longest Yard](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/LongestYard.txt)|
+[Longest Yard](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/LongestYard.txt)|
 ----|
 
 ## Description
