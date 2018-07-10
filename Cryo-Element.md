@@ -8,7 +8,7 @@
 ![Cryophobia](https://i.imgur.com/7aFDCsG.jpg)
 
 # DOWNLOAD
-[Cryo Element](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CryoElement.txt) |
+[Cryo Element](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/CryoElement.txt) |
 ----|
 
 # Description
