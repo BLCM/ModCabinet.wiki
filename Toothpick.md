@@ -2,7 +2,7 @@
 ![Toothpick](http://i.imgur.com/fbbiYMa.jpg)
 
 # Download
-[Toothpick](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Toothpick.txt)|
+[Toothpick](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/Toothpick.txt)|
 ----|
 
 ## Description
