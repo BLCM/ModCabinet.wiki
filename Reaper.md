@@ -2,9 +2,9 @@
 ![Reaper](http://i.imgur.com/glBAgUl.jpg)
 
 # Download
-[Reaper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Reaper.txt)|
+[Reaper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/Reaper.txt)|
 ----|
-[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Reaper.txt)|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Pistols/Reaper.txt)|
 
 ## Description
 Turns Logan's Gun into a recreation of the Borderlands 1 Reaper pistol.
