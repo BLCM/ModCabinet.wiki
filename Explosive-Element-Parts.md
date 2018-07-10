@@ -3,7 +3,7 @@
 ![Comparison](http://i.imgur.com/7E17Fob.jpg)
 
 # Download
-[Explosive Element Parts](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/ExplosiveElementParts.txt)|
+[Explosive Element Parts](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/ExplosiveElementParts.txt)|
 ----|
 
 ## Description
