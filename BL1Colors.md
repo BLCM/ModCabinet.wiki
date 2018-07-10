@@ -2,7 +2,7 @@
 Gallery - http://imgur.com/a/2EKr8
 
 # Download
-[BL1Colors](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BL1Colors.txt)|
+[BL1Colors](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Skins/BL1Colors.txt)|
 ----|
 
 ## Description
