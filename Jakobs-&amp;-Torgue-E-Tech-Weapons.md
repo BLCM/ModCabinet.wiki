@@ -19,7 +19,7 @@ E-Tech Launcher
 
 
 # Download
-[Jakobs & Torgue E-Tech Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Jakobs%26TorgueEtechs.txt)|
+[Jakobs & Torgue E-Tech Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/Jakobs%26TorgueEtechs.txt)|
 ----|
 
 ## Description
