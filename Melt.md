@@ -2,7 +2,7 @@
 ![Melt](http://i.imgur.com/7747nIR.jpg)
 
 # Download
-[Melt](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Melt.txt)|
+[Melt](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Melt.txt)|
 ----|
 
 ## Description
