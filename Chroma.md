@@ -3,7 +3,7 @@
 ![Shots](https://i.imgur.com/LFBFhIu.jpg)
 
 # Download
-[Chroma](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Chroma.txt)|
+[Chroma](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Chroma.txt)|
 ----|
 
 ## Description
