@@ -2,7 +2,7 @@
 ![Spadroon](https://i.imgur.com/I0PaFFE.jpg)
 
 # Download
-[Bright Spadroon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BrightSpadroon.txt)|
+[Bright Spadroon](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/BrightSpadroon.txt)|
 ----|
 
 ## Description
