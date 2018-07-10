@@ -5,7 +5,7 @@ Corrosive/Slag Bone of the Ancients
 ![Corrosive](https://i.imgur.com/JVSgdWv.jpg)
 
 # Download
-[Better Bones of the Ancient Relics](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BetterBones.txt)|
+[Better Bones of the Ancient Relics](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Relics/BetterBones.txt)|
 ----|
 
 ## Description
