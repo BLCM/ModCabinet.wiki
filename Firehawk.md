@@ -3,7 +3,7 @@
 ![Firehawk](http://i.imgur.com/Rq5OEkK.jpg)
 
 # Download
-[Firehawk](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/FirehawkV3.txt)|
+[Firehawk](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Pistols/FirehawkV3.txt)|
 ----|
 
 ## Description
