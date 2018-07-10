@@ -2,7 +2,7 @@
 ![Boomacorn](http://i.imgur.com/A0u2I1a.jpg)
 
 # Download
-[Boomacorn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/BoomacornV3.txt)|
+[Boomacorn](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/BoomacornV3.txt)|
 ----|
 
 ## Description
