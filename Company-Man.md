@@ -2,7 +2,7 @@
 ![Company Man](https://i.imgur.com/SwVJbBG.jpg)
 
 # Download
-[Company Man](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/CompanyMan.txt)|
+[Company Man](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/CompanyMan.txt)|
 ----|
 
 ## Description
