@@ -2,7 +2,7 @@
 ![Plunkett](http://i.imgur.com/aY0EyCh.jpg)
 
 # Download
-[Plunkett](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Plunkett.txt)|
+[Plunkett](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Sniper%20Rifles/Plunkett.txt)|
 ----|
 
 ## Description
