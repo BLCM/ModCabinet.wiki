@@ -2,7 +2,7 @@
 ![Floating](http://i.imgur.com/WUIHpNq.jpg)
 
 # Download
-[No-Gravity Ragdolls](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/NoGravityRagdolls.txt)|
+[No-Gravity Ragdolls](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/NoGravityRagdolls.txt)|
 ----|
 
 ## Description
