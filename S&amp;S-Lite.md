@@ -15,6 +15,7 @@ More items - http://imgur.com/a/AfYpm
 # Download
 [S&S Lite](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Manufacturer%20Changes/S&SLite.txt) |
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Manufacturer%20Changes/S&SLite.txt)|
 
 # Description
 Completely overhauls the Bandit manufacturer into S&S from Borderlands 1. 
