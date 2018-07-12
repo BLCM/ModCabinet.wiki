@@ -3,7 +3,7 @@
 [BL2 Early Bloomer](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Early%20Bloomer) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -14,6 +14,11 @@ There's no problem with having both this and UCP enabled -- it'll just mean that
 This mod was copied directly from a section of my Better Loot mod. If you're running Better Loot, you already have this mod active, so there's no reason to import it again.
 
 # Changelog
+
+**v1.1.0**, July 11, 2018:
+ * Converted to BLCMM format (no longer compatible with FilterTool)
+ * Updated part unlock mechanism to play more nicely with custom objects.
+   Should no longer conflict with custom grenade/COM mods, for instance.
 
 **v1.0.0**, May 23, 2018:
  * Initial public release
