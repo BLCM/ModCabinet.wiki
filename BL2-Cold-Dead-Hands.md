@@ -3,7 +3,7 @@
 [BL2 Cold Dead Hands](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Cold%20Dead%20Hands) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -32,5 +32,50 @@ via world drops, chests, and the like.
 
 # Changelog
 
-**v1.0.0**, June 2, 2018:
+**v1.1.0** - July 17, 2018 (commit `7a654f0ac8e8682814395f335ecdb6358b138984`)
+ * Converted to BLCM format *(we now require BLCMM; FilterTool is not supported)*
+ * Updated for UCP 4.1 Compatibility *(various loot pool reassignments)*
+ * Added an option to have enemy guns not drop all the time (at least at lower
+   rarities), as we have in the TPS version of this mod.  This is, more or less,
+   BL1-style loot drops, apparently.
+ * Added an option to not have rocket launchers in the global equip pools, mostly
+   for help in UVHM where facing launcher-using enemies is *suuper* deadly.
+ * Added in my BL2 Early Bloomer mod to enable all item/weapon types from the
+   very beginning of the game.
+ * Forced some early-game unlocks from Early Bloomer to be active at all times,
+   regardless of whether that option is selected, to prevent early-game enemies
+   from having no equipment.
+ * Reorganized the section which disables world weapon/shield drops so that
+   disabling weapons/shields in chests is easily toggleable via a single
+   category.
+ * Specific enemy tweaks:
+   * Added bosses from Digistruct Peak:
+      * Bone Head 3.0 equips Bone Shredder / Shredifier
+      * Digi Doc Mercy has a 50% chance to equip the Infinity
+      * Digi Assassins all equip as they do in Southpaw Steam and Power
+   * Set Nomad Pyros to equip/drop real ARs in Normal (formerly they would only do
+     so in TVHM+)
+   * Fixed Boom and Bewm to drop their shotguns properly
+   * Made Badass Creepers and Chubby/Tubby enemies use our unique-drop-chance
+     selection for their unique drops
+   * Removed putting "real" shields on Jack's Digistruct Clones during the
+     storyline Warrior battle, and from the Handsome Sorcerer's Clones during
+     the Dragon Keep DLC final battle.
+ * Changed some enemy shield pools so they can't spawn Turtle shields, since
+   Turtle shields can potentially cause the enemy to become literally unkillable,
+   with the right combination of shield parts, rarity, and level:
+    * Midget Rats
+    * Laney's Dwarves
+    * Hyperion Hawks
+    * Psycho Snow Midgets
+ * Included necessary skinpool reassignment code in the mod itself, so we don't
+   rely on anything from UCP.
+ * Fixes some errant commas in various statements (didn't affect the mod itself
+   but was causing some syntax warnings in BLCMM)
+ * Cosmetic changes in Enemy Gear Quality comments:
+   * Ensure that reported rarity percentages report "1%" instead of "1.0%".
+   * Condense regular/badass percentages onto the same lines
+ * Alphabetized boss lists in "Boss Unique Weapon Frequency" section
+
+**v1.0.0** - June 2, 2018 (commit `e69036bad26493073be7bd82207266aac77d2577`)
  * Initial Release
