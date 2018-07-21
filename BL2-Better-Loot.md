@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.2.2
+**Current Version:** v1.3.0
 
 # Description
 
@@ -13,10 +13,55 @@ See the link above for a very thorough README containing all the details of what
 
 # Changelog
 
-**v1.2.2**, April 25, 2018:
+**v1.3.0**, July 21, 2018:
+ * Converted to BLCM format *(BLCMM is now required, FilterTool is not supported)*
+ * Merged all versions into a single master file
+   * "Lootsplosion" and "Reasonable" variants are options in a mutually-exclusive
+     category in the mod, rather than separate files
+   * Removed "standalone" and "standalone offline" variants *(this is now much better
+     managed by BLCMM)*
+ * Added three extra drop quality presets, for a total of five:
+   * Excellent (formerly "Lootsplosion")
+   * Very Good
+   * Good (formerly "Reasonable")
+   * Improved
+   * Stock-ish
+ * Added wider selection of boss unique drop rate selections
+ * Added a category to choose drop quantities for bosses, in addition to the drop rates
+ * Set a few creature minibosses (such as Pimon and Tumba) to guarantee their
+   unique drops.
+ * Allow customized legendary pool by providing options for adding uniques, seraphs,
+   and pearls individually rather than hardcoding them all at once.  Moved that category
+   up to being a top-level category as well.
+ * Removed buffs for Big Game Hunt DLC rare skins.  We weren't touching any other
+   skin drop percentages, which made them an anomaly.
+ * Converted to a nicer method of unlocking early-game weapon/item parts which should
+   play more nicely with custom items (taken from BL2 Early Bloomer)
+ * Improved chances of dart/spiker spawns, since UCP4.1 gave them some reasonable buffs.
+   Still a bit less likely than gemstone pistols, though
+ * Reduced drop chances of Treants dropping the Bee, and of the Skeleton Kings dropping
+   the Emperor (so long as UCP is active, in the latter case)
+ * Resolved conflicts with UCP:
+   * Set BLNG loader to also drop Sledge's Shotgun, as UCP does, so that we're not
+     overriding that behavior for UCP users.  People not using UCP will just have to
+     cope with the extra shotgun drop chance.
+   * Set Hyperius to use UCP's changes (all DLC1 Seraph items, replacing Kiss of Death
+     with Black Hole)
+ * Set Badass Creepers to use global drop probabilities for their unique gear (this
+   is present in UCP 4.1 as well)
+ * Force some early-game gear unlocks, to prevent the first chest at the end of
+   Windshear Waste from being empty of gear, thus blocking mission progress.
+ * Removed disabled-by-default categories which I'd had in there for my own testing
+   purposes.  No real need to have them in there in the first place, and it just made
+   checking/unchecking the mod fraught with potential unintended side effects.
+ * Fixed some errant commas in a few statements (wasn't actually causing problems, but
+   throwing syntax warnings in BLCMM)
+ * Alphabetized a few categories which needed it
+
+**v1.2.2**, April 25, 2018 (commit `2618668b068b93a397820dcbabcae9bf83a67fd8`):
  * Changed mod filenames to have a `.txt` extension.
 
-**v1.2.1**, April 25, 2018:
+**v1.2.1**, April 25, 2018 (commit `1a51920b01805297d7f15f5341587e9e56cc7758`):
  * Fixed an error in the Torgue Token quantity improvement section.
  * Fixed a conflict between our "Force Alignment COMs Blue And Higher" section and
    our "Exhaustive Weapon/Item Part Unlocks" section.
