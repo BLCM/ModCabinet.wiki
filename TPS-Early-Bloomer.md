@@ -3,7 +3,7 @@
 [TPS Early Bloomer](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Early%20Bloomer) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -14,6 +14,13 @@ There's no problem with having both this and UCP enabled -- it'll just mean that
 This mod was copied directly from a section of my Better Loot mod. If you're running Better Loot, you already have this mod active, so there's no reason to import it again.
 
 # Changelog
+
+**v1.1.0**, July 22, 2018:
+ * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
+ * Added a missing grenade unlock: Four Seasons
+ * Switch to dynamically generating the exhaustive part unlock section in the
+   generation script itself.
+ * Added a byline in the mod header comments
 
 **v1.0.0**, May 23, 2018:
  * Initial public release
