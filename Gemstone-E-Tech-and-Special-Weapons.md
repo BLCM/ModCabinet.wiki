@@ -22,6 +22,7 @@ Enables Gemstone variants of E-Techs to spawn, as well as Gemstone versions of U
 Options to toggle what and what does not spawn are available, such as preventing E-Techs but allowing Special weapons, or preventing special weapons that are normally elementally locked like the Thunderball Fists from spawning as Gemstones (on by Default). You can further toggle each of those by manufacturer/gem (Quartz, emerald, etc.).
 
 ## Notes
+Guns that are not included in the main game or Dragon's Keep DLC are not included. This is due to the game deleting the gun barrel upon entering a save file, and I can't legally fix that.
 The game will delete the weapons if you do not run the mod before loading a save file.
 These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade).
 Due to hotfix "brilliance", Aquamarine Railers won't work unless you do the following;
