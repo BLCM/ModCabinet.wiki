@@ -3,7 +3,7 @@
 [BL2 Cold Dead Hands](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Cold%20Dead%20Hands) |
 ----|
 
-**Current Version:** v1.1.0
+**Current Version:** v1.1.1
 
 # Description
 
@@ -31,6 +31,14 @@ Grenade Mods, Class Mods, and Relics will still be acquired as per usual -
 via world drops, chests, and the like.
 
 # Changelog
+
+**v1.1.1** - July 22, 2018
+ * Included fix, thanks to 55tumbl, so that enemies using Roid/Maylay shields 
+   receive the intended melee damage boost, instead of the extremely powerful
+   attacks that they were doing.
+ * Updated bundled BL2 Early Bloomer to v1.1.1, to include a couple of items
+   which weren't properly unlocked previously.
+ * Removed some outdated wording in the mod header comments
 
 **v1.1.0** - July 17, 2018 (commit `7a654f0ac8e8682814395f335ecdb6358b138984`)
  * Converted to BLCM format *(we now require BLCMM; FilterTool is not supported)*
