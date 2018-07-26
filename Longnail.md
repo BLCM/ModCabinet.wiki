@@ -8,6 +8,3 @@
 ## Description
 Turns the Patriot into the Longnail from Pre-Sequel.
 
-## Note
-If you want to use this weapon instead of the "Argus" in Atlas Reborn, activate this file after Atlas Reborn.
-
