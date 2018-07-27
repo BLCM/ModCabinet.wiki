@@ -4,4 +4,5 @@
 * [[Speedier Moon Buggies]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech)
 * [[Speedier Stingrays]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech)
 * [[TPS Early Bloomer]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech)
+* [[TPS Expanded Legendary Pools]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech)
 * [[TPS No Wasted COMs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech)
