@@ -20,3 +20,4 @@
 * [[Volcano Reskin|VolcanoReskin]] by [IK4MS](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/IK4MS)
 * [[White Death Lyuda|White Death Lyuda]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[White Pitchfork|White Pitchfork]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[More Blood|More Blood]] by [Juso](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Juso)
