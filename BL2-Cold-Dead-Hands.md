@@ -3,7 +3,7 @@
 [BL2 Cold Dead Hands](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Cold%20Dead%20Hands) |
 ----|
 
-**Current Version:** v1.1.1
+**Current Version:** v1.1.2
 
 # Description
 
@@ -32,7 +32,11 @@ via world drops, chests, and the like.
 
 # Changelog
 
-**v1.1.1** - July 22, 2018
+**v1.1.2** - July 27, 2018 (commit `7b6a65ac43fb61276062ec2d829c6fc163979ef7`):
+ * Added more options for rocket launcher equip chances other than the binary
+   choice from previous versions.
+
+**v1.1.1** - July 22, 2018 (commit `483c10f4e54d16b40dd4ebe8e787a0580f377d32`)
  * Included fix, thanks to 55tumbl, so that enemies using Roid/Maylay shields 
    receive the intended melee damage boost, instead of the extremely powerful
    attacks that they were doing.
