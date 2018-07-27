@@ -3,7 +3,7 @@
 [TPS Cold Dead Hands](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Cold%20Dead%20Hands) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -39,6 +39,17 @@ strange behavior, definitely look me up on Discord, github, or email, with
 full details of how you've got it configured, and I can take a look.
 
 # Changelog
+
+**v1.1.0**, July 27, 2018 (commit `889a322f5f4e370ad3ccbad14395355b590bda9d`):
+ * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
+ * Added more options for rocket launcher equip chances other than the binary
+   choice from previous versions.
+ * Added in my TPS Early Bloomer mod to enable all item/weapon types from the
+   very beginning of the game
+ * Forced some early-game unlocks from Early Bloomer to be active at all times,
+   regardless of whether that option is selected
+ * Alphabetized a few categories which were in need of it (mostly in the
+   categories which deal with specific enemies)
 
 **v1.0.0**, July 9, 2018 (commit `502a6d1e2a96a76750299b930e267074e6dc260e`):
  * Initial public release
