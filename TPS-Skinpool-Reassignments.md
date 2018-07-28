@@ -3,7 +3,7 @@
 [TPS Skinpool Reassignments](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Skinpool%20Reassignments) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -19,6 +19,9 @@ for a registry of TPS Skin Pools, if you'd like to use one of these pools in
 a TPS mod.
 
 # Changelog
+
+**v1.1.0**, July 28, 2018:
+ * Converted to BLCM format *(BLCMM is now required; FilterTool will not work)*
 
 **v1.0.0**, June 9, 2018:
  * Initial public release
