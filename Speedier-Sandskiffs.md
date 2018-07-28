@@ -3,7 +3,7 @@
 [Speedier Sandskiffs](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Speedier%20Sandskiffs) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.1.0
 
 # Description
 
@@ -12,6 +12,9 @@ This mod improves the speed of all three varieties of Sandskiffs in Borderlands 
 https://www.youtube.com/watch?v=Kqdf6pdm7ic
 
 # Changelog
+
+**v1.1.0**, July 27, 2018:
+ * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
 
 **v1.0.0**, May 30, 2018:
  * Initial public release
