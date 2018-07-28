@@ -3,7 +3,7 @@
 [Guaranteed Phonic](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20Phonic) |
 ----|
 
-**Current Version:** v1.0.1
+**Current Version:** v1.1.0
 
 # Description
 
@@ -12,6 +12,10 @@ This is a super simple mod which just guarantees the spawn of Phonic Kraggon (or
 See the above link for a README with full details.
 
 # Changelog
+
+**v1.1.0**, July 27, 2018:
+ * Converted to BLCM format *(BLCMM is now required; will not work with FilterTool)*
+ * Added a byline to the mod header comments
 
 **v1.0.1**, April 25, 2018:
  * Renamed mod file to have a `.txt` extension.
