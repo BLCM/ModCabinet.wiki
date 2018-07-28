@@ -3,7 +3,7 @@
 [Guaranteed Varkid Evolution](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Guaranteed%20Varkid%20Evolution) |
 ----|
 
-**Current Version:** v1.0.2
+**Current Version:** v1.1.0
 
 # Description
 
@@ -12,6 +12,10 @@ This is a mod which sets the evolution probability of varkids to 100% regardless
 See the above link for a README with full details.
 
 # Changelog
+
+**v1.1.0**, July 27, 2018:
+ * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
+ * Added a byline to the mod header comments
 
 **v1.0.2**, April 25, 2018:
  * Renamed the mod to have a `.txt` extension.

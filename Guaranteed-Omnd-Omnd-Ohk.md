@@ -3,7 +3,7 @@
 [Guaranteed Omnd-Omnd-Ohk](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Guaranteed%20Omnd-Omnd-Ohk) |
 ----|
 
-**Current Version:** v1.0.1
+**Current Version:** v1.1.0
 
 # Description
 
@@ -12,6 +12,10 @@ This is a mod which sets the evolution probability of Badass Savages into Omnd-O
 See the above link for a README with full details.
 
 # Changelog
+
+**v1.1.0**, July 27, 2018:
+ * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
+ * Added a byline to the mod header comments
 
 **v1.0.1**, March 1, 2018:
  * Renamed the mod file to have a `.txt` extension
