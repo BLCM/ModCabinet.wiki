@@ -2,8 +2,9 @@
 
 * [[Aesthetic Stocks|AestheticStocks]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[AutoPickerUpper|AutoPickerUpper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[BL2 Early Bloomer]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
-* [[BL2 Expanded Legendary Pools]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
+* [[BL2 Configurable Slot Machines]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
+* [[BL2 Early Bloomer]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
+* [[BL2 Expanded Legendary Pools]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[BL2 No Wasted COMs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Cheaper Gambling|CheaperGambling]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Colorblind Rarity - Color Compatibility Fix|Colorblind Rarity - Color Compatibility Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
@@ -13,6 +14,6 @@
 * [[Quicker Shop Resets|Quicker Shop Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Red Text Inconsistency Fix|Red Text Inconsistency Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
 * [[Refill Vendors|RefillVendors]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]
-* [[Speedier Sandskiffs]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]
+* [[Speedier Sandskiffs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Ammo Mod 1.0]] by [[Lollo|https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/LollosaurusRex/AmmoMod%201.0%20by%20Lollo/AmmoMod%201.0%20by%20Lollo.blcm]]
 
