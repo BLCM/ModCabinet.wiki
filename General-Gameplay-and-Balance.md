@@ -5,7 +5,7 @@
 * [[Leveling Overhaul|Leveling Overhaul]] by [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby): gain 2 skill points per level (instead of 1) and increase some skills' maximum grade to 10.
 
 ## UVHM overhauls
-* [UVHM+](https://github.com/BLCM/ModCabinet/wiki/UVHM-Plus) by [theNocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni)
+* [UVHM+](https://github.com/BLCM/ModCabinet/wiki/UVHM-Plus) by [theNocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni): enhances enemies, increases badass spawn rates, and improve vendors.
 * [[UVHM-RB|UVHM-RB]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): heavily reduces enemy health, removes enemy health regen, buffs enemy shields, nerfs slag.
 * [[DoubleUVHMxp|DoubleUvhmxpByAxxroyTovu]] by [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]: doubles received XP, removes enemy health regen, and increases Badass enemy health.
 
