@@ -3,10 +3,10 @@
 * [[Community Patch|Community-Patch]] by [Shadowevil](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Shadowevil) and team
 * [[General Gameplay and Balance|General-Gameplay-and-Balance]]
 * [[Characters and Skills|Characters-and-Skills]]
-* [[Game Modes|Game-Modes]]
 * [[Farming and Looting|Farming-and-Looting]]
 * [[Gear|Gear]]
 * [[Tools And Misc|Tools-And-Misc]]
+* [[Game Modes|Game-Modes]]
 * [[Overhauls|Overhauls]]
 * [[Quality of Life|Quality-Of-Life]]
 * [[Visuals And Standalone Skin|Visuals-And-StandAlone-Skins]]
