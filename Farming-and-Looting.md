@@ -15,8 +15,8 @@
 
 ## Static Loot Sources
 * [[BL2 Configurable Slot Machines]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech): make your own odds before making your bets.
-* [[Cheaper Gambling|https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/CheaperGambling.txt]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]: lose everything, but more slowly.
-* [[Quicker Shop Resets|Quicker Shop Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
+* [[Cheaper Gambling|CheaperGambling]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]: lose everything, but more slowly.
+* [[Quicker Shop Resets|https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/Quicker%20Shop%20Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Legendary Vendor|Legendary Vendor]] by [empireScum](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EmpireScum): Uncle Teddy's vendor only sells legendaries.
 * [[Butt Stallion|Butt Stallion]] by [empireScum](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EmpireScum): only excretes weapons of at least Blue rarity.
 * [[Golden Chest is Free|Golden Chest is Free]] By [The Bo' (Naarin)](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Naarin)
