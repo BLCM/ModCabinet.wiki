@@ -2,6 +2,7 @@
 
 ## General Farming and Looting changes
 * [[BL2 Cold Dead Hands]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech): enemies use better weapons and shields, and drop what they use, BL1-style.
+* [[BL2 Better Loot]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech): drop more loot, better loot, rarer loot, etc.
 * [[BL2 Early Bloomer]] by [[Apocalyptech|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech]]: allows any and all items to spawn from the beginning of the game.
 * [[BL2 Expanded Legendary Pools]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech): adds DLC uniques, pearls, etc. into the legendary loot pool.
 * [[FarmFest|FarmFest]] and [[FarmFest Revert|FarmFest Revert]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]: guaranteed drops and fast enemy respawns.
