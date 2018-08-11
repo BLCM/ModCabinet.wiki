@@ -1,4 +1,4 @@
-[[← Go back|Gaige]]
+[[← Go back|Characters-and-Skills]]
 # DOWNLOAD
 [GaigeRework](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Skill%20Changes/GaigeReworkV1.1.txt) |
 ----|
