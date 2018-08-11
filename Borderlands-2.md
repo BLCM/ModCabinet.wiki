@@ -4,7 +4,7 @@
 * [[General Gameplay and Balance|General-Gameplay-and-Balance]]
 * [[Characters and Skills|Characters-and-Skills]]
 * [[Game Modes|Game-Modes]]
-* [[Farming and Looting|Farming]]
+* [[Farming and Looting|Farming-and-Looting]]
 * [[Gear|Gear]]
 * [[Tools And Misc|Tools-And-Misc]]
 * [[Overhauls|Overhauls]]
