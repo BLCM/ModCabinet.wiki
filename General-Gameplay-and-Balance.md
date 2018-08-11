@@ -6,8 +6,8 @@
 
 ## UVHM overhauls
 * [UVHM+](https://github.com/BLCM/ModCabinet/wiki/UVHM-Plus) by [theNocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni)
-* [[UVHM-RB|UVHM-RB]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[DoubleUVHMxp|DoubleUvhmxpByAxxroyTovu]] By [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]: doubles received XP, removes enemy health regen, and increases Badass enemy health.
+* [[UVHM-RB|UVHM-RB]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): heavily reduces enemy health, removes enemy health regen, buffs enemy shields, nerfs slag.
+* [[DoubleUVHMxp|DoubleUvhmxpByAxxroyTovu]] by [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]: doubles received XP, removes enemy health regen, and increases Badass enemy health.
 
 ## Slag overhauls
 * [[Cryo Element|Cryo Element]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): turns Slag into a facsimile of the Pre-Sequel Cryo element.
