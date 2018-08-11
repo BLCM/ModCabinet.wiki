@@ -1,7 +1,7 @@
 [[← Go back|Borderlands-2]]
 
 ## Leveling and skill points
-* [[Overpower Level Bonuses|Overpower Level Bonuses]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): earn up to 8 extra skill points in the Overpower levels.
+* [[Overpower Level Bonuses|Overpower Level Bonuses]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): earn up to 8 extra skill points in the OP levels.
 * [[Leveling Overhaul|Leveling Overhaul]] by [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby): gain 2 skill points per level (instead of 1) and increase some skills' maximum grade to 10.
 
 ## UVHM overhauls
