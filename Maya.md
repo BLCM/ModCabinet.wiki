@@ -1,2 +1,2 @@
 [[← Go back|Skills]]
-* [[Flicker|Flicker]] by [empireScum](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EmpireScum)
+* [[Cloud Kill Dynamic Nerf|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Cloud%20Kill%20Dynamic%20Nerf]] by [55tumbl](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl): nerfs Cloud Kill a lot in the early levels, and a lot less in the end-game.
