@@ -6,3 +6,7 @@
 
 ## UVHM overhauls
 * [UVHM+](https://github.com/BLCM/ModCabinet/wiki/UVHM-Plus) by [theNocturni](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni)
+* [[UVHM-RB|UVHM-RB]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+
+## Slag overhauls
+* [[Cryo Element|Cryo Element]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): turns Slag into a facsimile of the Pre-Sequel Cryo element.
