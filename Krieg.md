@@ -1,1 +1,1 @@
-[[← Go back|Skills]]
+[[← Go back|Characters-and-Skills]]
