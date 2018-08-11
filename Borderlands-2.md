@@ -2,10 +2,10 @@
 # Borderlands 2
 * [[Community Patch|Community-Patch]] by [Shadowevil](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Shadowevil) and team
 * [[General Gameplay and Balance|General-Gameplay-and-Balance]]
-* [[Game Modes|Game-Modes]]
-* [[Gear|Gear]]
 * [[Characters and Skills|Characters-and-Skills]]
-* [[Farming|Farming]]
+* [[Game Modes|Game-Modes]]
+* [[Farming and Looting|Farming]]
+* [[Gear|Gear]]
 * [[Tools And Misc|Tools-And-Misc]]
 * [[Overhauls|Overhauls]]
 * [[Quality of Life|Quality-Of-Life]]
