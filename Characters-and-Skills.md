@@ -6,7 +6,7 @@
 * [[Elemental Banshee Maya|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Elemental%20Banshee%20Maya]] by [[55tumbl|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl]]: a complete rework of Maya's skills, pushing her into different playstyles, with a focus on elemental effect damage and melee.
 
 ## General skill changes
-* [[Skill Scaling Patch|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch]] by [[55tumbl|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl]]: fix various bugs and inconsistencies about the way skills scale with level, and across playthroughs.
+* [[Skill Scaling Patch|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl/Skill%20Scaling%20Patch]] by [[55tumbl|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/55tumbl]]: fix various bugs and inconsistencies about the way skills scale with level, and across playthroughs. Affects Axton, Gaige, Maya, and Krieg.
 
 ## Individual skill changes 
 
