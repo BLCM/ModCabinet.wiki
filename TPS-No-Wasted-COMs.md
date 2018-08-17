@@ -7,6 +7,11 @@
 
 # Description
 
+**NOTE:** This mod is now included as an optional selection in TPS UCP 2.2's
+"Optionals" category, so if you're using TPS UCP 2.2 or higher, there's no
+longer any need to use this mod directly!  (It won't hurt anything to have
+both enabled, though.)
+
 This mod changes the Class Mod drop pools such that the only COMs which drop are for characters who are actually playing the game. For a singleplayer game, that means you'll only ever get COMs for your one character, for instance.
 
 Once a character has joined the game, the pools will not automatically "shrink" when that character leaves. In order to remove a player's COMs from the drop pools, you'll have to exit all the way to the main menu and re-execute the patch. If anyone has any clever ideas about how to do this more gracefully, I'm all ears!
