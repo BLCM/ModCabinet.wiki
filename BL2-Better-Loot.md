@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.3.0
+**Current Version:** v1.3.1
 
 # Description
 
@@ -13,7 +13,12 @@ See the link above for a very thorough README containing all the details of what
 
 # Changelog
 
-**v1.3.0**, July 21, 2018:
+**v1.3.1**, August 24, 2018 (commit `fa26171a4536f54becc59ef426333ebfdd8db070`):
+ * The Ogre is now properly considered a Legendary, not a Unique, and will
+   be in the legendary pool regardless of whether you have Uniques added
+   or not.
+
+**v1.3.0**, July 21, 2018 (commit `7774bab49f3adaf65826c69c4265b779705d4a69`):
  * Converted to BLCM format *(BLCMM is now required, FilterTool is not supported)*
  * Merged all versions into a single master file
    * "Lootsplosion" and "Reasonable" variants are options in a mutually-exclusive
