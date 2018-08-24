@@ -3,7 +3,7 @@
 [BL2 Expanded Legendary Pools](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Expanded%20Legendary%20Pools) |
 ----|
 
-**Current Version:** v1.0.0
+**Current Version:** v1.0.1
 
 # Description
 
@@ -28,6 +28,11 @@ improve the loot drops in their own ways, and having this mod on top will
 result in undefined behavior.
 
 # Changelog
+
+**v1.0.1**, August 24, 2018:
+ * The Ogre is now properly considered a Legendary, not a Unique, and will
+   be in the legendary pool regardless of whether you have Uniques added
+   or not.
 
 **v1.0.0**, July 22, 2018:
  * Initial public release
