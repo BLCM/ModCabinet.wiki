@@ -1,5 +1,5 @@
 # Screenshot
-![Backhand](https://imgur.com/SwesIw6.jpg)
+![Backhand](https://imgur.com/jdyuGHu.jpg)
 
 # Download
 [Backhand](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Shotguns/Backhand.txt)|
