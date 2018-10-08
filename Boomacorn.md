@@ -6,7 +6,7 @@
 ----|
 
 ## Description
-Turns the Triquetra into the Boomacorn from Pre-Sequel (within limitations).
+Turns the Triquetra (Or Tidal Wave, Hydra, or Striker) into the Boomacorn from Pre-Sequel (within limitations).
 
 Features;
 Fires slow moving projectiles that explode in all elements.
