@@ -7,7 +7,7 @@
 [Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Shotguns/Punterv3.txt)|
 
 ## Description
-Replaces the Hydra with a "true" Hammerlock shotgun.
+Replaces the Hydra (Or Triquetra, Tidal Wave, or Striker) with a "true" Hammerlock shotgun.
 
 Features;
 Tripled projectile count.
