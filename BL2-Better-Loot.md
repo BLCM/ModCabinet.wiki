@@ -3,7 +3,7 @@
 [BL2 Better Loot](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Better%20Loot%20Mod) |
 ----|
 
-**Current Version:** v1.3.1
+**Current Version:** v1.3.2
 
 # Description
 
@@ -12,6 +12,10 @@ This mod aims to make loot in Borderlands 2 "better" in general. It's essentiall
 See the link above for a very thorough README containing all the details of what exactly the mod does. 
 
 # Changelog
+
+**v1.3.2**, November 6, 2018:
+ * Fixed a small typo which would otherwise cause an error to be flagged in a
+   forthcoming version of BLCMM.  (No actual functional changes, though.)
 
 **v1.3.1**, August 24, 2018 (commit `fa26171a4536f54becc59ef426333ebfdd8db070`):
  * The Ogre is now properly considered a Legendary, not a Unique, and will
