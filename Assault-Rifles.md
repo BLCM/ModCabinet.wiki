@@ -13,6 +13,7 @@
 * [[Madhous! Remastered|Madhous! Remastered]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Medical Blaster Fix|Medical Blaster Fix]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Ol' Painful|Ol' Painful]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Revolution|Revolution]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Roku|Roku]] by [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]
 * [[Sasha|Sasha]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Vladof Bloodletter|Vladof BloodLetter]] By [Battle-Bee](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Battle-Bee)
