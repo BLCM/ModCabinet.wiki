@@ -3,7 +3,7 @@
 [BL2 Container TimeSaver XL](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/BL2%20Container%20TimeSaver%20XL) |
 ----|
 
-**Current Version:** v1.0.1
+**Current Version:** v1.0.2
 
 # Description
 
@@ -27,6 +27,9 @@ There are, actually, two things which this mod does *not* alter:
    still auto-open at a faster rate, though.
 
 # Changelog
+
+**v1.0.2** - December 5, 2018
+ * Fixed the post-Son-of-Crawmerax epic chests
 
 **v1.0.1** - November 6, 2018
  * Fixed the compass piece container in Hayter's Folly (which was otherwise
