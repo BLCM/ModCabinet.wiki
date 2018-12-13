@@ -9,4 +9,5 @@
 
 ## Description
 Changes the shotgun accuracy accessory to fire one single, powerful pellet per barrel instead of multiple weaker pellets. Damage decreases slightly on lower-count barrels while increases slightly on higher-count barrels. Accuracy increases and mag size decreases more noticeably on higher-count barrels. Tighter spread and lower recoil.
+
 NOTE: Does not work properly with guns with low projectile count. Either they will not fire, or the damage will be too high if it can fire. Avoid using this on said or use the fixes at the bottom to prevent them from spawning on Hyperion/Bandit/Tediore Splatguns (no luck for purple Jakobs/purple Torgue/Gemstone versions without disabling it for all of them. Also don't need to use the fixes if you're using the Splitters mod), Landscaper, Flakker, Retcher, Slowhand, Orphan Maker, Swordsplosion, Butcher, and Carnage from spawning with the accessory in the first place.
