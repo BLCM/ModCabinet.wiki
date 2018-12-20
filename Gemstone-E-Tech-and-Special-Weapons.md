@@ -24,8 +24,7 @@ Options to toggle what and what does not spawn are available, such as preventing
 ## Notes
 Guns that are not included in the main game or Dragon's Keep DLC are not included. This is due to the game deleting the gun barrel upon entering a save file, and I can't legally fix that.
 The game will delete the weapons if you do not run the mod before loading a save file.
-These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade).
-Due to hotfix "brilliance", Aquamarine Railers won't work unless you do the following;
+These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade). Run this after the Jakobs & Torgue E-Techs mod or disable the Gemstone lines, if you use it. If you use the option in "Jakobs & Torgue E-Techs" to enable Torgue Blasters to have explosions, be sure to turn on one of the fixes so that Rock Blasters and Emerald Blasters spawn with the appropiate barrel. Due to hotfix "brilliance", Aquamarine Railers won't work unless you do the following;
 1. Load up a file that doesn't have the Aquamarine Railer, and start up a game.
 2. Activate this mod.
 3. Exit back to main menu.
