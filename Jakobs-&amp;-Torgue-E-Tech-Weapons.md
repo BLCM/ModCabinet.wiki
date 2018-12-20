@@ -5,7 +5,7 @@ E-Tech Pistols
 
 Blasters
 ![JakobsBlaster](http://i.imgur.com/Ubolnj9.jpg)
-![TorgueBlaster](http://i.imgur.com/9eWTDNa.jpg)
+![TorgueBlaster](http://i.imgur.com/C4zmOHE.jpg)
 
 Splatguns
 ![JakobsSplatgun](http://i.imgur.com/C7zjIdJ.jpg)
