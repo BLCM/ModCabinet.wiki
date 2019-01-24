@@ -1,6 +1,6 @@
 # Screenshots
 Example of an Allegiance COM;
-![COM](http://i.imgur.com/jlO2RAZ.jpg)
+![COM](http://i.imgur.com/2W8F971.jpg)
 
 Gallery of COMs;
 http://imgur.com/a/DbPPL
@@ -18,6 +18,7 @@ Designed with vanilla Allegiance relics in mind (though not necessary).
 ## Notes
 If using Sir Umnei's various class mods, load them after this one for them to Sir Umnei's to function properly. Or load mine after if you'd rather have mine override his changes (other than replaced skills).
 If using my Class Mods Redux pack, load them before this mod so this mod can overwrite the changes made by Class Mods Redux.
+Each class mod is reskinned. If you want to turn off the skins, open up the desired class mods and uncheck the "Skin" folders.
 
 # COMs
 ## Salvador Coms
