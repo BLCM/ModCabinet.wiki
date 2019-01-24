@@ -1,6 +1,6 @@
 # Screenshots
 Example of an Allegiance COM;
-![COM](http://i.imgur.com/2W8F971.jpg)
+![COM](http://i.imgur.com/f0xu5rg.jpg)
 
 Gallery of COMs;
 http://imgur.com/a/DbPPL
