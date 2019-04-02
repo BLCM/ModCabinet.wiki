@@ -4,7 +4,7 @@
 # Download
 [Draco](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Draco.txt)|
 ----|
-[Draco](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/Draco.txt)
+Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/Draco.txt)
 
 ## Description
 Turns the Sawbar into a recreation of Borderlands 1's Draco.
