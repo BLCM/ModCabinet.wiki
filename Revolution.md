@@ -4,6 +4,8 @@
 # Download
 [Revolution](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Revolution.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Assault%20Rifles/Revolution.txt)
+
 
 ## Description
 Turns the Shredifier into a recreation of the Borderlands 1 "Revolution".
