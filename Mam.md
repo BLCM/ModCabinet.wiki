@@ -4,6 +4,7 @@
 # Download
 [Mam](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Shotguns/Aaron0000/Mam.txt)|
 ----|
+[Mam](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20mods/Shotguns/Aaron0000/Mam.txt)
 
 ## Description
 Turns the Jolly Roger into a "Moxxi" Bandit Shotgun.
