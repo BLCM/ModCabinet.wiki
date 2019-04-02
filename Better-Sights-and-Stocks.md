@@ -1,6 +1,7 @@
 # Download
-[Better Sights and Stocks](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/BetterSightsAndStocks.txt) |
+[Better Sights and Stocks](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/BetterSightsAndStocks.txt)|
 ----|
+[Pre-Sequel Version](https://github.com/BLCM/BLCMods/blob/master/Pre%20Sequel%20Mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/BetterSightsAndStocks.txt)
 
 # Description
 Changes sights and stocks to be a bit more interesting.
