@@ -1,6 +1,7 @@
 # Screenshots
 ![Chroma](https://i.imgur.com/F8v7LqD.jpg)
 ![Shots](https://i.imgur.com/LFBFhIu.jpg)
+![Rainbow](https://gfycat.com/HighlevelPerfectImperialeagle)
 
 # Download
 [Chroma](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Chroma.txt)|
