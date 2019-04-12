@@ -33,8 +33,6 @@ Accuracy accessory is turned into an accessory that behaves like Mag5 from Borde
 
 
 ## Notes
-Couldn't get Tw0 Fang and such to have slower shots with Revolvers, so I flat out disabled double-shots on all Jakobs/Maliwan/Torgue Pistols (though I preserved the Devastator).
-
 Certain special guns have been given adjustments to better fit the changes caused by revolving the Jakobs/Maliwan/Torgue pistols. Disable if needed (such as for mods that go over those items). The items in question are;
 
 All Unique/Legendary/Pearlescent Jakobs pistols except for the Law.
