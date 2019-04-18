@@ -1,5 +1,5 @@
 # DOWNLOAD
-[UVHM-RB](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/UVHM-RB-V2.txt) |
+[UVHM-RB](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/UVHM-RB-V2.2.txt) |
 ----|
 
 # Description
