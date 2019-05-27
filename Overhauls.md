@@ -1,6 +1,7 @@
 [[← Go back|Borderlands-2]]
 
 * [[BL2 Cold Dead Hands]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
+* [[BLassic Mode|BLassic Mode]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Borderlands 1-Style Rarity|Borderlands 1-Style Rarity]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Golden Chest is Free|Golden Chest is Free]] By [The Bo' (Naarin)](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Naarin)
 * [[Golden Chest Needs Eridium|Golden Chest Needs Eridium]] By [The Bo' (Naarin)](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Naarin)
