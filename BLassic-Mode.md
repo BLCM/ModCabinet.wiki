@@ -1,4 +1,4 @@
-![Three Shades](https://i.imgur.com/zmoKCam.png)
+![BLassic](https://i.imgur.com/zmoKCam.png)
 
 # DOWNLOAD
 [BLassic Mode](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/BLassic-Mode.txt) |
