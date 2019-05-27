@@ -5,7 +5,8 @@ Details are in the file.
 [BLassic Mode](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/BLassic-Mode.txt) |
 ----|
 
-[Gallery of Hybrids (Spoilers?)](https://imgur.com/a/HSzc5XY) |
+# Gallery of Hybrids (Spoilers?)
+[Hybrids](https://imgur.com/a/HSzc5XY) |
 ----|
 
 ## Credits
