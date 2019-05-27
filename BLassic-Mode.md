@@ -1,4 +1,5 @@
 ![BLassic](https://i.imgur.com/zmoKCam.png)
+Details are in the file.
 
 # DOWNLOAD
 [BLassic Mode](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/BLassic-Mode.txt) |
