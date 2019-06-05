@@ -8,6 +8,7 @@ http://imgur.com/a/DbPPL
 # Download
 [Allegiance COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/AllegianceCOMs.txt)|
 ----|
+[Nexus Link](https://www.nexusmods.com/borderlands2/mods/200/)|----|
 
 ## Description
 Modifies most of the Tiny Tina Class Mods and turns them into Allegiance COMs for all manufacturers.
