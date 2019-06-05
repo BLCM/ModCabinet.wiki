@@ -8,8 +8,7 @@ http://imgur.com/a/gtdyz
 # Download
 [Class Mods Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/ClassModsRedux.txt)|
 ----|
-[Nexus Link](https://www.nexusmods.com/borderlands2/mods/199/)|
-----|
+[Nexus Link](https://www.nexusmods.com/borderlands2/mods/199/)|----|
 
 ## Description
 Modifies a large number of class mods to be more balanced, fitting, specialized, or otherwise interesting. More details in the download link.
