@@ -11,6 +11,7 @@ https://imgur.com/a/9yszNBW
 # Download
 [Slayer COMs](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/SlayerCOMs.txt)|
 ----|
+[Nexus Link](https://www.nexusmods.com/borderlands2/mods/201/)|----|
 
 ## Description
 Turns a dozen skins in the game into "Slayer of Crawmerax" and "Slayer of the Seraphs" class mods. Crawmerax COMs boost Shock abilities and Capacity along with boosting six tier 4/5 skills (usually), and drop from Crawmerax. Seraph COMs boost Gun Damage, Damage-over-Time resistance, and regenerate ammo, while boosting five skills that help with slaying Raid bosses (of which they drop from all Seraph Guardians. Not including Dexiduous).
