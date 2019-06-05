@@ -6,7 +6,7 @@ Gallery of COMs;
 http://imgur.com/a/gtdyz
 
 # Download
-[Class Mods Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/ClassModsReduxV5.txt)|
+[Class Mods Redux](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Class%20Mods/ClassModsRedux.txt)|
 ----|
 
 ## Description
