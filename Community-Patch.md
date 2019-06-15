@@ -11,4 +11,5 @@ The Unofficial Community Patch is a pack of many balance fixes, improved drop po
 
 # Changelog
 #### [Full Changelog](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Community%20Patch%20Team/Full%20UCP%20Changelog.txt)
+
 #### [4.2 Changelog] (https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Community%20Patch%20Team/UCP%204.2%20Changelog.txt)
