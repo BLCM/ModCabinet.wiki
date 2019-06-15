@@ -11,7 +11,7 @@ Online | Offline
 ----|----
 
 ## Vendor+
-[Vendor+](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/theNocturni/UVHM%2B/Vendor%2B/Vendor%2B%20v2.1.txt) |
+[Vendor+](https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/theNocturni/UVHM%2B/Vendor%2B/Vendor%2B%20v2.2.txt) |
 ----|
 
 ## Enemy Enhancer
