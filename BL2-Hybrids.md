@@ -5,8 +5,7 @@ Madhous! CHOPPER.
 # DOWNLOAD
 [BL2 Hybrids](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Overhauls/BL2Hybrids.txt) |
 ----|
-[Nexus Link](https://www.nexusmods.com/borderlands2/mods/206/) |
-----|
+[Nexus Link](https://www.nexusmods.com/borderlands2/mods/206/) |----|
 
 # Gallery of Hybrids
 [Hybrids](https://imgur.com/a/MIX2AKB) |
