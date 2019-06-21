@@ -1,5 +1,5 @@
 # Download
-[AutoPickerUpper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/AutoPickerUpper.txt)|
+[AutoPickerUpper](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/AutoPickerUpper.txt)|
 ----|
 
 ## Description
