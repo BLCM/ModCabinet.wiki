@@ -17,7 +17,7 @@
 * [[No Death Cost|No Death Cost]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Quicker Shop Resets|Quicker Shop Resets]] by [[AngrierPat|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat]]
 * [[Red Text Inconsistency Fix|Red Text Inconsistency Fix]] by [[Kazy (Sheep)|Kazy (Sheep)]]
-* [[Refill Vendors|RefillVendors]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]
+* [[Refill Vendors|https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Jim%20Raven/Refill%20Vendors]] by [[Jim Raven|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Jim%20Raven]]
 * [[Speedier Sandskiffs]] by [Apocalyptech](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech)
 * [[Ammo Mod 1.0]] by [[Lollo|https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/LollosaurusRex/AmmoMod%201.0%20by%20Lollo/AmmoMod%201.0%20by%20Lollo.blcm]]
 
