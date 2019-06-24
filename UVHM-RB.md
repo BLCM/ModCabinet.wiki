@@ -15,6 +15,8 @@ Enables Health-Scaling in the Overpowered Levels.
 
 Compatible with Koby's Level 1 UVHM Mod. Load this one after it.
 
+There are now a few choices for how you want the scaling to handle. You can choose to have the enemies stop gaining more boosts after level 72 (Still gains the OP level boosts at 80+. Basically how it was before the Lilith DLC came out), and also change the DoTs to not have a 50% damage boost but also have no chance penalty in the OP levels. Pick your poison in "Enemy Scaling", the default has enemies scale up to level 80 with the UCP's typical 50% boosted DoT damage.
+
 ## Specific Enemy Adjustments
 Adjusts certain enemies that had extra health/shield bonuses in UVHM to accomodate for the reduced damage output with slag, or otherwise make them less annoying to fight. Said enemies are;
 
