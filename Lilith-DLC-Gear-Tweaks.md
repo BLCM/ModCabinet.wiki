@@ -6,7 +6,7 @@
 Reworks some of the new gear in the Commander Lilith DLC to not be mostly carbon copies of previous gear.
 Thanks to Apoc for figuring out the Overcompensator's behavior to consume four ammo per shot (and explaining how I could rig how much ammo it can get back.)
 
-## Changes
+# Changes
 ## Legendary
 Hector's Paradise - Increased damage, accuracy, clip size, five-round burst-fire while zoomed, 20% less delay between bursts, increased melee damage, and has a 40% chance to fire twice.
 M2828 Thumpson - Lowered the damage and added a three-round burst.
