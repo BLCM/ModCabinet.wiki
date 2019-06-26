@@ -13,7 +13,6 @@ Changes the Jakobs, Maliwan, and Torgue pistols to work similarly to the Revolve
 
 Features:
 High damage.
-
 High accuracy.
 High critical hit damage.
 Low fire rate.
