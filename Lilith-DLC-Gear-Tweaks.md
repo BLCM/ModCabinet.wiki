@@ -19,7 +19,7 @@ Fire Drill - Removed the Infinity firing mode, heavily reduced the damage, heavi
 
 Hot Mama - Buffed the body. Made it no longer Bolt-Action, made the firing sounds the Railgun sound instead of Plasma Caster sounds, made it E-Tech, buffed the damage, added bullet penetration.
 
-Infection Cleaner - Buffed the body, applied UCP buffs. Changed the reload to spew out fire instead of bullets when thrown.
+Infection Cleaner - Buffed the body, applied UCP Avenger buffs. Changed the reload to spew out fire instead of bullets when thrown.
 
 Nirvana - Buffed the body. Added shield penetration.
 
