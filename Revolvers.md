@@ -13,8 +13,9 @@ Changes the Jakobs, Maliwan, and Torgue pistols to work similarly to the Revolve
 
 Features:
 High damage.
+
 High accuracy.
-High critical hit damage. 
+High critical hit damage.
 Low fire rate.
 High recoil.
 Consumes 2 ammo per shot (Maliwan consumes 3 per shot.)
