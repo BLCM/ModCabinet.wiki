@@ -6,6 +6,7 @@
 * [[Gearbox Guns Plus|Gearbox Guns Plus]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Head Hunter Gear Pack|HHPack]] by [AngrierPat](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat)
 * [[Jakobs Elements|Jakobs Elements]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Lilith DLC Gear Tweaks|Lilith DLC Gear Tweaks]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Old Hyperion|Old Hyperion]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[(Pre-Sequel) Borderlands 2 Item Ports|(Pre-Sequel) Borderlands 2 Item Ports]] by [Aaron0000]
 * [[Slayer Class Mods|Slayer Class Mods]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
