@@ -12,13 +12,13 @@
 Changes the Jakobs, Maliwan, and Torgue pistols to work similarly to the Revolvers of Borderlands 1.
 
 Features:
-High damage. 
-High accuracy. 
+High damage.
+High accuracy.
 High critical hit damage. 
-Low fire rate. 
-High recoil. 
-Consumes 2 ammo per shot (Maliwan consumes 3 per shot.) 
-Double accessory is turned into a Masher accessory that only "mashes" the Revolvers, and is a normal Double accessory otherwise. 
+Low fire rate.
+High recoil.
+Consumes 2 ammo per shot (Maliwan consumes 3 per shot.)
+Double accessory is turned into a Masher accessory that only "mashes" the Revolvers, and is a normal Double accessory otherwise.
 Thanks to Koby (modified code) and Hemaxhu (original code), Jakobs pistols have an option to adjust their animations, instead of fanning the hammer. 
 
 ## Notes
