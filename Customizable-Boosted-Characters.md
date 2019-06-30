@@ -4,6 +4,7 @@
 
 ## Description
 Modifies the "Create New Level 30 Character" options in the save selection with a variety of options, including:
+
 Level - Boost the character to 50, 72, or 80 (No OP Levels yet, unfortunately.)
 
 Better Starting Gear - Replace the usual gear you'd get with your new character with a collection of gear more palpable than green items. Typically not the BEST gear for that character, but useful. You'll want to toggle this to match whatever level you chose for your character.
