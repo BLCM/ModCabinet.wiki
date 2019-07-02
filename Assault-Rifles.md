@@ -16,5 +16,6 @@
 * [[Revolution|Revolution]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Roku|Roku]] by [[AxxroyTovu|https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu]]
 * [[Sasha|Sasha]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Tomcat|Tomcat]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Vladof Bloodletter|Vladof BloodLetter]] By [Battle-Bee](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Battle-Bee)
 * [[Vladof Revenant|Vladof Revenanant]] By [Battle-Bee](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Battle-Bee)
