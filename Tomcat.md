@@ -1,7 +1,8 @@
 # Screenshots
 ![Tomcat](http://i.imgur.com/sW1NyCM.jpg)
-https://i.imgur.com/t7OyoEx.gifv
-https://i.imgur.com/PTpeGa4.gifv
+https://imgur.com/t7OyoEx
+
+https://imgur.com/PTpeGa4
 
 # Download
 [Tomcat](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Assault%20Rifles/Tomcat.txt)|
