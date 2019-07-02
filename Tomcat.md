@@ -1,7 +1,9 @@
 # Screenshot
 ![Tomcat](http://i.imgur.com/sW1NyCM.jpg)
 
-GIFs:
+GIFs
+----
+
 https://imgur.com/PTpeGa4
 
 https://imgur.com/t7OyoEx
