@@ -14,6 +14,7 @@ set WillowPlayerReplicationInfo NumOverpowerLevelsUnlocked 10
 Replace the number 10 with the OP level of choosing (from 1 to 10 if that wasn't obvious) and then execute that command just once. Afterwards, exit back to the main menu, re-choose your character so you can pick the playthrough, and then you should have access to your OP Levels.
 
 
+
 Better Starting Gear - Replace the usual gear you'd get with your new character with a collection of gear more palpable than green items. Typically not the BEST gear for that character, but useful. You'll want to toggle this to match whatever level you chose for your character.
 
 Currencies - Set your starting values for Money, Eridium, Seraph Crystals, and Torgue Tokens.
