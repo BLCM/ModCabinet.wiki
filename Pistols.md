@@ -1,6 +1,7 @@
 [[← Go back|Gear]]
 
 * [[88 Fragnum|88 Fragnum]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
+* [[Anaconda|Anaconda]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Aries|Aries]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Better E Tech Pistols|BetterETech PIstols]] By [Battle-bee](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Battle-Bee)
 * [[Clipper|Clipper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
@@ -12,11 +13,9 @@
 * [[Hard Reboot|Hard Reboot]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[H&K USP .45 ACP|H&K USP .45 ACP]] By [Coleby](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Coleby)
 * [[Honest Fibbers|Honest Fibbers]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[InFIXity|InFIXity]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Infinity Beyond|Infinity Beyond]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Luck Cannon|Luck Cannon]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Nemesis|Nemesis]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
-* [[Pepperbox|Pepperbox]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Reaper|Reaper]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Smasher|Smasher]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000)
 * [[Scorcher|Scorcher]] By [AxxroyTovu](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AxxroyTovu)
