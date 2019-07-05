@@ -11,7 +11,7 @@ Moon Shoes
 ----|
 
 ## Description
-Replaces the largely uselss Tenacity relics with Agility relics; Relics that increase your movement speed and jump height. Also adjusts the Heart of the Seraph relics to boost speed and jump height as well. Lastly, replaces the Otto Idol with a relic that supercharges your jumps (Moon Shoes).
+Replaces the largely uselss Tenacity relics with Agility relics; Relics that increase your movement speed and jump height. Also adjusts the Heart of the Seraph relics to boost speed and jump height as well. Lastly, there is an option to replace either the Otto Idol or Winter is Over with a relic that supercharges your jumps (Moon Shoes).
 
 
 Credits;
