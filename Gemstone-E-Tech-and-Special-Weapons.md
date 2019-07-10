@@ -20,11 +20,19 @@ Options to toggle what and what does not spawn are available, such as preventing
 
 ## NOTES;
 Guns that are not included in the main game or Dragon's Keep DLC are not included. This is due to the game deleting the gun barrel upon entering a save file, and I can't legally fix that.
-Unique Gemstone items will spawn with the Gemstone rarity, E-Tech and Legendary Gemstones will spawn as Legendary, and Legendary Seraphs will spawn with a custom Seraph Gemstone rarity.
+
+Unique Gemstone items will spawn with the Gemstone rarity, E-Tech and Legendary Gemstones will spawn as Legendary, and Seraph Gemstones will either spawn as white or a custom Seraph Gemstone rarity (on by default.)
+
+The Seraph Gemstone rarity occupies the same rarity that a few other items in the game use, namely a few non-mission item ECHOs, Geary's Gear, and the fish in the Valentine DLC. The ECHOs and Gear will end up having the Seraph Gemstone rarity if you have the rarity on, unable to find a workaround. You can toggle it off in Rarity Levels Colors.
+
 The game will delete the weapons if you do not run the mod before loading a save file.
+
 These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade).
-Run this after the Jakobs & Torgue E-Techs mod or disable the Gemstone lines, if you use it.
-If you use the option in "Jakobs & Torgue E-Techs" to enable Torgue Blasters to have explosions, be sure to turn on one of the fixes so that Rock Blasters and Emerald Blasters spawn with the appropiate barrel.
+
+Run this after the Jakobs & Torgue E-Techs mod, if you use it.
+
+If you use the option in "Jakobs & Torgue E-Techs" to enable Torgue Blasters to have explosions, be sure to turn on one of the fixes so that Rock Blasters and Emerald Blasters spawn with the appropriate barrel.
+
 Due to hotfix "brilliance", Aquamarine Snipers won't work unless you do the following;
 1. Load up a file that doesn't have the Aquamarine Railer, and start up a game.
 2. Activate this mod.
