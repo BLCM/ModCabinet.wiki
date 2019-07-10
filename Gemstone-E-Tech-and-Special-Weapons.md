@@ -1,14 +1,13 @@
 # Screenshots
-Aquamarine Dart
-![Gemstone E-Tech Pistol](http://i.imgur.com/wSEs7ma.jpg)
-Emerald Blaster
-![Gemstone Blaster](http://i.imgur.com/IwvGCuO.jpg)
-Cubic Zirconia Plasma Caster
-![Gemstone Plasma Caster](http://i.imgur.com/5Yf62J3.jpg)
-Quartz Splasher Blashter
-![Gemstone Splatgun](http://i.imgur.com/cFf8PB0.jpg)
-Garnet Moloko
-![Gemstone Railgun](http://i.imgur.com/NyIy3AW.jpg)
+E-Tech
+![E-Tech](http://i.imgur.com/8dUqVlz.jpg)
+Unique
+![Unique](http://i.imgur.com/LWGE4CY.jpg)
+Legendary
+![Legendary](http://i.imgur.com/zJvDAGP.jpg)
+Seraph
+![Seraph](http://i.imgur.com/ci1DJyw.jpg)
+
 
 # Download
 [Gemstone E-Tech and Special Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/GemstoneEtechsAndSpecialWeapons.txt)|
