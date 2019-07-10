@@ -27,6 +27,8 @@ Unique Gemstone items will spawn with the Gemstone rarity, E-Tech and Legendary 
 
 The game will delete the weapons if you do not run the mod before loading a save file.
 
+The gemstone rarity replaces on of the two legendary rarities in the game (the one that is weirdly beow e-tech) and fixes the items that used it previously to use the regular legendary rarity. If you see a legendary item using the gemstone rarity for some reason (such as a mod item or replacer), this is why.
+
 These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade).
 
 Run this after the Jakobs & Torgue E-Techs mod, if you use it.
