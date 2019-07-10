@@ -9,8 +9,6 @@ Quartz Splasher Blashter
 ![Gemstone Splatgun](http://i.imgur.com/cFf8PB0.jpg)
 Garnet Moloko
 ![Gemstone Railgun](http://i.imgur.com/NyIy3AW.jpg)
-Gemstone Seraph and Legendary
-![Gemstones](http://i.imgur.com/echbhUw.jpg)
 
 # Download
 [Gemstone E-Tech and Special Weapons](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/GemstoneEtechsAndSpecialWeapons.txt)|
@@ -18,20 +16,24 @@ Gemstone Seraph and Legendary
 
 ## Description
 Enables Gemstone variants of E-Techs to spawn, as well as Gemstone versions of Unique/Legendary/Seraph items (at increasingly lower rates) that appear in the base game or Tiny Tina DLC (no other DLC, for legal reasons and such).
+Options to toggle what and what does not spawn are available, such as preventing E-Techs but allowing Special weapons, or preventing special weapons that are normally elementally locked like the Thunderball Fists from spawning as Gemstones (on by Default). You can further toggle each of those by manufacturer/gem (Quartz, Emerald, etc.)
 
-Options to toggle what and what does not spawn are available, such as preventing E-Techs but allowing Special weapons, or preventing special weapons that are normally elementally locked like the Thunderball Fists from spawning as Gemstones (on by Default). You can further toggle each of those by manufacturer/gem (Quartz, emerald, etc.).
-
-## Notes
+## NOTES;
 Guns that are not included in the main game or Dragon's Keep DLC are not included. This is due to the game deleting the gun barrel upon entering a save file, and I can't legally fix that.
+Unique Gemstone items will spawn with the Gemstone rarity, E-Tech and Legendary Gemstones will spawn as Legendary, and Legendary Seraphs will spawn with a custom Seraph Gemstone rarity.
 The game will delete the weapons if you do not run the mod before loading a save file.
-These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade). Run this after the Jakobs & Torgue E-Techs mod or disable the Gemstone lines, if you use it. If you use the option in "Jakobs & Torgue E-Techs" to enable Torgue Blasters to have explosions, be sure to turn on one of the fixes so that Rock Blasters and Emerald Blasters spawn with the appropiate barrel. Due to hotfix "brilliance", Aquamarine Railers won't work unless you do the following;
+These operate in the same way Hyperion Diamond E-Tech Pistols do, meaning they can spawn with no element, or accessories that otherwise wouldn't be present on the normal, non-Gemstone version (or may be missing them, like the Law's blade).
+Run this after the Jakobs & Torgue E-Techs mod or disable the Gemstone lines, if you use it.
+If you use the option in "Jakobs & Torgue E-Techs" to enable Torgue Blasters to have explosions, be sure to turn on one of the fixes so that Rock Blasters and Emerald Blasters spawn with the appropiate barrel.
+Due to hotfix "brilliance", Aquamarine Snipers won't work unless you do the following;
 1. Load up a file that doesn't have the Aquamarine Railer, and start up a game.
 2. Activate this mod.
 3. Exit back to main menu.
 4. Activate this mod.
-5. Load the file with the Aquamarine Railer on it.
+5. Load the file with the Aquamarine Sniper on it.
 
-## Gibbed codes for basic versions of the weapons.
+
+## Gibbed codes for basic level 80 versions of the weapons.
 ###E-Tech
 
 Quartz Spiker - BL2(hwAAAACGVAmARwIMAwGFisOAhZEOIwLG/38KGCEw/v+jIFxB2BDj)
