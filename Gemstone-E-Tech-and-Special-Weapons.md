@@ -1,12 +1,12 @@
 # Screenshots
 E-Tech
-![E-Tech](http://i.imgur.com/8dUqVlz.jpg)
+![E-Tech](http://i.imgur.com/GP9oBRd.jpg)
 Unique
-![Unique](http://i.imgur.com/LWGE4CY.jpg)
+![Unique](http://i.imgur.com/JiCq3Sv.jpg)
 Legendary
-![Legendary](http://i.imgur.com/zJvDAGP.jpg)
+![Legendary](http://i.imgur.com/hIPysKM.jpg)
 Seraph
-![Seraph](http://i.imgur.com/ci1DJyw.jpg)
+![Seraph](http://i.imgur.com/svU8yRO.jpg)
 
 
 # Download
