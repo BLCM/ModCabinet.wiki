@@ -73,7 +73,7 @@ Rakkaholics Anonymous - Startable at 'Wildlife Preservation'.
 
 
 ## Lynchwood Missions;
-The first option allows 'Breaking the Bank, '3:10 to Kaboom', and 'Showdown' to start as soon as you finish 'The Once and Future Slab', as well as make Demon Hunter start immediately after 'Animal Rescue: Shelter'. The other option allows all of them to start at 'A Dam Fine Rescue' and breaks canon.
+The first option allows 'Breaking the Bank, '3:10 to Kaboom', and 'Showdown' to start as soon as you finish 'The Once and Future Slab', as well as make Demon Hunter start immediately after 'Animal Rescue: Shelter'. The other option allows all of them to start at 'A Dam Fine Rescue' and breaks canon. Lynchwood's levels were also adjusted to not be so high when you can first wander into Lynchwood from the Dust.
 
 ## Earlier Raid Boss Missions;
 You. Will. Die. (Seriously.) - Startable at 'The Once and Future Slab'.
