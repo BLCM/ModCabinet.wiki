@@ -11,3 +11,6 @@
 
 ## Slag overhauls
 * [[Cryo Element|Cryo Element]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): turns Slag into a facsimile of the Pre-Sequel Cryo element.
+
+## Missions
+* [[Earlier Missions|Earlier Missions]] by [Aaron0000](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000): Makes many missions in the game start earlier for convenience.
