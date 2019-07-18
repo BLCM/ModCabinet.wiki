@@ -76,14 +76,14 @@ Rakkaholics Anonymous - Startable at 'Wildlife Preservation'.
 The first option allows 'Breaking the Bank, '3:10 to Kaboom', and 'Showdown' to start as soon as you finish 'The Once and Future Slab', as well as make Demon Hunter start immediately after 'Animal Rescue: Shelter'. The other option allows all of them to start at 'A Dam Fine Rescue' and breaks canon.
 
 ## Earlier Raid Boss Missions;
-You. Will. Die. (Seriously.) - Startable at 'The Once and Future Slab'
+You. Will. Die. (Seriously.) - Startable at 'The Once and Future Slab'.
 
-Hyperius the Invincible - Startable at 'Whoops'
+Hyperius the Invincible - Startable at 'Whoops'.
 
-Master Gee the Invincible - Startable at 'Two Easy Pieces' 
+Master Gee the Invincible - Startable at 'Two Easy Pieces' .
 
 Pete the Invincible - Startable at 'Chop-Suey' after killing him the first time.
 
-Voracidous the Invincible - Startable at 'The Fall of Nakayama'
+Voracidous the Invincible - Startable at 'The Fall of Nakayama'.
 
-Raiders of the Last Boss - Startable at 'A Game of Games'
+Raiders of the Last Boss - Startable at 'A Game of Games'.
