@@ -53,7 +53,7 @@ Sirentology - Startable at 'Shooting the Moon' after following Tina to Fire Cont
 
 My Brittle Pony - Startable at 'The Cost of Progress'.
 
-The Hunt is Vaughn - Startableimmediately after finishing 'The Vaughnguard'.
+The Hunt is Vaughn - Startable immediately after finishing 'The Vaughnguard'.
 
 Chief Executive Overlord - Startable at 'The Cost of Progress' after finishing his other two missions.
 
