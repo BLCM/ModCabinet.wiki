@@ -1,11 +1,34 @@
-# Download / Detailed Info
+# TPS Expanded Legendary Pools
 
-[TPS Expanded Legendary Pools](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Expanded%20Legendary%20Pools) |
-----|
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Current Version:** v1.0.0
+**Last Updated:** July 27, 2018
 
-# Description
+**In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Expanded%20Legendary%20Pools/TPS%20Expanded%20Legendary%20Pools.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Expanded%20Legendary%20Pools">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
 
 This mod adds all legendary items across DLCs into the global legendary loot
 pools, and by default adds all uniques and glitch uniques into the
@@ -24,7 +47,23 @@ Better Loot, or my Cold Dead Hands mod, for that matter!  Those mods already
 improve the loot drops in their own ways, and having this mod on top will
 result in undefined behavior.
 
-# Changelog
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Expanded%20Legendary%20Pools/README.md)
+
+## Description (from inside mod)
+
+    TPS Expanded Legendary Pools v1.0.0
+    by Apocalyptech
+    Licensed under Public Domain / CC0 1.0 Universal
+    
+    Various legendary loot pool alterations.  First, all legendaries from
+    across DLCs are added to the legendary pools, and then a series of
+    optional categories can add all uniques and glitch uniques into those
+    pools as well.
+    
+    Don't use this with TPS Better Loot or TPS Cold Dead Hands!
+
+
+## Changelog
 
 **v1.0.0**, July 27, 2018:
- * Initial public release
+* Initial public release

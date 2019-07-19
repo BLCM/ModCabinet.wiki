@@ -1,5 +1,5 @@
-[[Home|Home]] | [[FAQ|FAQ]] | [[Template|TEMPLATE]] | [BLCMods](https://github.com/BLCM/BLCMods) | [[Modders Resources]]
-
-**Borderlands 2:** [[Community Patch]] | [[Gameplay & Balance|General-Gameplay-and-Balance]] | [[Characters & Skills|Characters-and-Skills]] | [[Farming & Looting|Farming-and-Looting]] | [[Gear]] | [[Tools And Misc]] | [[Game Modes]] | [[Overhauls]] | [[Quality of Life]] | [[Visuals And Standalone Skins]] | [[Cheat Mods]] | [[WIP]]
-
-**Pre-Sequel:** [[Community Patch|Community Patch(TPS)]] | [[Game Modes|Game Modes(TPS)]] | [[Gear|Gear(TPS)]] | [[Skills|Skills(TPS)]] | [[Farming|Farming(TPS)]] | [[Tools And Misc|Tools And Misc(TPS)]] | [[Overhauls|Overhauls(TPS)]] | [[Quality of Life|Quality of Life(TPS)]] | [[Visuals And Standalone Skins|Visuals And Standalone Skins(TPS)]] | [[Cheat Mods|Cheat Mods(TPS)]]
+*ModCabinet is auto-generated based on information found in the [BLCM Github](https://github.com/BLCM/BLCMods).
+Information here could be wrong in various ways.  The [[About ModCabinet Wiki]] page will have information
+about any errors encountered while building the wiki.  If you see something amiss, please stop by
+[Shadow's Evil Hideout](http://borderlandsmodding.com/community/) and let us know.  (Apocalyptech is the
+maintainer of this code at the moment, if you wanted to @ him specifically.)*

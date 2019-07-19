@@ -1,15 +1,69 @@
-[[← Go back|Home]]
-# Borderlands 2
-* [[Community Patch|Community-Patch]] by [Shadowevil](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Shadowevil) and team
-* [[General Gameplay and Balance|General-Gameplay-and-Balance]]
-* [[Characters and Skills|Characters-and-Skills]]
-* [[Farming and Looting|Farming-and-Looting]]
-* [[Gear|Gear]]
-* [[Tools And Misc|Tools-And-Misc]]
-* [[Game Modes|Game-Modes]]
-* [[Overhauls|Overhauls]]
-* [[Quality of Life|Quality-Of-Life]]
-* [[Visuals And Standalone Skin|Visuals-And-StandAlone-Skins]]
-* [[Cheat Mods|Cheat-Mods]]
-* [[WIP or In Need of Feedback|WIP]]
-* [[Modders Resources|Modders-Resources]]
+# Borderlands 2 Mods
+
+[[← Go Back|Home]]
+
+Categories:
+- <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
+- General Gameplay and Balance
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Game%20Mode%20Balance">Game Mode Balance</a>
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
+- Characters and Skills
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Axton%20Changes">Axton Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Krieg%20Changes">Krieg Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Maya%20Changes">Maya Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
+  - <a href="BL2%20Characters%20and%20Skills%3A%20Other%20Character%20Changes">Other Character Changes</a>
+- Weapons/Gear
+  - <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
+  - <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
+- Farming and Looting
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Enemy%20Drop%20Changes">Enemy Drop Changes</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Slot%20Machines">Slot Machines</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Quest%20Rewards">Quest Rewards</a>
+  - <a href="BL2%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
+- Enemies
+  - <a href="BL2%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
+  - <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>
+- Maps and Public Transport
+  - <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
+  - <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
+  - <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
+- Audio and Visual
+  - <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>
+  - <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
+  - <a href="BL2%20Audio%20and%20Visual%3A%20Character%20Visuals">Character Visuals</a>
+  - <a href="BL2%20Audio%20and%20Visual%3A%20Enemy%20Visuals">Enemy Visuals</a>
+  - <a href="BL2%20Audio%20and%20Visual%3A%20Audio%20Changes">Audio Changes</a>
+  - <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
+- Quality of Life
+  - <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
+  - <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
+  - <a href="BL2%20Quality%20of%20Life%3A%20Inventory%20Bank%20Changes">Inventory/Bank Changes</a>
+- Other
+  - <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>
+  - <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
+  - <a href="BL2%20Other%3A%20Mod%20Packs">Mod Packs</a>
+  - <a href="BL2%20Other%3A%20Translations">Translations</a>
+  - <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
+  - <a href="BL2%20Other%3A%20Resource%20Mods">Resource Mods</a>

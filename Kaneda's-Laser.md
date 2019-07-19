@@ -1,25 +1,50 @@
-# Screenshot
-![Kaneda's Laser](http://i.imgur.com/90dYbFQ.jpg)
+# Kaneda's Laser
 
-# Download
-[Kaneda's Laser](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/KanedasLaserV2.txt)|
-----|
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
-## Description
-Turns the Bunny into a port of the Kaneda's Laser from Pre-Sequel.
+**Last Updated:** July 10, 2018
 
-Features;
-Uses lasers instead of regular rockets.
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
-Very high accuracy for a launcher.
+## Download Methods
 
-Can inflict critical hits.
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers/KanedasLaserV2.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-Can spawn in all elements, unlike the Pre-Sequel version.
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Rocket%20Launchers">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-## Notes
-Dave's is a hand-made replication of the Kaneda's Laser, while mine is basically a direct-port within limitations (GFX and SFX aren't perfect). Pick your poison (although Dave's will crash the game when used with a Pocket Rocket mod.)
+## Description (from inside mod)
 
-Uses and modifies the unused Harpoon Gun firing mode and explosion for everything. As long as there isn't a mod that modifies the Harpoon Gun, there should be no problems with conflicts.
+    By Aaron0000
+    Turns the Bunny into a port of the Kaneda's Laser from Pre-Sequel.
+    Features;
+    Uses lasers instead of regular rockets.
+    Very high accuracy for a launcher.
+    Can inflict critical hits.
+    Can spawn in all elements, unlike the Pre-Sequel version.
+    Notes:
+    Dave's is a hand-made replication of the Kaneda's Laser, while mine is basically a direct-port within limitations (GFX and SFX aren't perfect). Pick your poison (although Dave's will crash the game when used with a Pocket Rocket mod.)
+    Uses and modifies the unused Harpoon Gun firing mode and explosion for everything. As long as there isn't a mod that modifies the Harpoon Gun, there should be no problems with conflicts.
+    For some odd reason, activating the mod twice will cause the explosion to stop working. So don't activate this twice or more.
 
-For some odd reason, activating the mod twice will cause the explosion to stop working. So don't activate this twice or more in one session of Borderlands 2.
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/90dYbFQ.jpg)](http://i.imgur.com/90dYbFQ.jpg)
+

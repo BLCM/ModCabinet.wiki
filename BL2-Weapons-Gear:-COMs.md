@@ -1,0 +1,77 @@
+# Borderlands 2: Weapons/Gear: COMs
+
+<a href="Borderlands%202">← Go Back</a>
+
+
+- <a href="%5BCOM%5DMayaLegendaryFirefly">[COM]MayaLegendaryFirefly</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryMercenary">[COM]MayaLegendaryMercenary</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryPistolera">[COM]MayaLegendaryPistolera</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryPlaguebearer">[COM]MayaLegendaryPlaguebearer</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendarySpecter">[COM]MayaLegendarySpecter</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryStormbringer">[COM]MayaLegendaryStormbringer</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryTormentor">[COM]MayaLegendaryTormentor</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DMayaLegendaryTrickster">[COM]MayaLegendaryTrickster</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DZer0LegendaryPhantom">[COM]Zer0LegendaryPhantom</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DZer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="%5BCOM%5DZer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="Aaron%27s%20Alliegance%20COMS%20-%20ProjectS">Aaron&#x27;s Alliegance COMS - ProjectS</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Allegiance%20Class%20Mods">Allegiance Class Mods</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
+- <a href="BLassic%20Krieg%20COM%20Roid%20Damage%20Nerf%20Compatibility%20Patches%20for%20COM%20Mods">BLassic Krieg COM Roid Damage Nerf Compatibility Patches for COM Mods</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Class%20Mods%20Redux">Class Mods Redux</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Cleric%20Class%20Mod%20Buff%201.0">Cleric Class Mod Buff 1.0</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="COMOverhaulPack">COMOverhaulPack</a>, by <a href="SirUmnei">SirUmnei</a>
+- <a href="Krieg%20Legendary%20Torch%20Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
+- <a href="Legendary%20Banshee%20%28Uses%20Kazy%27s%20skin%20replacer%21%29">Legendary Banshee (Uses Kazy&#x27;s skin replacer!)</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
+- <a href="Legendary%20Cat%20Overhaul">Legendary Cat Overhaul</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Legendary%20Cataclyst">Legendary Cataclyst</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Legendary%20Crunch%20Class%20Mod">Legendary Crunch Class Mod</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
+- <a href="LEGENDARY%20CRUNCH%20COM">LEGENDARY CRUNCH COM</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
+- <a href="Legendary%20Duelist%20beta">Legendary Duelist beta</a>, by <a href="ninjahawk0824">ninjahawk0824</a>
+- <a href="Legendary%20Flanker%20Class%20Mod">Legendary Flanker Class Mod</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
+- <a href="Legendary%20Grenadier">Legendary Grenadier</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Legendary%20Gunner">Legendary Gunner</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="LEGENDARY%20PISTOLERO">LEGENDARY PISTOLERO</a>, by <a href="Mors">Mors</a>
+- <a href="Legendary%20Rocketeer">Legendary Rocketeer</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
+- <a href="LEGENDARY%20TEMPTRESS">LEGENDARY TEMPTRESS</a>, by <a href="Mors">Mors</a>
+- <a href="Legendary%20Trickster%20Com">Legendary Trickster Com</a>, by <a href="00Schmidt">00Schmidt</a>
+- <a href="Legendary_Anarchist">Legendary_Anarchist</a>, by <a href="Jim%20Raven">Jim Raven</a>
+- <a href="legendary_class_mods%2B_">legendary_class_mods+_</a>, by <a href="Exotek">Exotek</a>
+- <a href="LegendaryBanshee">LegendaryBanshee</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryBlastMaster">LegendaryBlastMaster</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendaryCougar">LegendaryCougar</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryDemoman">LegendaryDemoman</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="LegendaryDemonessCOM">LegendaryDemonessCOM</a>, by <a href="Nytimz">Nytimz</a>
+- <a href="LegendaryGhost">LegendaryGhost</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryGrenadier">LegendaryGrenadier</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryGunslinger">LegendaryGunslinger</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryJavelineer">LegendaryJavelineer</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendaryMaya">LegendaryMaya</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryMerc">LegendaryMerc</a>, by <a href="SytheDarkess">SytheDarkess</a>
+- <a href="LegendaryMonk">LegendaryMonk</a>, by <a href="Kieitrio">Kieitrio</a>
+- <a href="LegendaryNinja">LegendaryNinja</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryProfessional">LegendaryProfessional</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="LegendaryQuickscoper">LegendaryQuickscoper</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendaryRaider">LegendaryRaider</a>, by <a href="Greem">Greem</a>
+- <a href="LegendaryRifleman">LegendaryRifleman</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="LegendarySpecOps">LegendarySpecOps</a>, by <a href="SytheDarkess">SytheDarkess</a>
+- <a href="LegendaryStrike">LegendaryStrike</a>, by <a href="Lftstrafe">Lftstrafe</a>
+- <a href="LegendarySupport_1">LegendarySupport_1</a>, by <a href="Luther78">Luther78</a>
+- <a href="LegendarySupport_2">LegendarySupport_2</a>, by <a href="Luther78">Luther78</a>
+- <a href="LgdnryEngineer">LgdnryEngineer</a>, by <a href="Greem">Greem</a>
+- <a href="MayaPathfinder">MayaPathfinder</a>, by <a href="Zma">Zma</a>
+- <a href="Money%20Shot%20COM">Money Shot COM</a>, by <a href="Greem">Greem</a>
+- <a href="More%20COM%20Skill%20Scaling">More COM Skill Scaling</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="PurpleComBuff%20-%20BL2">PurpleComBuff - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
+- <a href="Refactored%20Hoarder%20COM">Refactored Hoarder COM</a>, by <a href="MW2366">MW2366</a>
+- <a href="SalvadorChieftain">SalvadorChieftain</a>, by <a href="Zma">Zma</a>
+- <a href="shock_trooper">shock_trooper</a>, by <a href="Tazercow">Tazercow</a>
+- <a href="Slayer">Slayer</a>, by <a href="Robeth">Robeth</a>
+- <a href="Slayer%20COMs">Slayer COMs</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="THE%20Skill">THE Skill</a>, by <a href="mopioid">mopioid</a>
+- <a href="Upgrade%20Legendary%20Ranger">Upgrade Legendary Ranger</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Upgrade%20Legendary%20Soldier">Upgrade Legendary Soldier</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="vk_coms">vk_coms</a>, by <a href="ViolentKnight">ViolentKnight</a>
+- <a href="wraith">wraith</a>, by <a href="MegaCyber151">MegaCyber151</a>
+- <a href="Zer0-Slayer">Zer0-Slayer</a>, by <a href="WarMocK">WarMocK</a>
+- <a href="ZeroDeadeye">ZeroDeadeye</a>, by <a href="Zma">Zma</a>

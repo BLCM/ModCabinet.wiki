@@ -1,25 +1,49 @@
-# Screenshot
-![Entendre](http://i.imgur.com/DngnjQS.jpg)
+# Entendre
 
-# Download
-[Entendre](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Entendre.txt)|
-----|
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
-## Description
-Turns the Chulainn into a Moxxi plasma caster.
+**Last Updated:** June 10, 2019
 
-Features
---------
-Two projectiles with reduced damage that orbit around each other during flight (though they may overlap sometimes instead).
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
-Dual element - Explosive projectile, slag splash.
+## Download Methods
 
-100% Splash damage, large radius.
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns/Entendre.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-High chance to slag enemies.
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Submachine%20Guns">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-+70% critical hit damage.
+## Description (from inside mod)
 
-1.5% health steal.
+    By Aaron0000
+    Turns the Chulainn into a Moxxi plasma caster.
+    Features;
+    Two projectiles with reduced damage that orbit around each other during flight (though they may overlap sometimes instead).
+    Dual element - Explosive projectile, slag splash.
+    100% Splash damage, large radius.
+    High chance to slag enemies.
+    +70% critical hit damage.
+    1.5% health steal.
+    Tight spread, low recoil.
 
-Tight spread, low recoil.
+
+## Screenshots
+
+
+[![screenshot](http://i.imgur.com/DngnjQS.jpg)](http://i.imgur.com/DngnjQS.jpg)
+

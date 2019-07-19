@@ -1,9 +1,35 @@
-# Download
-[Golden Chest is Free](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Naarin/Golden%20Chest%20is%20Free%20(FilterTool)) |
-----|
+# Golden Chest is Free
 
-# Screenshot
-![](https://img4.hostingpics.net/pics/9039312017080623591412.jpg)
+**Author:** <a href="Naarin">Naarin</a>
 
-# Description
-**Golden Chest is Free** : mod that change the Golden Chest to be free (0 Eridium).
+**Last Updated:** August 06, 2017
+
+**In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Naarin/Golden%20Chest%20is%20Free%20%28FilterTool%29">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Naarin">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Naarin/Readme.md)

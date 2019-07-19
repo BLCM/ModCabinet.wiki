@@ -1,16 +1,35 @@
-[[← Go back|Quality Of Life]]
-# DOWNLOAD
-[Aesthetic Stocks](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/AestheticStocks.txt) |
-----|
-# Descriptions
-Think its tough remembering which stocks are good? Wish they where just visuals instead of all but one being terrible? 
-  
-Look no further.
-  
-AR Stocks: All have the stats of Dahl stocks
-  
-Shotgun Stocks: All have the stats of Hyperion, except for Torgue
-  
-Sniper Stocks: All have the stats of Dahl stocks, except for Vladof
-  
-SMG Stocks: All have the stats of Dahl stocks
+# AestheticStocks
+
+**Author:** <a href="AngrierPat">AngrierPat</a>
+
+**Last Updated:** July 14, 2017
+
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/AestheticStocks.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/rEAdmE.md)

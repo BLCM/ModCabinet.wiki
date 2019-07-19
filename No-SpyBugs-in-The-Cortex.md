@@ -1,11 +1,34 @@
-# Download / Detailed Info
+# No SpyBugs in The Cortex
 
-[No SpyBugs in The Cortex](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/No%20SpyBugs%20in%20The%20Cortex) |
-----|
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Current Version:** v1.0.0
+**Last Updated:** August 04, 2018
 
-# Description
+**In Categories:** <a href="TPS%20Enemies%3A%20Enemy%20Spawns">Enemy Spawns</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/No%20SpyBugs%20in%20The%20Cortex/No%20SpyBugs%20in%20The%20Cortex.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/No%20SpyBugs%20in%20The%20Cortex">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
 
 **NOTE:** This mod is now included as an optional selection in TPS UCP 2.2's
 "Optionals" category, so if you're using TPS UCP 2.2 or higher, there's no
@@ -22,7 +45,18 @@ and some sound effects.
 This mod disables SpyBugs in The Cortex, so they won't spawn at all in
 there.  That's it!
 
-# Changelog
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/No%20SpyBugs%20in%20The%20Cortex/README.md)
+
+## Description (from inside mod)
+
+    No SpyBugs in The Cortex v1.0.0
+    by Apocalyptech
+    Licensed under Public Domain / CC0 1.0 Universal
+    
+    Removes SpyBugs from The Cortex, so they won't spawn during Mutator arena matches
+
+
+## Changelog
 
 **v1.0.0**, August 4, 2018:
- * Initial public release
+* Initial public release

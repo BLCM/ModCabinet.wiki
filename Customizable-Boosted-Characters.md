@@ -1,26 +1,35 @@
-# Download
-[Customizable Boosted Characters](https://github.com/BLCM/BLCMods/blob/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/CustomizableBoostedCharacters.txt)|
-----|
+# Customizable Boosted Characters
 
-## Description
-Modifies the "Create New Level 30 Character" options in the save selection with a variety of options, including:
+**Author:** <a href="Aaron0000">Aaron0000</a>
 
-Level - Boost the character to 50, 72, or 80.
+**Last Updated:** July 04, 2019
 
-~
+**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
-OP Levels - OP Levels are a little different to handle; you'll need to execute a command in-game after you've picked your character and hopped in to Sanctuary. The command in question is:
+## Download Methods
 
-set WillowPlayerReplicationInfo NumOverpowerLevelsUnlocked 10
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Miscellaneous/CustomizableBoostedCharacters.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-Replace the number 10 with the OP level of choosing (from 1 to 10 if that wasn't obvious) and then execute that command just once. Afterwards, exit back to the main menu, re-choose your character so you can pick the playthrough, and then you should have access to your OP Levels.
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Aaron0000/Miscellaneous">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
 
-~
+## Description (from inside mod)
 
-Better Starting Gear - Replace the usual gear you'd get with your new character with a collection of gear more palpable than green items. Typically not the BEST gear for that character, but useful. You'll want to toggle this to match whatever level you chose for your character.
-
-Currencies - Set your starting values for Money, Eridium, Seraph Crystals, and Torgue Tokens.
-
-Playthroughs - Complete the story missions for Normal Vault Hunter Mode, or both Normal Mode and True Vault Hunter Mode to unlock Ultimate Vault Hunter Mode.
-
-Black Market Upgrades - Start out with a decent portion (or all) of the upgrades in the Black Market.
+    By Aaron0000
+    Modifies the "Create New Level 30 Character" options in the save selection with a variety of options, including:
+    Level - Boost the character to 50, 72, or 80.

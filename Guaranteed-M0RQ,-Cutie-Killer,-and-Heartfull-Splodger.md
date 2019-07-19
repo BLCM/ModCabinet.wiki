@@ -1,11 +1,34 @@
-# Download / Detailed Info
+# Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger
 
-[Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger) |
-----|
+**Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Current Version:** v1.0.0
+**Last Updated:** August 05, 2018
 
-# Description
+**In Categories:** <a href="TPS%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Chest%20and%20Container%20Changes">Chest and Container Changes</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Other%20Loot%20Sources">Other Loot Sources</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger.blcm">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## README
 
 **NOTE:** This mod is now included as a basic part of TPS UCP 2.2, so if
 you're using TPS UCP 2.2 or higher, there's no longer any reason to use
@@ -24,7 +47,22 @@ Note that technically this goes a little too far in the other direction --
 the chests will now be available every time you start up TPS, so you can
 access them more than once per playthrough if you want.
 
-# Changelog
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger/README.md)
+
+## Description (from inside mod)
+
+    Guaranteed M0RQ, Cutie Killer, and Heartfull Splodger v1.0.0
+    by Apocalyptech
+    Licensed under Public Domain / CC0 1.0 Universal
+    
+    Ensures that the unique chests holding the M0RQ, Cutie Killer, and Heartfull Splodger
+    will be openable -- avoids the glitch where sometimes a playthrough of Claptastic
+    Voyage will have the chest already open, and the item therefore unobtainable.  This
+    does lead to a side effect where these chests will be available again each time
+    Borderlands is restarted.
+
+
+## Changelog
 
 **v1.0.0**, August 5, 2018:
- * Initial public release
+* Initial public release
