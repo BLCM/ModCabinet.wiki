@@ -45,6 +45,7 @@
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="No%20Mimics">No Mimics</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="No%20More%20Knocking">No More Knocking</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Respec%20Cost%20-%20BL2">No Respec Cost - BL2</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="No%20Self%20Damage%20by%20AngrierPat">No Self Damage</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="NoDamageNumbers">NoDamageNumbers</a>, by <a href="LightChaosman">LightChaosman</a>

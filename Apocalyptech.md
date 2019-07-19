@@ -25,6 +25,7 @@
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>
+- <a href="No%20More%20Knocking">No More Knocking</a>
 - <a href="Sorted%20Fast%20Travel">Sorted Fast Travel</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>
