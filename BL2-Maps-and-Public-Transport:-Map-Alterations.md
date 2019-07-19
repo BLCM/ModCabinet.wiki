@@ -14,4 +14,5 @@
 - <a href="Firing%20Range%20Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="no%20more%20barrels">no more barrels</a>, by <a href="Ethel">Ethel</a>
+- <a href="No%20More%20Knocking">No More Knocking</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Teleport">Teleport</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

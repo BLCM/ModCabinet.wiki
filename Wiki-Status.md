@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **July 19, 2019 07:40 PM +0000 (UTC)**
+this site was: **July 19, 2019 08:30 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -16,4 +16,4 @@ in the `#bl-modding` channel.
 # Errors
 
 
-- WARNING: Invalid category "map" in `Borderlands 2 mods/Apocalyptech/No More Knocking/cabinet.info`
+No errors were encountered while generating the wiki.
