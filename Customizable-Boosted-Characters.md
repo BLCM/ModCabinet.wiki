@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** July 04, 2019
+**Last Updated:** July 20, 2019
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -32,4 +32,3 @@
 
     By Aaron0000
     Modifies the "Create New Level 30 Character" options in the save selection with a variety of options, including:
-    Level - Boost the character to 50, 72, or 80.
