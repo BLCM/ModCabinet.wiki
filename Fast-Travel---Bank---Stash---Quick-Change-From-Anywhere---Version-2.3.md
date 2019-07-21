@@ -1,8 +1,8 @@
-# Fast Travel - Bank - Stash - Quick Change From Anywhere
+# Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.3
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** July 17, 2019
+**Last Updated:** July 20, 2019
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -37,6 +37,8 @@
 ## Description (from inside mod)
 
     Mod written by GitHub: Our Lord And Savior Gabe Newell / Nexus Mods: OB4MA
+    
+    Not compatible with Loot Midget World or any other map merging mod since the most recent game update.
     
     This mod allows you to open up Fast Travel, Bank, Claptrap Stash and Quick Change UI from anywhere within a map with the touch of a button as long as you are not in the air.
     

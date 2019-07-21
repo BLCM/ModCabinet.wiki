@@ -18,7 +18,7 @@
 - <a href="Compact%20Sanctuary">Compact Sanctuary</a>
 - <a href="Custom%20Fast%20Travel%20Farms">Custom Fast Travel Farms</a>
 - <a href="Customizable%20Player%20Audio%20Muter">Customizable Player Audio Muter</a>
-- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>
+- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere%20-%20Version%202.3">Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.3</a>
 - <a href="God-Liath%20to%20Absolute%20Unit">God-Liath to Absolute Unit</a>
 - <a href="Gunless%20Unique%20Drop%20Sound%20Notifier">Gunless Unique Drop Sound Notifier</a>
 - <a href="Head%20And%20Skin%20Usability%20Unlocker">Head And Skin Usability Unlocker</a>

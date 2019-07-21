@@ -23,7 +23,7 @@
 - <a href="DoT%20Presentation%20Renames">DoT Presentation Renames</a>, by <a href="Freya">Freya</a>
 - <a href="double%20auto%20pickup%20range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy%20name%20fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere">Fast Travel - Bank - Stash - Quick Change From Anywhere</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere%20-%20Version%202.3">Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.3</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
