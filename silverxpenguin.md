@@ -13,6 +13,7 @@
 - <a href="Chomp">Chomp</a>
 - <a href="Dracula">Dracula</a>
 - <a href="G18">G18</a>
+- <a href="Guerrilla">Guerrilla</a>
 - <a href="Kitten%20Buff">Kitten Buff</a>
 - <a href="Legendary%20Gunner">Legendary Gunner</a>
 - <a href="LegendaryDemoman">LegendaryDemoman</a>

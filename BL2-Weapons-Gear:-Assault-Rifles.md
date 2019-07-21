@@ -43,6 +43,7 @@
 - <a href="Fusillade">Fusillade</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="GatlingHBV2">GatlingHBV2</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Guerilla">Guerilla</a>, by <a href="soze">soze</a>
+- <a href="Guerrilla">Guerrilla</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Hail%20%28Kitty%29">Hail (Kitty)</a>, by <a href="Akathris">Akathris</a>
 - <a href="Hail_Arcless">Hail_Arcless</a>, by <a href="goldensun87">goldensun87</a>
 - <a href="HeavyChaingun">HeavyChaingun</a>, by <a href="metalfokker">metalfokker</a>
