@@ -4,6 +4,7 @@
 
 
 - <a href="15%20min">15 min</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
+- <a href="Accumulat0r">Accumulat0r</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="B0re%20Shield%20Bypass">B0re Shield Bypass</a>, by <a href="Coleby">Coleby</a>
 - <a href="DeathBlossom%20%2B">DeathBlossom +</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Longer%20Decepti0n%20Duration">Longer Decepti0n Duration</a>, by <a href="Coleby">Coleby</a>
