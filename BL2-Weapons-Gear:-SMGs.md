@@ -9,6 +9,7 @@
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Always%20Elemental%20Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>
+- <a href="Anarchy">Anarchy</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Anarchy%5BTattler%20Replacement%5D">Anarchy[Tattler Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Avenger%20No%20Self%20Damage">Avenger No Self Damage</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="BabyMakerSpam">BabyMakerSpam</a>, by <a href="Greem">Greem</a>
@@ -47,10 +48,13 @@
 - <a href="FlameThrower%20by%20Tsunami">FlameThrower</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Florentine%202.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Frostfire%20-%20BL2">Frostfire - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Grakata">Grakata</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Hades">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Hellfire">Hellfire</a>, by <a href="Greem">Greem</a>
+- <a href="Hellfire%20by%20Greem">Hellfire</a>, by <a href="Greem">Greem</a>
+- <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Hot%20Potato">Hot Potato</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Hurricane%20Pass">Hurricane Pass</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="ISICv2">ISICv2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Less%20Annoying%20Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>

@@ -4,6 +4,7 @@
 
 
 - <a href="%5BWEAPON%5DDahl%20PenetratorV2">[WEAPON]Dahl PenetratorV2</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="Acid%20Rain">Acid Rain</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Adds%20Grenade%20Damage%20to%20Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Advancer">Advancer</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
@@ -31,6 +32,7 @@
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Executioner%20by%20Kazy">Executioner</a>, by <a href="Kazy">Kazy</a>
+- <a href="Executioner%20by%20TheRealVenom">Executioner</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
 - <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
 - <a href="God%20of%20Mischief%20v3">God of Mischief v3</a>, by <a href="VariantLoki">VariantLoki</a>
@@ -56,6 +58,7 @@
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by <a href="Kazy">Kazy</a>
+- <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Penetrator%5BPatriot%20Repacement%5D">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
@@ -82,6 +85,7 @@
 - <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>
 - <a href="SupremacyFF">SupremacyFF</a>, by <a href="Dave">Dave</a>
 - <a href="Swagneto">Swagneto</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Sydney%20Sleeper">Sydney Sleeper</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="The%20Diesel">The Diesel</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="The%20Eridian%20Crossbow">The Eridian Crossbow</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20lightning">The lightning</a>, by <a href="ozay3444">ozay3444</a>
@@ -102,8 +106,11 @@
 - <a href="Viper">Viper</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
 - <a href="Vladof_Revenant">Vladof_Revenant</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Voden%27s%20Shotbow">Voden&#x27;s Shotbow</a>, by <a href="kunelsanders">kunelsanders</a>
-- <a href="Volcano">Volcano</a>, by <a href="Greem">Greem</a>
+- <a href="Volcano%20by%20Greem">Volcano</a>, by <a href="Greem">Greem</a>
+- <a href="Volcano%20by%20TheRealVenom">Volcano</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="WH1T3%20D34TH">WH1T3 D34TH</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Whale%20%20Killer">Whale  Killer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="WhiteFeather%20-%20BL2">WhiteFeather - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Widowmaker">Widowmaker</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Winchester">Winchester</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Zoom">Zoom</a>, by <a href="WarMocK">WarMocK</a>

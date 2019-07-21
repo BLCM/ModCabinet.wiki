@@ -8,10 +8,12 @@
 - <a href="Adds%20Grenade%20Damage%20to%20The%20Seeker">Adds Grenade Damage to The Seeker</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Ajax">Ajax</a>, by <a href="HumbleWaterSalesman">HumbleWaterSalesman</a>
 - <a href="Ajax%20Ogre">Ajax Ogre</a>, by <a href="Alex">Alex</a>
+- <a href="AK-12">AK-12</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="AK-47">AK-47</a>, by <a href="Coleby">Coleby</a>
 - <a href="Avelyn">Avelyn</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Bastard%20-%20BL2">Bastard - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Battlefront">Battlefront</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="BL2%20Ogre">BL2 Ogre</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Black%20Widow">Black Widow</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Boom%20Puppy%20Buff">Boom Puppy Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="BossNova">BossNova</a>, by <a href="Checometer">Checometer</a>
@@ -38,6 +40,7 @@
 - <a href="Draco%20-%20BL2">Draco - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Final%20Judgement">Final Judgement</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="flamethrower%20by%20ozay3444">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Fusillade">Fusillade</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -74,6 +77,7 @@
 - <a href="Not-Even-A-Quarter-Assed%20AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
 - <a href="Ol%27%20Painful">Ol&#x27; Painful</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="OMGWTF">OMGWTF</a>, by <a href="Greem">Greem</a>
+- <a href="Oompa%20Loompa">Oompa Loompa</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Painbringer%5BSeeker%20Replacement%5D">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Powerhous%5BSeraphim%20Replacement%5D">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
@@ -87,6 +91,7 @@
 - <a href="Scorpio%20Buff">Scorpio Buff</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Seeker%20by%20Greem">Seeker</a>, by <a href="Greem">Greem</a>
 - <a href="Shikurian">Shikurian</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Shower">Shower</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sparrow%20-%20BL2">Sparrow - BL2</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Spinning%20Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="The%2000TheMessiah00">The 00TheMessiah00</a>, by <a href="Tsunami">Tsunami</a>

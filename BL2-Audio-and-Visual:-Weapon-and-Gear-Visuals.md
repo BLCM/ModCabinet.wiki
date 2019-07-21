@@ -91,6 +91,7 @@
 - <a href="Moxxi%20Signature%20Pinky%20Skin%20Pack%20v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Multi-toned%20Garnet%20Weapon%20Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
 - <a href="NastySurprise">NastySurprise</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="New%20Gemstones">New Gemstones</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="No%20Fidget%20spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Misleading%20Orange%20Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="No%20Muzzleflashes">No Muzzleflashes</a>, by <a href="Freya">Freya</a>

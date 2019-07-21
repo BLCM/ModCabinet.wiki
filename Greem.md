@@ -17,7 +17,7 @@
 - <a href="DecimatorV4">DecimatorV4</a>
 - <a href="DevastatorRedone">DevastatorRedone</a>
 - <a href="Disclaimer">Disclaimer</a>
-- <a href="Hellfire">Hellfire</a>
+- <a href="Hellfire%20by%20Greem">Hellfire</a>
 - <a href="HighRisk-HighReward">HighRisk-HighReward</a>
 - <a href="if%20Axton%20was%20a%20gun">if Axton was a gun</a>
 - <a href="Kitten">Kitten</a>
@@ -40,7 +40,7 @@
 - <a href="SwordsplosionV2">SwordsplosionV2</a>
 - <a href="TattlerSplatgun">TattlerSplatgun</a>
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>
-- <a href="Volcano">Volcano</a>
+- <a href="Volcano%20by%20Greem">Volcano</a>
 - <a href="Xiphos">Xiphos</a>
 
 

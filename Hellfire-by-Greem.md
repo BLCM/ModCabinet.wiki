@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
+**Other mods with the same name:**
+
+- <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>, by TheRealVenom
+
+
 ## Download Methods
 
 <table>

@@ -12,6 +12,8 @@
 
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by Kazy
 
+- <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by TheRealVenom
+
 
 ## Download Methods
 
