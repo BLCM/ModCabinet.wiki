@@ -13,7 +13,6 @@
 - <a href="Conflagration">Conflagration</a>
 - <a href="CrisisManagement">CrisisManagement</a>
 - <a href="Dashiku%27s%20Arsenal">Dashiku&#x27;s Arsenal</a>
-- <a href="DashikusRepeater">DashikusRepeater</a>
 - <a href="Firecracker">Firecracker</a>
 - <a href="FyreFeind">FyreFeind</a>
 - <a href="Interchanger">Interchanger</a>
@@ -28,7 +27,6 @@
 - <a href="LegendaryQuickscoper">LegendaryQuickscoper</a>
 - <a href="LegendaryRifleman">LegendaryRifleman</a>
 - <a href="Locked">Locked</a>
-- <a href="Maelstrom">Maelstrom</a>
 - <a href="MaliwanGodSnipers">MaliwanGodSnipers</a>
 - <a href="Ruin">Ruin</a>
 - <a href="Shikurian">Shikurian</a>

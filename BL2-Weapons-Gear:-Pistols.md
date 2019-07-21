@@ -20,7 +20,6 @@
 - <a href="CrappyFarter">CrappyFarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Cyber%20Eagle">Cyber Eagle</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="dahlmBUFF">dahlmBUFF</a>, by <a href="koreakid02">koreakid02</a>
-- <a href="DashikusRepeater">DashikusRepeater</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Defiler%20by%20Aaron0000%20-%20BL2">Defiler - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Defiler%20by%20Juso%20-%20BL2">Defiler - BL2</a>, by <a href="Juso">Juso</a>
 - <a href="Devastator%20Fix">Devastator Fix</a>, by <a href="Kazy">Kazy</a>

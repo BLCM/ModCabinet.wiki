@@ -60,7 +60,6 @@
 - <a href="Less%20Annoying%20Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Light%20of%20the%20Firehawk">Light of the Firehawk</a>, by <a href="Kazy">Kazy</a>
 - <a href="Lightning%20Bolt%20v1">Lightning Bolt v1</a>, by <a href="Blockier">Blockier</a>
-- <a href="Maelstrom">Maelstrom</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Maya%27sBFF">Maya&#x27;sBFF</a>, by <a href="Greem">Greem</a>
 - <a href="Melt%20-%20BL2">Melt - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Moonsight">Moonsight</a>, by <a href="soze">soze</a>
