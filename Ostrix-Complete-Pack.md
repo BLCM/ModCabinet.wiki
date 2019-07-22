@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Ostrix/Modpacks/readme.md)
+
 ## Description (from inside mod)
 
     Made by Glory.
