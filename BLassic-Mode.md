@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** July 12, 2019
+**Last Updated:** July 22, 2019
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 
