@@ -9,7 +9,6 @@
 
 - <a href="%27Merica%20-%20BL2">&#x27;Merica - BL2</a>
 - <a href="88%20Fragnum">88 Fragnum</a>
-- <a href="Aaron%27s%20Alliegance%20COMS%20-%20ProjectS">Aaron&#x27;s Alliegance COMS - ProjectS</a>
 - <a href="Agility%20Relics">Agility Relics</a>
 - <a href="Allegiance%20Class%20Mods">Allegiance Class Mods</a>
 - <a href="Anaconda%20by%20Aaron0000">Anaconda</a>

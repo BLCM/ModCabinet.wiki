@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **July 22, 2019 04:40 AM +0000 (UTC)**
+this site was: **July 22, 2019 12:40 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -16,6 +16,7 @@ in the `#bl-modding` channel.
 # Errors
 
 
+- ERROR: Invalid modfile `Aarons_Alliegance_COMs_-_ProjectS_v1.blcm` specified in `Borderlands 2 mods/Aaron0000/Class Mods/cabinet.info`
 - ERROR: Invalid modfile `DashikusRepeater.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`

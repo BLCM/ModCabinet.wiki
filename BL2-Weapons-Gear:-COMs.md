@@ -14,7 +14,6 @@
 - <a href="%5BCOM%5DZer0LegendaryPhantom">[COM]Zer0LegendaryPhantom</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="%5BCOM%5DZer0LegendarySaboteur">[COM]Zer0LegendarySaboteur</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
 - <a href="%5BCOM%5DZer0LegendaryVirus">[COM]Zer0LegendaryVirus</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
-- <a href="Aaron%27s%20Alliegance%20COMS%20-%20ProjectS">Aaron&#x27;s Alliegance COMS - ProjectS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Allegiance%20Class%20Mods">Allegiance Class Mods</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="AxtonSaboteur">AxtonSaboteur</a>, by <a href="Zma">Zma</a>
 - <a href="BLassic%20Krieg%20COM%20Roid%20Damage%20Nerf%20Compatibility%20Patches%20for%20COM%20Mods">BLassic Krieg COM Roid Damage Nerf Compatibility Patches for COM Mods</a>, by <a href="Aaron0000">Aaron0000</a>
