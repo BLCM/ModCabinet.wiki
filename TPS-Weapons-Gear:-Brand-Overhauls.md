@@ -10,3 +10,4 @@
 - <a href="S%26S%20Forever%20-%20TPS">S&amp;S Forever - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="S%26S%20Lite%20-%20TPS">S&amp;S Lite - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Tediore%20REGENdaries%20-%20TPS">Tediore REGENdaries - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="TPS%20Improved%20Hyperion%20Stabilizers">TPS Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>

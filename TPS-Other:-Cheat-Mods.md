@@ -11,4 +11,5 @@
 - <a href="Speedier%20Moon%20Buggies">Speedier Moon Buggies</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Speedier%20Stingrays">Speedier Stingrays</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Better%20Loot%20Mod">TPS Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS%20Improved%20Hyperion%20Stabilizers">TPS Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Movement%20Speed%20Cheats">TPS Movement Speed Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
