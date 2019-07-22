@@ -15,6 +15,7 @@
 - <a href="BL2%20Early%20Bloomer">BL2 Early Bloomer</a>
 - <a href="BL2%20Expanded%20Legendary%20Pools">BL2 Expanded Legendary Pools</a>
 - <a href="BL2%20Fast%20Travel%20TimeSaver%20XL">BL2 Fast Travel TimeSaver XL</a>
+- <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>
 - <a href="BL2%20Movement%20Speed%20Cheats">BL2 Movement Speed Cheats</a>
 - <a href="BL2%20No%20Wasted%20COMs">BL2 No Wasted COMs</a>
 - <a href="Configurable%20Catch-A-Ride">Configurable Catch-A-Ride</a>

@@ -1,8 +1,8 @@
-# Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.3
+# Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.4
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** July 20, 2019
+**Last Updated:** July 21, 2019
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 

@@ -9,6 +9,7 @@
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="BL1_Boundary_Turrets">BL1_Boundary_Turrets</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="BL2%20Container%20TimeSaver%20XL">BL2 Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Character%20Commands">Character Commands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Colored_Fibber_Barrels%20-%20BL2">Colored_Fibber_Barrels - BL2</a>, by <a href="Natsu235">Natsu235</a>
@@ -23,7 +24,7 @@
 - <a href="DoT%20Presentation%20Renames">DoT Presentation Renames</a>, by <a href="Freya">Freya</a>
 - <a href="double%20auto%20pickup%20range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy%20name%20fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
-- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere%20-%20Version%202.3">Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.3</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Fast%20Travel%20-%20Bank%20-%20Stash%20-%20Quick%20Change%20From%20Anywhere%20-%20Version%202.4">Fast Travel - Bank - Stash - Quick Change From Anywhere - Version 2.4</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>

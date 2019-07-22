@@ -4,6 +4,7 @@
 
 
 - <a href="BL2%20Better%20Loot%20Mod">BL2 Better Loot Mod</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Movement%20Speed%20Cheats">BL2 Movement Speed Cheats</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Cheaper%20Gambling">Cheaper Gambling</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
