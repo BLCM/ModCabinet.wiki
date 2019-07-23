@@ -1,0 +1,45 @@
+# Satan's Shit
+
+**Author:** <a href="TheRealVenom">TheRealVenom</a>
+
+**Last Updated:** July 23, 2019
+
+**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
+
+## Download Methods
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Shotguns/satansshit.txt">Download from Github</a></b>
+<br/>
+<em>(right click and "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center">
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Shotguns">View on Github</a></b>
+<br/>
+<em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
+</td>
+</tr>
+</table>
+
+## Description (from inside mod)
+
+    Name of Gun: Satan's Shit
+    Replaced Gun: Teeth of Terramorphous
+    Gun Effect: x6 splatgun pellets, 100% incendiary chance, medium impact & DoT damage
+    Rarity: Legendary
+    Loot Source: Captain Flynt
+    
+    by TheRealVenom
+    Idea by Gigzymandias
+
+
+## Other URLs
+
+- https://imgur.com/S694jyH

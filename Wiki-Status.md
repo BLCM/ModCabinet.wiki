@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **July 22, 2019 11:30 PM +0000 (UTC)**
+this site was: **July 23, 2019 02:00 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -20,30 +20,3 @@ in the `#bl-modding` channel.
 - ERROR: Invalid modfile `DashikusRepeater.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `FastTravel-Bank-Stash-QuickChangeFromAnywhere.blcm` specified in `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Annunaki.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for BL1Firehawk.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for BananaCannon.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Omohundro.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for OpticSurgery.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Poindexter.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Psychodelia.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Slaggie.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- WARNING: Invalid category "gear-pistols" in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: No categories found for Welrod.txt in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`
-- ERROR: Did not find previous modfile but got URL, in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Pistols/cabinet.info`

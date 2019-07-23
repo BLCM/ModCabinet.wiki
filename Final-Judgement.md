@@ -2,7 +2,7 @@
 
 **Author:** <a href="TheRealVenom">TheRealVenom</a>
 
-**Last Updated:** July 21, 2019
+**Last Updated:** July 23, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
@@ -41,4 +41,4 @@
 
 ## Other URLs
 
-- https://imgur.com/W7V8Hjj
+- https://imgur.com/NPbRlFh

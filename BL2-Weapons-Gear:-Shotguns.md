@@ -98,6 +98,7 @@
 - <a href="Reaper%27sShotguns">Reaper&#x27;sShotguns</a>, by <a href="Blockier">Blockier</a>
 - <a href="rocketjump">rocketjump</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Sandstorm">Sandstorm</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Signature%20-%20BL2">Signature - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Slowhand">Slowhand</a>, by <a href="Aaron0000">Aaron0000</a>

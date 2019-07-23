@@ -14,8 +14,11 @@
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="CrisisManagement">CrisisManagement</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Crusher">Crusher</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="D-BFG%2015k">D-BFG 15k</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
+- <a href="Dripper">Dripper</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Ersatz">Ersatz</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Homing%20Missile%20Pod%20Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="IncredibleHulk%20v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>

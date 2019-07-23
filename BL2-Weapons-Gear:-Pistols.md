@@ -9,9 +9,11 @@
 - <a href="Adrenaline%20Rush">Adrenaline Rush</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Anaconda%20by%20Aaron0000">Anaconda</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Anaconda%20by%20Kazy">Anaconda</a>, by <a href="Kazy">Kazy</a>
+- <a href="Annunaki">Annunaki</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Another%20Spiker%20Mod%20V1.0c%20by%20Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Aries%20-%20BL2">Aries - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aurel">Aurel</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Banana%20Cannon">Banana Cannon</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Better%20E-Tech%20Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Bombardment">Bombardment</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="brokeninfinityV3">brokeninfinityV3</a>, by <a href="Greem">Greem</a>
@@ -32,7 +34,8 @@
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
 - <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Firehawk">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Firehawk%20by%20Aaron0000">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="G18">G18</a>, by <a href="silverxpenguin">silverxpenguin</a>
@@ -68,6 +71,8 @@
 - <a href="Mustang%20%26%20Sally%20V2">Mustang &amp; Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Mystery">Mystery</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nemesis%20by%20Aaron0000">Nemesis</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Omohundro">Omohundro</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Optic%20Surgery">Optic Surgery</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
 - <a href="PDW%5BDevastator%20Replacement%5D">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
@@ -77,11 +82,13 @@
 - <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="PocketKnife">PocketKnife</a>, by <a href="Dave">Dave</a>
 - <a href="PocketVacuum">PocketVacuum</a>, by <a href="Dave">Dave</a>
+- <a href="Poindexter">Poindexter</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Poison">Poison</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Powerhouse">Powerhouse</a>, by <a href="Juso">Juso</a>
 - <a href="Predator">Predator</a>, by <a href="Kazy">Kazy</a>
 - <a href="Probe">Probe</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Protagonist%20-%20Very%20Rare%20Hyperion%20Pistol">Protagonist - Very Rare Hyperion Pistol</a>, by <a href="Kazy">Kazy</a>
+- <a href="Psychodelia">Psychodelia</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Reaper%20-%20BL2">Reaper - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Reaper%28WIP%29">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -93,6 +100,8 @@
 - <a href="SaltLake">SaltLake</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Scorcher">Scorcher</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Shooty%20Explodey">Shooty Explodey</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="Slaggie">Slaggie</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Sledge%27s%20Masher">Sledge&#x27;s Masher</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Smasher">Smasher</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="SpaceCowboy">SpaceCowboy</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Stinger%20Four-Walls%20Rebouncing%20v1.0.0">Stinger Four-Walls Rebouncing v1.0.0</a>, by <a href="Astor">Astor</a>
@@ -121,6 +130,7 @@
 - <a href="Vladimir%20Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Wasp%20by%20Zatara">Wasp</a>, by <a href="Zatara">Zatara</a>
 - <a href="Wasp%20by%20Juso">Wasp</a>, by <a href="Juso">Juso</a>
+- <a href="Welrod">Welrod</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Why%3F">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="windstar">windstar</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="WingBoy">WingBoy</a>, by <a href="AxxroyTovu">AxxroyTovu</a>

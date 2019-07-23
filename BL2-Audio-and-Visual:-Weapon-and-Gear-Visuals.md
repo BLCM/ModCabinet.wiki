@@ -152,6 +152,7 @@
 - <a href="Twister%20Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Veruc%20Alternative">Veruc Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Wanderlust%20Storm%20Reskin%20by%20SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>

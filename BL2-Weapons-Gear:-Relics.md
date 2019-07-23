@@ -27,3 +27,4 @@
 - <a href="The%20Replenisher">The Replenisher</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="TheTaestingRelic">TheTaestingRelic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="VaultHunter">VaultHunter</a>, by <a href="Shadowevil">Shadowevil</a>
+- <a href="White%20Tiger">White Tiger</a>, by <a href="TheRealVenom">TheRealVenom</a>
