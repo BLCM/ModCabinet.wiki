@@ -39,6 +39,5 @@
 - <a href="EraserV2">EraserV2</a>
 - <a href="HyperCv6">HyperCv6</a>
 - <a href="PersesV5">PersesV5</a>
-- <a href="Red_StarV1">Red_StarV1</a>
 - <a href="TedioreCarnageV3">TedioreCarnageV3</a>
 

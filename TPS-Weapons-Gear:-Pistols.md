@@ -21,7 +21,6 @@
 - <a href="MontyV2">MontyV2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="PepperboxesPS">PepperboxesPS</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Reaper%20-%20TPS">Reaper - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Red_StarV1">Red_StarV1</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Revolvers%20%28from%20Revolvers.txt%29%20-%20TPS">Revolvers (from Revolvers.txt) - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rubi">Rubi</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Synergizer%20-%20TPS">Synergizer - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
