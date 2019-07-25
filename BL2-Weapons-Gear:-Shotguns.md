@@ -105,6 +105,7 @@
 - <a href="Slug%20Shotguns%20-%20BL2">Slug Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slugger">Slugger</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sneezy%20Peezy">Sneezy Peezy</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Spazz">Spazz</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20BL2">Speed-Boosting Shotgun Accessory - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Splitters">Splitters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Strax">Strax</a>, by <a href="Zma">Zma</a>

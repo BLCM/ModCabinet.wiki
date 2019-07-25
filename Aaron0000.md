@@ -131,6 +131,7 @@
 - <a href="Slug%20Shotguns%20-%20BL2">Slug Shotguns - BL2</a>
 - <a href="Smaller%2C%20Lighter%2C%20Faster%20No%20Magazine%20Penalty">Smaller, Lighter, Faster No Magazine Penalty</a>
 - <a href="Smasher">Smasher</a>
+- <a href="Spazz">Spazz</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20BL2">Speed-Boosting Shotgun Accessory - BL2</a>
 - <a href="Spintastic%20-%20BL2">Spintastic - BL2</a>
 - <a href="Splitters">Splitters</a>
