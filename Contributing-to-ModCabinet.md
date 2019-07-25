@@ -15,7 +15,7 @@ in your mod to the Github.  Here's how!
 ## Adding Your Mod to ModCabinet
 
 In order to have your mods listed in the ModCabinet, they have to be uploaded
-to [the main BLCMods Github repostiory](https://github.com/BLCM/BLCMods).  There
+to [the main BLCMods Github repository](https://github.com/BLCM/BLCMods).  There
 are instructions for doing so [at the BLCMods Wiki](https://github.com/BLCM/BLCMods/wiki/Contribution).
 
 Once you know how to do that, getting your mod in this wiki is easy: you just
