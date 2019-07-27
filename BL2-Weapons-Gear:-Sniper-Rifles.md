@@ -76,7 +76,6 @@
 - <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION%20by%20Reclaimer%20Shawn">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
-- <a href="Revolution%20by%20Sp4rkSt0rm%20-%20BL2">Revolution - BL2</a>, by <a href="Sp4rkSt0rm">Sp4rkSt0rm</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Silent%20Morningstar%20Mod%201.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>

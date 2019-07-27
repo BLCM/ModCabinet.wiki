@@ -84,7 +84,7 @@
 - <a href="Private%5BVeruc%20Replacement%5D">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Quicksilver%20v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Rapier%20With%20Life%20Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
-- <a href="Revolution%20by%20Aaron0000%20-%20BL2">Revolution - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Revolution%20-%20BL2">Revolution - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Roku">Roku</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Sabre%20Rifle">Sabre Rifle</a>, by <a href="Kazy">Kazy</a>
 - <a href="Sasha%20-%20BL2">Sasha - BL2</a>, by <a href="Aaron0000">Aaron0000</a>

@@ -8,9 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Revolution%20by%20Aaron0000%20-%20BL2">Revolution - BL2</a>, by Aaron0000
-
-- <a href="Revolution%20by%20Sp4rkSt0rm%20-%20BL2">Revolution - BL2</a>, by Sp4rkSt0rm
+- <a href="Revolution%20-%20BL2">Revolution - BL2</a>, by Aaron0000
 
 
 ## Download Methods

@@ -117,7 +117,7 @@
 - <a href="RarityMatchingItemGlowsV3">RarityMatchingItemGlowsV3</a>
 - <a href="Reaper%20-%20BL2">Reaper - BL2</a>
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>
-- <a href="Revolution%20by%20Aaron0000%20-%20BL2">Revolution - BL2</a>
+- <a href="Revolution%20-%20BL2">Revolution - BL2</a>
 - <a href="Revolvers%20%28Jakobs%20Barrel%20Version%29">Revolvers (Jakobs Barrel Version)</a>
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>
 - <a href="S%26S%20Forever%20-%20BL2">S&amp;S Forever - BL2</a>
