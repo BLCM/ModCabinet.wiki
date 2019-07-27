@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 15, 2019
+**Last Updated:** July 27, 2019
 
 **In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -74,7 +74,7 @@ do not use this with BL2 Reborn.
 
 ## Description (from inside mod)
 
-    BL2 Better Loot Mod v1.3.4
+    BL2 Better Loot Mod v1.3.5
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -92,7 +92,11 @@ do not use this with BL2 Reborn.
 
 ## Changelog
 
-**v1.3.4**, July 15, 2019:
+**v1.3.5**, July 27, 2019:
+* Fixed the Fire Drill so that it doesn't disappear from your inventory
+between runs.
+
+**v1.3.4**, July 15, 2019 (commit `6f762b444cb42093dc79659939f278b24de0a943`):
 * Buffed Chubby/Tubby drops a bit more, will have a guaranteed drop from the
 "epic chest" pool.
 * Moved Gemstone weapons from the E-Tech pools to the Purple pools
