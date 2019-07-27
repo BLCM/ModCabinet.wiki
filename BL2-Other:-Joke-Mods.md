@@ -13,6 +13,7 @@
 - <a href="Chubbies%20rename">Chubbies rename</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="derptrap">derptrap</a>, by <a href="Ethel">Ethel</a>
 - <a href="GiantLands">GiantLands</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Happy%20Horizontal%20People%20Transporter">Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Jagermeister">Jagermeister</a>, by <a href="dagossj999">dagossj999</a>
 - <a href="King%20Bonerfart">King Bonerfart</a>, by <a href="Ethel">Ethel</a>

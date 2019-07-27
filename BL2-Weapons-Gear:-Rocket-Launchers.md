@@ -20,6 +20,7 @@
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Ersatz">Ersatz</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Happy%20Horizontal%20People%20Transporter">Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Homing%20Missile%20Pod%20Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="IncredibleHulk%20v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="KaBAM%21%5BAhab%20Replacement%5D">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>

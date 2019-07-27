@@ -22,6 +22,7 @@
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>
 - <a href="Guaranteed%20Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>
 - <a href="Guaranteed%20Varkid%20Evolution">Guaranteed Varkid Evolution</a>
+- <a href="Happy%20Horizontal%20People%20Transporter">Happy Horizontal People Transporter</a>
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
