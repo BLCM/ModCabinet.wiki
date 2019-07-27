@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 15, 2019
+**Last Updated:** July 27, 2019
 
 **In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -59,7 +59,7 @@ respective loot pools and allows for more configuration.
 
 ## Description (from inside mod)
 
-    BL2 Expanded Legendary Pools v1.1.0
+    BL2 Expanded Legendary Pools v1.1.1
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -71,6 +71,10 @@ respective loot pools and allows for more configuration.
 
 
 ## Changelog
+
+**v1.1.1**, July 27, 2019:
+* Fixed the Fire Drill so that it doesn't disappear from your inventory
+between runs, if you've chosen to include the Fire Drill in your drops.
 
 **v1.1.0**, July 15, 2019:
 * Moved Gemstone weapons from the E-Tech pools to the Purple pools
