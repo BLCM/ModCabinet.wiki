@@ -58,6 +58,7 @@
 - <a href="Friendly%20Fire">Friendly Fire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="FyreFeind">FyreFeind</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="GhaltV2">GhaltV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Glass%20Cannon">Glass Cannon</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="God%20of%20Thunder%20v4">God of Thunder v4</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Grenade%20Launcher%20%26%20Kerblaster">Grenade Launcher &amp; Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="GrenadeLuncher">GrenadeLuncher</a>, by <a href="ozay3444">ozay3444</a>

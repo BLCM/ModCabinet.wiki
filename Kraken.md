@@ -39,6 +39,8 @@
     by TheRealVenom & osetor74
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/UA4MVed
+
+[![screenshot](https://i.imgur.com/UA4MVed.jpg)](https://i.imgur.com/UA4MVed.jpg)
+

@@ -29,6 +29,7 @@
 - <a href="DBSR-50">DBSR-50</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Decepti0n">Decepti0n</a>, by <a href="Kazy">Kazy</a>
 - <a href="DiseaseDarts">DiseaseDarts</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Divider">Divider</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Executioner%20by%20Kazy">Executioner</a>, by <a href="Kazy">Kazy</a>
@@ -53,6 +54,7 @@
 - <a href="Marquis">Marquis</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
 - <a href="MLG%20NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="New%20Gun%20%28from%20pimputchfist.txt%29">New Gun (from pimputchfist.txt)</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
@@ -79,6 +81,7 @@
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Silent%20Morningstar%20Mod%201.3">Silent Morningstar Mod 1.3</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Skullmasher">Skullmasher</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sniper%20Acc%202%20Gamble">Sniper Acc 2 Gamble</a>, by <a href="Ethel">Ethel</a>
 - <a href="SublightMK2">SublightMK2</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>
@@ -102,7 +105,8 @@
 - <a href="VectisPrime">VectisPrime</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Veldt">Veldt</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
 - <a href="Velocity">Velocity</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Viper">Viper</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
+- <a href="Viper%20by%20Malafolf%20Mom">Viper</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
+- <a href="Viper%20by%20TheRealVenom">Viper</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Vladof_Revenant">Vladof_Revenant</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Voden%27s%20Shotbow">Voden&#x27;s Shotbow</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Volcano%20by%20Greem">Volcano</a>, by <a href="Greem">Greem</a>

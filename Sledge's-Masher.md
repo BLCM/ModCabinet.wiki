@@ -39,6 +39,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/20oCave
+
+[![screenshot](https://i.imgur.com/20oCave.jpg)](https://i.imgur.com/20oCave.jpg)
+

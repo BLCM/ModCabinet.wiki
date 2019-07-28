@@ -13,6 +13,6 @@
 - <a href="Lubricated%20Spinigun%20Barrels%20-%20TPS">Lubricated Spinigun Barrels - TPS</a>, by <a href="Coleby">Coleby</a>
 - <a href="MarksmanRifle">MarksmanRifle</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Revolution%20-%20TPS">Revolution - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="RYNO">RYNO</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="RYNO%20-%20TPS">RYNO - TPS</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Sasha%20-%20TPS">Sasha - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Sparrow%20-%20TPS">Sparrow - TPS</a>, by <a href="Rhysand">Rhysand</a>

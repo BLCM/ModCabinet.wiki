@@ -29,7 +29,7 @@
 - <a href="Meltdown">Meltdown</a>
 - <a href="MontyV2">MontyV2</a>
 - <a href="RocketJumper">RocketJumper</a>
-- <a href="RYNO">RYNO</a>
+- <a href="RYNO%20-%20TPS">RYNO - TPS</a>
 - <a href="SingularitySupernova">SingularitySupernova</a>
 - <a href="Sledgehammer%20-%20TPS">Sledgehammer - TPS</a>
 - <a href="SunshineSupernova">SunshineSupernova</a>

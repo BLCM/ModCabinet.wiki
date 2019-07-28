@@ -6,6 +6,7 @@
 - <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="420%20BLAZE%21%21%21%21%21%21">420 BLAZE!!!!!!</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="%5BWEAPON%5DMaliwan%20Tsunami">[WEAPON]Maliwan Tsunami</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
+- <a href="Abundant%20Generation">Abundant Generation</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Always%20Elemental%20Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>

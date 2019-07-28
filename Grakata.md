@@ -39,6 +39,8 @@
     by osetor74 (uploaded for Hoarderlands 2)
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/SMe3MQI
+
+[![screenshot](https://i.imgur.com/SMe3MQI.jpg)](https://i.imgur.com/SMe3MQI.jpg)
+

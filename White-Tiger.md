@@ -37,6 +37,8 @@
     Rarity: Legendary
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/4yRhepk
+
+[![screenshot](https://i.imgur.com/4yRhepk.jpg)](https://i.imgur.com/4yRhepk.jpg)
+

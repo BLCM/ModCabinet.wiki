@@ -39,6 +39,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/vB3NO3S
+
+[![screenshot](https://i.imgur.com/vB3NO3S.jpg)](https://i.imgur.com/vB3NO3S.jpg)
+

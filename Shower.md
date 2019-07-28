@@ -39,6 +39,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/ml7GFit
+
+[![screenshot](https://i.imgur.com/ml7GFit.jpg)](https://i.imgur.com/ml7GFit.jpg)
+

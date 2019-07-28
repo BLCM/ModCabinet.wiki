@@ -2,7 +2,7 @@
 
 **Author:** <a href="TheRealVenom">TheRealVenom</a>
 
-**Last Updated:** July 23, 2019
+**Last Updated:** July 28, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
@@ -31,7 +31,7 @@
 ## Description (from inside mod)
 
     Name of Gun: Dripper
-    Replaced Gun: Badaboom
+    Replaced Gun: Creamer
     Gun Effect: High damage, fast rocket PRAZMA CANNON
     Rarity: Pearlescent
     Loot Source: Pearl loot sources (loot midgets, tubbies, OMGWTH)
@@ -40,6 +40,8 @@
     Concept by Rien
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/oEcxA4F
+
+[![screenshot](https://i.imgur.com/oEcxA4F.jpg)](https://i.imgur.com/oEcxA4F.jpg)
+

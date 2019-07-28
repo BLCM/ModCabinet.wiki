@@ -48,6 +48,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/V4DT6ze
+
+[![screenshot](https://i.imgur.com/V4DT6ze.jpg)](https://i.imgur.com/V4DT6ze.jpg)
+

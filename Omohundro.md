@@ -39,6 +39,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/czlIP60
+
+[![screenshot](https://i.imgur.com/czlIP60.jpg)](https://i.imgur.com/czlIP60.jpg)
+

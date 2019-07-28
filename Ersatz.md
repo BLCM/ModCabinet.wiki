@@ -40,6 +40,8 @@
     Concept by osetor74
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/fzGTzli
+
+[![screenshot](https://i.imgur.com/fzGTzli.jpg)](https://i.imgur.com/fzGTzli.jpg)
+

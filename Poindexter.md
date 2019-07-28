@@ -39,6 +39,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/np43LpS
+
+[![screenshot](https://i.imgur.com/np43LpS.jpg)](https://i.imgur.com/np43LpS.jpg)
+

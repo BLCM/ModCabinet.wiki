@@ -46,6 +46,8 @@
     by TheRealVenom
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/q4ge7oz
+
+[![screenshot](https://i.imgur.com/q4ge7oz.jpg)](https://i.imgur.com/q4ge7oz.jpg)
+

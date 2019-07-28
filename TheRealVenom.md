@@ -7,6 +7,7 @@
 [(Go directly to TheRealVenom's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/TheRealVenom)
 
 
+- <a href="Abundant%20Generation">Abundant Generation</a>
 - <a href="Acid%20Rain">Acid Rain</a>
 - <a href="Air%20Strike">Air Strike</a>
 - <a href="AK-12">AK-12</a>
@@ -17,37 +18,54 @@
 - <a href="Butcher">Butcher</a>
 - <a href="Crusher">Crusher</a>
 - <a href="Crux%20-%20Replaces%20Dog">Crux - Replaces Dog</a>
+- <a href="Divider">Divider</a>
 - <a href="Dominator">Dominator</a>
 - <a href="Dripper">Dripper</a>
 - <a href="Ersatz">Ersatz</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>
+- <a href="Fangs%20of%20Terra">Fangs of Terra</a>
 - <a href="Final%20Judgement">Final Judgement</a>
 - <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>
+- <a href="Glass%20Cannon">Glass Cannon</a>
 - <a href="Grakata">Grakata</a>
 - <a href="HAL%209001">HAL 9001</a>
 - <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>
 - <a href="Hot%20Potato">Hot Potato</a>
+- <a href="Inferno">Inferno</a>
+- <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>
 - <a href="Kraken">Kraken</a>
+- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20loganpink.txt%29">Logan&#x27;s Gun - Scarface (from loganpink.txt)</a>
+- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20logansgun.txt%29">Logan&#x27;s Gun - Scarface (from logansgun.txt)</a>
 - <a href="Minefield">Minefield</a>
 - <a href="New%20Gemstones">New Gemstones</a>
+- <a href="New%20Gun%20%28from%20pimputchfist.txt%29">New Gun (from pimputchfist.txt)</a>
+- <a href="New%20Gun%20%28from%20serpens.txt%29">New Gun (from serpens.txt)</a>
 - <a href="Omohundro">Omohundro</a>
 - <a href="Oompa%20Loompa">Oompa Loompa</a>
 - <a href="Optic%20Surgery">Optic Surgery</a>
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>
 - <a href="Poindexter">Poindexter</a>
 - <a href="Psychodelia">Psychodelia</a>
+- <a href="RYNO%20-%20BL2">RYNO - BL2</a>
+- <a href="RYNO%20V">RYNO V</a>
 - <a href="Sandstorm">Sandstorm</a>
 - <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>
 - <a href="Shower">Shower</a>
+- <a href="Skullmasher">Skullmasher</a>
 - <a href="Slaggie">Slaggie</a>
 - <a href="Sledge%27s%20Masher">Sledge&#x27;s Masher</a>
 - <a href="Slugger">Slugger</a>
+- <a href="Squirt%20Gun">Squirt Gun</a>
+- <a href="SWORDSPLOSION%21%21%21">SWORDSPLOSION!!!</a>
 - <a href="Sydney%20Sleeper">Sydney Sleeper</a>
+- <a href="Thunder">Thunder</a>
 - <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>
 - <a href="Vendetta">Vendetta</a>
+- <a href="Viper%20by%20TheRealVenom">Viper</a>
 - <a href="Volcano%20by%20TheRealVenom">Volcano</a>
 - <a href="Welrod">Welrod</a>
 - <a href="WH1T3%20D34TH">WH1T3 D34TH</a>
 - <a href="White%20Tiger">White Tiger</a>
 - <a href="Winchester">Winchester</a>
+- <a href="Wormhole%20of%20Terra">Wormhole of Terra</a>
 

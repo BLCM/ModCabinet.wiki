@@ -46,13 +46,37 @@
     Inspired by Aaron0000
 
 
-## Other URLs
+## Screenshots
 
-- <a href="https://imgur.com/TMrc8Su">Magma</a>
-- <a href="https://imgur.com/1wvpvLg">Venom</a>
-- <a href="https://imgur.com/59XWpqs">Blood Ruby</a>
-- <a href="https://imgur.com/JzPdxMe">Silver</a>
-- <a href="https://imgur.com/2x137XN">Sapphire</a>
-- <a href="https://imgur.com/NEvJLQn">Gallium</a>
-- <a href="https://imgur.com/yUopmpz">Blue Granite</a>
-- <a href="https://imgur.com/hxJZbsR">Topaz</a>
+
+Magma:
+[![Magma](https://i.imgur.com/TMrc8Su.jpg)](https://i.imgur.com/TMrc8Su.jpg)
+
+
+Venom:
+[![Venom](https://i.imgur.com/1wvpvLg.jpg)](https://i.imgur.com/1wvpvLg.jpg)
+
+
+Blood Ruby:
+[![Blood Ruby](https://i.imgur.com/59XWpqs.jpg)](https://i.imgur.com/59XWpqs.jpg)
+
+
+Silver:
+[![Silver](https://i.imgur.com/JzPdxMe.jpg)](https://i.imgur.com/JzPdxMe.jpg)
+
+
+Sapphire:
+[![Sapphire](https://i.imgur.com/2x137XN.jpg)](https://i.imgur.com/2x137XN.jpg)
+
+
+Gallium:
+[![Gallium](https://i.imgur.com/NEvJLQn.jpg)](https://i.imgur.com/NEvJLQn.jpg)
+
+
+Blue Granite:
+[![Blue Granite](https://i.imgur.com/yUopmpz.jpg)](https://i.imgur.com/yUopmpz.jpg)
+
+
+Topaz:
+[![Topaz](https://i.imgur.com/hxJZbsR.jpg)](https://i.imgur.com/hxJZbsR.jpg)
+

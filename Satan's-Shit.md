@@ -40,6 +40,8 @@
     Idea by Gigzymandias
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/S694jyH
+
+[![screenshot](https://i.imgur.com/S694jyH.jpg)](https://i.imgur.com/S694jyH.jpg)
+

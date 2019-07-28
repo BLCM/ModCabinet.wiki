@@ -40,6 +40,8 @@
     By osetor74
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/TCAGmYu
+
+[![screenshot](https://i.imgur.com/TCAGmYu.jpg)](https://i.imgur.com/TCAGmYu.jpg)
+

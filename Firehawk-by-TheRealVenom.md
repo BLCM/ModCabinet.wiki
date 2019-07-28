@@ -44,6 +44,8 @@
     by osetor74 (uploaded for Hoarderlands 2)
 
 
-## Other URLs
+## Screenshots
 
-- https://imgur.com/TKmSsWr
+
+[![screenshot](https://i.imgur.com/TKmSsWr.jpg)](https://i.imgur.com/TKmSsWr.jpg)
+

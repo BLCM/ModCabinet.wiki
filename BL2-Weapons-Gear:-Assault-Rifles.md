@@ -40,6 +40,7 @@
 - <a href="Draco%20-%20BL2">Draco - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E.S.S.H.A.B.S.M">E.S.S.H.A.B.S.M</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="EvilSmasher2">EvilSmasher2</a>, by <a href="johnrr6">johnrr6</a>
+- <a href="Fangs%20of%20Terra">Fangs of Terra</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Final%20Judgement">Final Judgement</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Firecracker">Firecracker</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="flamethrower%20by%20ozay3444">flamethrower</a>, by <a href="ozay3444">ozay3444</a>
@@ -73,6 +74,7 @@
 - <a href="Medical%20Mystery%20Blaster%20Fix">Medical Mystery Blaster Fix</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Memoriam">Memoriam</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="MontanaV2">MontanaV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="New%20Gun%20%28from%20serpens.txt%29">New Gun (from serpens.txt)</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Nightblood">Nightblood</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Not-Even-A-Quarter-Assed%20AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>, by <a href="Kazy">Kazy</a>
 - <a href="Ol%27%20Painful">Ol&#x27; Painful</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -104,6 +106,7 @@
 - <a href="TheButterflyEffect">TheButterflyEffect</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheForce">TheForce</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
+- <a href="Thunder">Thunder</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Tomcat">Tomcat</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Unstoppable%20Force">Unstoppable Force</a>, by <a href="Juso">Juso</a>
 - <a href="Vladof_Bloodletter">Vladof_Bloodletter</a>, by <a href="Battle-Bee">Battle-Bee</a>
