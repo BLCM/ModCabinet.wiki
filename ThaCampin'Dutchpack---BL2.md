@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** June 26, 2019
+**Last Updated:** July 28, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
@@ -41,7 +41,7 @@
     Some items have options available to them, such as which item it replaces, or an alternate skin and such.
     One of the items in this mod (Thermogenesis) uses a hotfix. Be sure to merge this mod with your main patch file.
     If you use Class Mods Redux or Allegiance COMs, put TheCampin'Dutchpack after those two in your mod order and turn on the fix at the bottom of this file to ensure the class mods in this pack work properly.
-    There's a fix for BLassic that currently only fixes the Class Mods to work properly with BLassic. Guns and shields will come sometime in the future.
+    There's a fix for BLassic that currently only fixes the Class Mods to work properly with BLassic. Guns and shields will come sometime in the future (hopefully).
 
 
 ## Other URLs
