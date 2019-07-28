@@ -10,6 +10,7 @@
 - <a href="BL1_Boundary_Turrets">BL1_Boundary_Turrets</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="BL2%20Container%20TimeSaver%20XL">BL2 Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Sorted%20Fast%20Travel">BL2 Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Character%20Commands">Character Commands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Colored_Fibber_Barrels%20-%20BL2">Colored_Fibber_Barrels - BL2</a>, by <a href="Natsu235">Natsu235</a>
@@ -60,7 +61,6 @@
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20BL2">Shorter Fast Travel Waiting Time v1.0.0 - BL2</a>, by <a href="Astor">Astor</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
-- <a href="Sorted%20Fast%20Travel">Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw%20Grenades%20in%20FFYL">Throw Grenades in FFYL</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

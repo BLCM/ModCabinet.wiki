@@ -1,17 +1,17 @@
-# Sorted Fast Travel
+# TPS Sorted Fast Travel
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 16, 2019
+**Last Updated:** July 28, 2019
 
-**In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
+**In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="TPS%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Sorted%20Fast%20Travel/Sorted%20Fast%20Travel.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Sorted%20Fast%20Travel/TPS%20Sorted%20Fast%20Travel.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Sorted%20Fast%20Travel">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Sorted%20Fast%20Travel">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -41,11 +41,11 @@ That's it!  Many thanks to Our Lord And Savior Gabe Newell for the
 command to sort-by-default, which is what spurred me into finally
 looking into the other part of this mod.
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Sorted%20Fast%20Travel/README.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Sorted%20Fast%20Travel/README.md)
 
 ## Description (from inside mod)
 
-    Sorted Fast Travel v1.0.0
+    TPS Sorted Fast Travel v1.0.0
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -56,5 +56,5 @@ looking into the other part of this mod.
 
 ## Changelog
 
-**v1.0.0**, July 16, 2019:
+**v1.0.0**, July 28, 2019:
 * Initial public release

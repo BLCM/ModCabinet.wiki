@@ -18,6 +18,7 @@
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>
 - <a href="BL2%20Movement%20Speed%20Cheats">BL2 Movement Speed Cheats</a>
 - <a href="BL2%20No%20Wasted%20COMs">BL2 No Wasted COMs</a>
+- <a href="BL2%20Sorted%20Fast%20Travel">BL2 Sorted Fast Travel</a>
 - <a href="Configurable%20Catch-A-Ride">Configurable Catch-A-Ride</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>
 - <a href="Guaranteed%20Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>
@@ -28,7 +29,6 @@
 - <a href="More%20Muscles">More Muscles</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>
 - <a href="No%20More%20Knocking">No More Knocking</a>
-- <a href="Sorted%20Fast%20Travel">Sorted Fast Travel</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>
 
@@ -59,4 +59,5 @@
 - <a href="TPS%20Movement%20Speed%20Cheats">TPS Movement Speed Cheats</a>
 - <a href="TPS%20No%20Wasted%20COMs">TPS No Wasted COMs</a>
 - <a href="TPS%20Skinpool%20Reassignments">TPS Skinpool Reassignments</a>
+- <a href="TPS%20Sorted%20Fast%20Travel">TPS Sorted Fast Travel</a>
 
