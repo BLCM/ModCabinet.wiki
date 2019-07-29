@@ -32,7 +32,7 @@
 
     Name of Gun: Jumpstarter
     Replaced Gun: Little Evie
-    Gun Effect: Little Evie cooldown effect, fires a lightning bolt
+    Gun Effect: Fires a lightning bolt, grants shield bonuses on kill
     Rarity: Unique
     Loot Source: Lil' Sis
     
