@@ -15,6 +15,7 @@
 - <a href="BL2%20Early%20Bloomer">BL2 Early Bloomer</a>
 - <a href="BL2%20Expanded%20Legendary%20Pools">BL2 Expanded Legendary Pools</a>
 - <a href="BL2%20Fast%20Travel%20TimeSaver%20XL">BL2 Fast Travel TimeSaver XL</a>
+- <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>
 - <a href="BL2%20Movement%20Speed%20Cheats">BL2 Movement Speed Cheats</a>
 - <a href="BL2%20No%20Wasted%20COMs">BL2 No Wasted COMs</a>
@@ -23,7 +24,6 @@
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>
 - <a href="Guaranteed%20Omnd-Omnd-Ohk">Guaranteed Omnd-Omnd-Ohk</a>
 - <a href="Guaranteed%20Varkid%20Evolution">Guaranteed Varkid Evolution</a>
-- <a href="Happy%20Horizontal%20People%20Transporter">Happy Horizontal People Transporter</a>
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
@@ -55,6 +55,7 @@
 - <a href="TPS%20Container%20TimeSaver%20XL">TPS Container TimeSaver XL</a>
 - <a href="TPS%20Early%20Bloomer">TPS Early Bloomer</a>
 - <a href="TPS%20Expanded%20Legendary%20Pools">TPS Expanded Legendary Pools</a>
+- <a href="TPS%20Happy%20Horizontal%20People%20Transporter">TPS Happy Horizontal People Transporter</a>
 - <a href="TPS%20Improved%20Hyperion%20Stabilizers">TPS Improved Hyperion Stabilizers</a>
 - <a href="TPS%20Movement%20Speed%20Cheats">TPS Movement Speed Cheats</a>
 - <a href="TPS%20No%20Wasted%20COMs">TPS No Wasted COMs</a>

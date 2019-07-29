@@ -1,17 +1,17 @@
-# Happy Horizontal People Transporter
+# TPS Happy Horizontal People Transporter
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 26, 2019
+**Last Updated:** July 29, 2019
 
-**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>, <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
+**In Categories:** <a href="TPS%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>, <a href="TPS%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
 ## Download Methods
 
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Happy%20Horizontal%20People%20Transporter/Happy%20Horizontal%20People%20Transporter.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Happy%20Horizontal%20People%20Transporter/TPS%20Happy%20Horizontal%20People%20Transporter.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Happy%20Horizontal%20People%20Transporter">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Happy%20Horizontal%20People%20Transporter">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,11 +32,11 @@
 
 This mod converts the Mongol to be the **Happy Horizontal People
 Transporter©®**, a device which enables your enemies (and friends!)
-to travel around Pandora in style, with the best vantage points on
-the planet!  Despite the name, the **Happy Horizontal People Transporter©®**
+to travel around Elpis in style, with the best vantage points on
+the moon!  Despite the name, the **Happy Horizontal People Transporter©®**
 is pleased to transport your foes vertically as well as horizontally,
-returning them eventually back to the Pandoran surface with the knowledge
-of a job well done, all thanks to the patented *Integrated Transport
+returning them eventually back to the surface with the knowledge of a
+job well done, all thanks to the patented *Integrated Transport
 Solutions™* module!
 
 Perhaps once they've seen firsthand the fragility and beauty of the
@@ -47,11 +47,11 @@ might just be crankier and want to kill you even more.
 The **Happy Horizontal People Transporter©®** does *no* damage to enemies
 directly, and does not consume ammo like ordinary rocket launchers.
 Feel free to provide *Integrated Transport Solutions™* to the denizens
-of Pandora, free of charge!
+of Elpis, free of charge!
 
 By default, the **Happy Horizontal People Transporter©®** will only
-affect your foes on Pandora, but it can be configured to provide you and
-your co-op partners with a fast and easy way to navigate the Pandoran
+affect your foes on Elpis, but it can be configured to provide you and
+your co-op partners with a fast and easy way to navigate the crater-pocked
 landcape.  Note that due to fluctuations in the local digistruct firmament,
 this configuration option will cause singularity grenades to affect you and
 your teammates as well, so be careful out there!
@@ -65,28 +65,28 @@ optionally be configured to last up to 30 seconds, or as short as 2.5.
 The **Happy Horizontal People Transporter©®** is redeemable easily with
 the following Gibbed code:
 
-`BL2(hwAAAACJ2gBCJ4M/ChEIVKIYQ2GKogDFGgoIFBwo/v+fovj/34ri)`
+BLOZ(igAAAABYaQCEq4A8BBMITEASgaQAJQKSCiQLSAiQ/v9LQTpGEgHl)
 
 It can also be found wherever a Mongol might have otherwise been found.
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Apocalyptech/Happy%20Horizontal%20People%20Transporter/README.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Happy%20Horizontal%20People%20Transporter/README.md)
 
 ## Description (from inside mod)
 
-    Happy Horizontal People Transporter v1.0.0-prerelease
+    TPS Happy Horizontal People Transporter v1.0.0
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
-    See Pandora from a whole new perspective!  Replaces the Mongol.
-    Gibbed code: BL2(hwAAAACJ2gBCJ4M/ChEIVKIYQ2GKogDFGgoIFBwo/v+fovj/34ri)
+    See Elpis from a whole new perspective!  Replaces the Mongol.
+    Gibbed code: BLOZ(igAAAABYaQCEq4A8BBMITEASgaQAJQKSCiQLSAiQ/v9LQTpGEgHl)
 
 
 ## Youtube Videos
 
-- https://www.youtube.com/watch?v=6FDZ0NKPaio
+- https://www.youtube.com/watch?v=Ggvrgc7ZKUk
 
 
 ## Changelog
 
-**v1.0.0** - July 26, 2019
+**v1.0.0** - July 29, 2019
 * Initial Release

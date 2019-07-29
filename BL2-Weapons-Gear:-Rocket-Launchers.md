@@ -9,6 +9,7 @@
 - <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
 - <a href="Berrigan">Berrigan</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL10">BL10</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
+- <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Burst-Fire%20Rockets%20-%20BL2">Burst-Fire Rockets - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
@@ -20,7 +21,6 @@
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Ersatz">Ersatz</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
-- <a href="Happy%20Horizontal%20People%20Transporter">Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Homing%20Missile%20Pod%20Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="IncredibleHulk%20v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="KaBAM%21%5BAhab%20Replacement%5D">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
