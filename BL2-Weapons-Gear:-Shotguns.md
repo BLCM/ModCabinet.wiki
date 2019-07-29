@@ -8,6 +8,7 @@
 - <a href="Adds%20Grenade%20Damage%20to%20Slow%20Hand">Adds Grenade Damage to Slow Hand</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Air%20Strike">Air Strike</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Antique%20Ballbuster">Antique Ballbuster</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Arrowstorm%20Dispenser%201.7.10">Arrowstorm Dispenser 1.7.10</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Assault%20Shotguns%20-%20BL2">Assault Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>

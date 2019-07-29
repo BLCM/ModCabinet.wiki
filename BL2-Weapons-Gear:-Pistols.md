@@ -57,6 +57,7 @@
 - <a href="Infinity2">Infinity2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Irradiator">Irradiator</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
 - <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Jumpstarter">Jumpstarter</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Jurisdiction">Jurisdiction</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Killer%20Bee">Killer Bee</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Knife">Knife</a>, by <a href="ozay3444">ozay3444</a>
