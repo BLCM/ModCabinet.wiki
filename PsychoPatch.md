@@ -2,7 +2,7 @@
 
 **Author:** <a href="PsychoPatate">PsychoPatate</a>
 
-**Last Updated:** January 29, 2019
+**Last Updated:** July 29, 2019
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20General%20A%20V%20Settings">General A/V Settings</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
@@ -36,7 +36,7 @@ Bundle of tweaks and fixes mainly for visual stuff.
 
 ## Description (from inside mod)
 
-    PsychoPatch V.1.1 (10/01/19) by PsychoPatate
+    PsychoPatch V.1.2 (28/07/19) by PsychoPatate
     
     DISCLAIMER : This mod is not meant to replace the Unofficial Community Patch.
     
@@ -53,4 +53,4 @@ Bundle of tweaks and fixes mainly for visual stuff.
 
 ## Changelog
 
-V.1.1 (10/01/19)
+V.1.2 (28/07/19)

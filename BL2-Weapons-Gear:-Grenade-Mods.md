@@ -16,7 +16,7 @@
 - <a href="MagicMissilePlus">MagicMissilePlus</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
 - <a href="Moxxi%27s%20Load%20%28Rolling%20Thunder%20Replacement%29">Moxxi&#x27;s Load (Rolling Thunder Replacement)</a>, by <a href="Freya">Freya</a>
 - <a href="Nasty%20Surprise">Nasty Surprise</a>, by <a href="silverxpenguin">silverxpenguin</a>
-- <a href="patch%20by%20PsychoPatate%20-%20BL2">patch - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="patch%20%28from%20ActualRollingThunder.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from ActualRollingThunder.txt) - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Rocky%20Pebble">Rocky Pebble</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="RubberizedRemover">RubberizedRemover</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Sleech">Sleech</a>, by <a href="WarMocK">WarMocK</a>

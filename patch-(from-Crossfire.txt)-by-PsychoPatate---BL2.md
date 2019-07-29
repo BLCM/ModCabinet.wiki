@@ -2,11 +2,15 @@
 
 **Author:** <a href="PsychoPatate">PsychoPatate</a>
 
-**Last Updated:** August 25, 2018
+**Last Updated:** July 29, 2019
 
-**In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Grenade%20Mods">Grenade Mods</a>
+**In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
 **Other mods with the same name:**
+
+- <a href="patch%20%28from%20ActualRollingThunder.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from ActualRollingThunder.txt) - BL2</a>, by PsychoPatate
+
+- <a href="patch%20%28from%20BouncingBonny.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from BouncingBonny.txt) - BL2</a>, by PsychoPatate
 
 - <a href="patch%20%28from%20DarkLeaksOuttaMe.txt%29%20by%20theNocturni%20-%20BL2">patch (from DarkLeaksOuttaMe.txt) - BL2</a>, by theNocturni
 
@@ -32,7 +36,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/PsychoPatate/Actual%20Rolling%20Thunder/ActualRollingThunder.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Grenades/Crossfire/Crossfire.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -42,7 +46,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Actual%20Rolling%20Thunder">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Grenades/Crossfire">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -51,23 +55,22 @@
 
 ## README
 
-In my opinion, there are 2 reasons why the Rolling Thunder sucks.
-The first one being the fact it's Rubberized,
-the second is that it stops bouncing when an ennemy is hit.
-Bouncing is the whole point of this grenade, so why should it stop ?
-This mod makes it bounce non-stop.
+![Image](https://i.imgur.com/gXe5mNA.jpg)
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Actual%20Rolling%20Thunder/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Grenades/Crossfire/readme.md)
 
 ## Description (from inside mod)
 
-    Actual Rolling Thunder V.1.0 (24/08/18) by PsychoPatate
-    
-    This description assumes that you already read the readme of the mod from github.
-    
-    This mod simply buffs the Rolling Thunder grenade thanks to these changes :
-    - It no longer stops and explodes when an ennemy is hit
-    - It is no longer a MIRV grenade, that means it only does 1 explosion at the end
-    - It deals a lot more damages
-    - Its blast radius is bigger
-    - It has a fixed fuse time
+    Crossfire Skin V.2.0 (28/07/19) by PsychoPatate
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/kezgXRQ.jpg)](https://i.imgur.com/kezgXRQ.jpg)
+
+
+
+## Changelog
+
+V.2.0 (28/07/19)

@@ -7,7 +7,6 @@
 - <a href="Aequitas">Aequitas</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="AestheticStocks">AestheticStocks</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Ahab">Ahab</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="AhabGee">AhabGee</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="AmericanPatriot">AmericanPatriot</a>, by <a href="Akathris">Akathris</a>
 - <a href="Antagonist">Antagonist</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Avenger">Avenger</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -23,7 +22,6 @@
 - <a href="Blockade%20-%20BL2">Blockade - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="BouncingBonny">BouncingBonny</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Carnage%20Tunguska%20Reskin%20by%20SentySent">Carnage Tunguska Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="ChainLightning">ChainLightning</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -39,7 +37,6 @@
 - <a href="Correct%20E-Tech%20Launcher%20Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="Court%20of%20Dreams">Court of Dreams</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Crossfire">Crossfire</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Dahl%20Skins%20V3">Dahl Skins V3</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="DAVE%27S%20SKIN%20PACK%20i01">DAVE&#x27;S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
 - <a href="DeBanditized%20Bitch%20Reskin%20by%20SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
@@ -104,6 +101,8 @@
 - <a href="Order">Order</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Orphan%20Blinger">Orphan Blinger</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pandemic">Pandemic</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="patch%20%28from%20Crossfire.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from Crossfire.txt) - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="patch%20%28from%20BouncingBonny.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from BouncingBonny.txt) - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Patriot">Patriot</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Patriotic%20Patriot">Patriotic Patriot</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="PimpedPimp">PimpedPimp</a>, by <a href="WarMocK">WarMocK</a>

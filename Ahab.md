@@ -30,7 +30,7 @@
 
 ## README
 
-I also did a version that gives this skin to Master Gee's weapon (the ERROR MESSAGE)
+![Image](https://i.imgur.com/cYscIfy.jpg)
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Ahab/readme.md)
 

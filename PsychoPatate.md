@@ -10,14 +10,12 @@
 - <a href="1340Shield">1340Shield</a>
 - <a href="Aequitas">Aequitas</a>
 - <a href="Ahab">Ahab</a>
-- <a href="AhabGee">AhabGee</a>
 - <a href="Antagonist">Antagonist</a>
 - <a href="Avenger">Avenger</a>
 - <a href="Bearcat">Bearcat</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>
 - <a href="Blockade%20-%20BL2">Blockade - BL2</a>
 - <a href="BonusPackage">BonusPackage</a>
-- <a href="BouncingBonny">BouncingBonny</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>
 - <a href="ChainLightning">ChainLightning</a>
 - <a href="Chopper">Chopper</a>
@@ -27,7 +25,6 @@
 - <a href="ColorfulButcher">ColorfulButcher</a>
 - <a href="ColorfulInterfacer">ColorfulInterfacer</a>
 - <a href="CrackedSash">CrackedSash</a>
-- <a href="Crossfire">Crossfire</a>
 - <a href="Devastator">Devastator</a>
 - <a href="Evolution%20-%20BL2">Evolution - BL2</a>
 - <a href="Fastball%20-%20BL2">Fastball - BL2</a>
@@ -56,7 +53,9 @@
 - <a href="ONegative">ONegative</a>
 - <a href="Order">Order</a>
 - <a href="Pandemic">Pandemic</a>
-- <a href="patch%20by%20PsychoPatate%20-%20BL2">patch - BL2</a>
+- <a href="patch%20%28from%20ActualRollingThunder.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from ActualRollingThunder.txt) - BL2</a>
+- <a href="patch%20%28from%20BouncingBonny.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from BouncingBonny.txt) - BL2</a>
+- <a href="patch%20%28from%20Crossfire.txt%29%20by%20PsychoPatate%20-%20BL2">patch (from Crossfire.txt) - BL2</a>
 - <a href="Patriot">Patriot</a>
 - <a href="PotOGold">PotOGold</a>
 - <a href="Proper%20Weapon%20Bodies">Proper Weapon Bodies</a>

@@ -2,7 +2,7 @@
 
 **Author:** <a href="PsychoPatate">PsychoPatate</a>
 
-**Last Updated:** January 19, 2019
+**Last Updated:** July 29, 2019
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
@@ -37,7 +37,7 @@ Here is the list of what is included with images : **[Full Album Link](https://i
 
 ## Description (from inside mod)
 
-    Grenades Skin Pack V.1.0 (19/01/19) by PsychoPatate
+    Grenades Skin Pack V.1.1 (28/07/19) by PsychoPatate
     https://imgur.com/a/KK4oHWR
 
 
@@ -57,3 +57,8 @@ Here is the list of what is included with images : **[Full Album Link](https://i
 ## Other URLs
 
 - https://imgur.com/a/KK4oHWR
+
+
+## Changelog
+
+V.1.1 (28/07/19)
