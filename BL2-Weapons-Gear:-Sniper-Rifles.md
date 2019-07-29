@@ -54,7 +54,6 @@
 - <a href="Marquis">Marquis</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
 - <a href="MLG%20NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
-- <a href="New%20Gun%20%28from%20pimputchfist.txt%29">New Gun (from pimputchfist.txt)</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
@@ -66,6 +65,7 @@
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>
 - <a href="PGM_Ultima_Ratio_Hecate_II">PGM_Ultima_Ratio_Hecate_II</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Pimpernel%20Customization%20Mod%202.1">Pimpernel Customization Mod 2.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
+- <a href="Pimputcher%20Fist">Pimputcher Fist</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Plunkett">Plunkett</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pompeius">Pompeius</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Post%20Scriptum">Post Scriptum</a>, by <a href="soze">soze</a>

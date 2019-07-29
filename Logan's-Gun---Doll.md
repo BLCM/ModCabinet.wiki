@@ -1,15 +1,10 @@
-# Logan's Gun - Scarface
+# Logan's Gun - Doll
 
 **Author:** <a href="TheRealVenom">TheRealVenom</a>
 
-**Last Updated:** July 28, 2019
+**Last Updated:** July 29, 2019
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
-
-**Other mods with the same name:**
-
-- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20logansgun.txt%29">Logan&#x27;s Gun - Scarface (from logansgun.txt)</a>, by TheRealVenom
-
 
 ## Download Methods
 

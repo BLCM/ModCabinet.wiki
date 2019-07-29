@@ -36,6 +36,7 @@
 - <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Firestarter">Firestarter</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="G18">G18</a>, by <a href="silverxpenguin">silverxpenguin</a>

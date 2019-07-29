@@ -6,11 +6,6 @@
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
-**Other mods with the same name:**
-
-- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20loganpink.txt%29">Logan&#x27;s Gun - Scarface (from loganpink.txt)</a>, by TheRealVenom
-
-
 ## Download Methods
 
 <table>

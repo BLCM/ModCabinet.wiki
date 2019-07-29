@@ -50,5 +50,6 @@
 - <a href="The%20Party%20Pooper">The Party Pooper</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheBoogyBlastAndTheZaeden%20Blaster">TheBoogyBlastAndTheZaeden Blaster</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheSpaceWeapon">TheSpaceWeapon</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="Thunderclap">Thunderclap</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Vladof_Warmonger">Vladof_Warmonger</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Wardcliff%20Coil">Wardcliff Coil</a>, by <a href="Alex">Alex</a>

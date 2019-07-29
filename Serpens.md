@@ -1,15 +1,10 @@
-# New Gun
+# Serpens
 
 **Author:** <a href="TheRealVenom">TheRealVenom</a>
 
-**Last Updated:** July 28, 2019
+**Last Updated:** July 29, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
-
-**Other mods with the same name:**
-
-- <a href="New%20Gun%20%28from%20pimputchfist.txt%29">New Gun (from pimputchfist.txt)</a>, by TheRealVenom
-
 
 ## Download Methods
 

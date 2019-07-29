@@ -77,8 +77,8 @@
 - <a href="Legendary%20Shield%20Skins">Legendary Shield Skins</a>, by <a href="Kazy">Kazy</a>
 - <a href="LightningBolt">LightningBolt</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Little%20Evie%20Alternative">Little Evie Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20logansgun.txt%29">Logan&#x27;s Gun - Scarface (from logansgun.txt)</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Logan%27s%20Gun%20-%20Scarface%20%28from%20loganpink.txt%29">Logan&#x27;s Gun - Scarface (from loganpink.txt)</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Logan%27s%20Gun%20-%20Doll">Logan&#x27;s Gun - Doll</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="LoveThumper">LoveThumper</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MagicMissilex2">MagicMissilex2</a>, by <a href="PsychoPatate">PsychoPatate</a>

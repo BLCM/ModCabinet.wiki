@@ -1,15 +1,10 @@
-# New Gun
+# Pimputcher Fist
 
 **Author:** <a href="TheRealVenom">TheRealVenom</a>
 
-**Last Updated:** July 28, 2019
+**Last Updated:** July 29, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
-
-**Other mods with the same name:**
-
-- <a href="New%20Gun%20%28from%20serpens.txt%29">New Gun (from serpens.txt)</a>, by TheRealVenom
-
 
 ## Download Methods
 
