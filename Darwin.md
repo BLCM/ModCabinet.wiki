@@ -33,6 +33,9 @@
     Made by Coleby
     Thanks to Exotek, Yaksher and Kazy (Sheep) for helping with some code
     Deals adaptive damage on hit (You'll need a non-elemental Scorpio. Elemental versions will be sanity checked unless you disable Sanity Check with the MultiTool)
+    Has AR ammo regeneration (5/sec)
+    Gives a small Health regeneration (1.5%/sec)
+    Gives 25% Movement Speed
     Has a little QoL tweak for the DAHL Blaster firing mode
     Replaces the Scorpio
     A little lore about the gun's development:
