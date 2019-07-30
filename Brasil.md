@@ -2,7 +2,7 @@
 
 **Author:** <a href="Coleby">Coleby</a>
 
-**Last Updated:** June 16, 2018
+**Last Updated:** July 30, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -27,3 +27,10 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    Made by Coleby
+    Drains 5% of your health per second, but has 35% lifesteal
+    Retains the Tresspasser stats
+    As stated, replaces the Tresspasser

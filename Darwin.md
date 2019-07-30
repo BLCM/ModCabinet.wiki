@@ -2,7 +2,7 @@
 
 **Author:** <a href="Coleby">Coleby</a>
 
-**Last Updated:** May 20, 2018
+**Last Updated:** July 30, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Assault%20Rifles">Assault Rifles</a>
 
@@ -32,5 +32,5 @@
 
     Made by Coleby
     Thanks to Exotek, Yaksher and Kazy (Sheep) for helping with some code
-    Figure out what this weapon can do ;D
+    Deals adaptive damage on hit (You'll need a non-elemental Scorpio. Elemental versions will be sanity checked unless you disable Sanity Check with the MultiTool)
     Replaces the Scorpio
