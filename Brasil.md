@@ -34,3 +34,4 @@
     Drains 5% of your health per second, but has 35% lifesteal
     Retains the Tresspasser stats
     As stated, replaces the Tresspasser
+    WARNING: When merging the mod via BLCMM, the presentation will get funky because it was written with Brazilian Portuguese ABNT2 characters. so you'll need to either fix it by hand or disabling the presentation altogether.
