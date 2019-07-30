@@ -31,7 +31,7 @@
 ## Description (from inside mod)
 
     Made by Coleby
-    Drains 5% of your health per second, but has 35% lifesteal
+    Drains 5% of your health per second, but has 35% lifesteal + 750% Weapon Damage (translated to English from the card description) + 150% from WeaponSlotUpgrades
     Retains the Tresspasser stats
     As stated, replaces the Tresspasser
     WARNING: When merging the mod via BLCMM, the presentation will get funky because it was written with Brazilian Portuguese ABNT2 characters. so you'll need to either fix it by hand or disabling the presentation altogether.
