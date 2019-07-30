@@ -37,3 +37,10 @@
     Replaces the Scorpio
     A little lore about the gun's development:
     "The DAHL Corporation hired a top-notch research & development team to create a weapon that could take on any challenge. After years of tests and experiments with various dangerous materials, they finally came to a result: they managed to create an assault fifle that was capable of adapting itself to whichever resistances the enemy had and work against it, while retaining its own strenght. Based on the Darwinism and its theories about the Natural Selection and the Evolutionism, they named it "the Darwin".
+
+
+## Screenshots
+
+
+[![screenshot](https://i.imgur.com/NtiEmxm.png)](https://i.imgur.com/NtiEmxm.png)
+
