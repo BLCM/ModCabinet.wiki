@@ -24,4 +24,5 @@
 - <a href="Text%20Fixes">Text Fixes</a>, by <a href="apple1417">apple1417</a>
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Yellow_Jacket_Red_Text_%5BFR%5D">Yellow_Jacket_Red_Text_[FR]</a>, by <a href="Natsu235">Natsu235</a>

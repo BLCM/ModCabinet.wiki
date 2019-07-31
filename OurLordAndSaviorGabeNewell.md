@@ -27,6 +27,7 @@
 - <a href="Loot%20Radar">Loot Radar</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>
+- <a href="More%20Weapon%20Vendor%20Lines">More Weapon Vendor Lines</a>
 - <a href="No%20Level%20Requirement%20Gear">No Level Requirement Gear</a>
 - <a href="No%20Mimics">No Mimics</a>
 - <a href="Player%20HUD%20Element%20Remover">Player HUD Element Remover</a>
@@ -37,6 +38,7 @@
 - <a href="Torgue%20Modified%20New%20U%20And%20Fast%20Travel%20Stations">Torgue Modified New U And Fast Travel Stations</a>
 - <a href="Uber%20Terramorphous">Uber Terramorphous</a>
 - <a href="Uncapped%20Pause%20%20%20Main%20Menu%20Settings">Uncapped Pause / Main Menu Settings</a>
+- <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>
 
 
 

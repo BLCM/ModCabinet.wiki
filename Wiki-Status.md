@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **July 31, 2019 12:40 AM +0000 (UTC)**
+this site was: **July 31, 2019 01:30 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -20,7 +20,5 @@ in the `#bl-modding` channel.
 - ERROR: Invalid modfile `Revolution` specified in `Borderlands 2 mods/Sp4rkSt0rm/cabinet.info`
 - ERROR: Invalid modfile `DashikusRepeater.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
-- ERROR: Unknown line "MoreWeaponVendorLines.blcm audio" inside `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
-- ERROR: Unknown line "VariousAudioFixes.blcm bugfix, audio, qol" inside `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
 - ERROR: Invalid modfile `FastTravel-Bank-Stash-QuickChangeFromAnywhere.blcm` specified in `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
 - ERROR: Invalid modfile `pointandclick` specified in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Sniper Rifles/cabinet.info`
