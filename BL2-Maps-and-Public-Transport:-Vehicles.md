@@ -10,5 +10,6 @@
 - <a href="Faster%20Runner%20MG">Faster Runner MG</a>, by <a href="soze">soze</a>
 - <a href="More%20Vehicles%20by%20FromDarkHell">More Vehicles</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Pawn%20Grenade%20-%20Enemy%20-%20Ally%20-%20Vehicle%20-%20Loot%20Spawner">Pawn Grenade - Enemy - Ally - Vehicle - Loot Spawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Skills%20Active%20In%20Vehicles">Skills Active In Vehicles</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>, by <a href="Apocalyptech">Apocalyptech</a>

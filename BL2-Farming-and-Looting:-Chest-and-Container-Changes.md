@@ -10,3 +10,4 @@
 - <a href="Loot%20Midget%20World">Loot Midget World</a>, by <a href="mopioid">mopioid</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Mimics">No Mimics</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Pawn%20Grenade%20-%20Enemy%20-%20Ally%20-%20Vehicle%20-%20Loot%20Spawner">Pawn Grenade - Enemy - Ally - Vehicle - Loot Spawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

@@ -25,4 +25,5 @@
 - <a href="More%20Rare%20Midgets">More Rare Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="No%20Haderax%20Despawn">No Haderax Despawn</a>, by <a href="apple1417">apple1417</a>
 - <a href="No%20Spawn%20Limit">No Spawn Limit</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Pawn%20Grenade%20-%20Enemy%20-%20Ally%20-%20Vehicle%20-%20Loot%20Spawner">Pawn Grenade - Enemy - Ally - Vehicle - Loot Spawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="World%20Spawn%20Loot%20Midgets">World Spawn Loot Midgets</a>, by <a href="Hemaxhu">Hemaxhu</a>
