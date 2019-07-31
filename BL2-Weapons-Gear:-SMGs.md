@@ -109,6 +109,7 @@
 - <a href="Thunderfire">Thunderfire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TinglingSensation">TinglingSensation</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Troika">Troika</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Tsunami%20by%20vwolvenn">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="Tsunami%20-%20Pearlescent%20SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Twin%20Annarki%20-%20Red%20Text%20Material%20%20%20Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
