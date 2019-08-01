@@ -20,3 +20,4 @@
 - <a href="Perfect%20Anarchy">Perfect Anarchy</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
+- <a href="Unlocked%20MMORPGFPS">Unlocked MMORPGFPS</a>, by <a href="Apocalyptech">Apocalyptech</a>
