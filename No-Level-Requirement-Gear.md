@@ -2,7 +2,7 @@
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** December 03, 2018
+**Last Updated:** August 05, 2019
 
 **In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -36,7 +36,10 @@
 
 ## Description (from inside mod)
 
-    Mod written by GitHub: Our Lord And Savio rGabe Newell / NexusMods: OB4MA
-    This mod makes it so that you can use anything that might normally have a level restriction on it at any level.
-    I haven't thoroughly tested this for progression throughout the story, but it should simply just remove the level requirements while increasing stats/damage.
-    I tested how this works with game generated loot by loading up an OP 8 character in UVHM, then switching to an OP 8 character in TVHM in the same lobby.  The loot downgraded it's power to that of level 50 loot and not that of 80.
+    Mod written by GitHub: Our Lord And Savior Gabe Newell / Nexus Mods: OB4MA
+    
+    This mod makes it so that you can use anything that might normally have a level restriction on it, at any player level.
+    
+    For example you can use an Overpowered 10 Gub at level 1 if you manage to get one somehow.
+    
+    This lets you focus on stats of items, rather than when can you use it.
