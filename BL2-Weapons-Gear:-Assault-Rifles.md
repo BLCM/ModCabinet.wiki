@@ -56,6 +56,7 @@
 - <a href="Heimdall%20v3.1">Heimdall v3.1</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="HWACHA">HWACHA</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="if%20Axton%20was%20a%20gun">if Axton was a gun</a>, by <a href="Greem">Greem</a>
+- <a href="Influenza">Influenza</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Instant%20Spiniguns">Instant Spiniguns</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Interchanger">Interchanger</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Iron%20Bear">Iron Bear</a>, by <a href="Dashiku">Dashiku</a>

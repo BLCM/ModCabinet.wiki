@@ -36,6 +36,7 @@
 - <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>
 - <a href="Hot%20Potato">Hot Potato</a>
 - <a href="Inferno">Inferno</a>
+- <a href="Influenza">Influenza</a>
 - <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>
 - <a href="Jumpstarter">Jumpstarter</a>
 - <a href="Kraken">Kraken</a>
