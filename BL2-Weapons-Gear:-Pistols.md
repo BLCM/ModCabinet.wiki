@@ -34,6 +34,7 @@
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
 - <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
+- <a href="Fatal%20Attraction">Fatal Attraction</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Firestarter">Firestarter</a>, by <a href="TheRealVenom">TheRealVenom</a>

@@ -26,6 +26,7 @@
 - <a href="Ersatz">Ersatz</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>
 - <a href="Fangs%20of%20Terra">Fangs of Terra</a>
+- <a href="Fatal%20Attraction">Fatal Attraction</a>
 - <a href="Final%20Judgement">Final Judgement</a>
 - <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>
 - <a href="Firestarter">Firestarter</a>
