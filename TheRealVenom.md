@@ -48,6 +48,7 @@
 - <a href="Oompa%20Loompa">Oompa Loompa</a>
 - <a href="Optic%20Surgery">Optic Surgery</a>
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>
+- <a href="Pentad">Pentad</a>
 - <a href="Pimputcher%20Fist">Pimputcher Fist</a>
 - <a href="Poindexter">Poindexter</a>
 - <a href="Psychodelia">Psychodelia</a>

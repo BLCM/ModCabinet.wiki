@@ -82,6 +82,7 @@
 - <a href="Oompa%20Loompa">Oompa Loompa</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Painbringer%5BSeeker%20Replacement%5D">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="Pentad">Pentad</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Powerhous%5BSeraphim%20Replacement%5D">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Private%5BVeruc%20Replacement%5D">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Quicksilver%20v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
