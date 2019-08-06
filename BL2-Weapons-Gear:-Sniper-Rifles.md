@@ -4,12 +4,12 @@
 
 
 - <a href="%5BWEAPON%5DDahl%20PenetratorV2">[WEAPON]Dahl PenetratorV2</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
-- <a href="Acid%20Rain">Acid Rain</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Adds%20Grenade%20Damage%20to%20Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Advancer">Advancer</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
 - <a href="AllorNothing">AllorNothing</a>, by <a href="Dave">Dave</a>
 - <a href="Ancient%20%28Pitchfork%20Replacer%29">Ancient (Pitchfork Replacer)</a>, by <a href="Freya">Freya</a>
+- <a href="APR">APR</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
 - <a href="Atlas%2020mm%20%28Call%20of%20duty%20Advanced%20Warfare%20Weapon%29">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
