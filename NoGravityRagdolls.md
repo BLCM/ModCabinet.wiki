@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** June 19, 2019
+**Last Updated:** August 06, 2019
 
 **In Categories:** <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -32,11 +32,7 @@
 
     By Aaron0000
     Makes most freshly-made ragdolls and such float weightlessly. Some have not been altered since that could potentially cause issues.
-    If you want to change how long the ragdolls last or flop around, look for these lines inside the WillowGame.ini file, located at C:\Users\(Username)\Documents\My Games\borderlands 2\willowgame\Config ;
-    SecondsBeforeConsideringRagdollRemoval=600.0	(How long in seconds ragdolls last.)
-    SecondsBeforeVisibleRagdollRemoval=600.0		(How long in seconds ragdolls last until you can't see them.)
-    SecondsBetweenRagdollRemovalAttempts=1.0		(How long in seconds goes between each attempt of the game to remove a ragdoll once the lifespan is up.)
-    SecondsBeforePhysicsShutsDown=8.0			(How long in seconds ragdolls can flop around and not freeze in place.)
+    You can choose how long until the game starts to consider removing ragdolls, how long until the ragdolls are no longer visible, and how long until the body becomes static and unable to be moved. You'll need to pick and choose each option. The default selection is 15 seconds.
     Be sure to merge this with your main Patch file, since it uses hotfixes and such.
 
 
