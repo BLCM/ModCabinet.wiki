@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** July 28, 2019
+**Last Updated:** August 05, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/TheCampin%27DutchpackV2.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Gear%20Packs/TheCampin%27Dutchpack.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
