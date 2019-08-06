@@ -28,7 +28,7 @@
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>
 - <a href="More%20Weapon%20Vendor%20Lines">More Weapon Vendor Lines</a>
-- <a href="No%20Level%20Requirement%20Gear">No Level Requirement Gear</a>
+- <a href="No%20Level%20Requirement%20For%20Gear">No Level Requirement For Gear</a>
 - <a href="No%20Mimics">No Mimics</a>
 - <a href="Pawn%20Grenade%20-%20Enemy%20-%20Ally%20-%20Vehicle%20-%20Loot%20Spawner">Pawn Grenade - Enemy - Ally - Vehicle - Loot Spawner</a>
 - <a href="Player%20HUD%20Element%20Remover">Player HUD Element Remover</a>
