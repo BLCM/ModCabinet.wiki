@@ -16,6 +16,7 @@
 - <a href="APR">APR</a>
 - <a href="Banana%20Cannon">Banana Cannon</a>
 - <a href="BL2%20Ogre">BL2 Ogre</a>
+- <a href="Brendah">Brendah</a>
 - <a href="Butcher">Butcher</a>
 - <a href="Crossbow">Crossbow</a>
 - <a href="Crusher">Crusher</a>
