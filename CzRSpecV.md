@@ -10,7 +10,7 @@
 - <a href="Bloodwing">Bloodwing</a>
 - <a href="ChimeraV2">ChimeraV2</a>
 - <a href="ErrorCode">ErrorCode</a>
-- <a href="Hades">Hades</a>
+- <a href="Hades%20by%20CzRSpecV">Hades</a>
 - <a href="LexPrime">LexPrime</a>
 - <a href="Memoriam">Memoriam</a>
 - <a href="MoxxiStash">MoxxiStash</a>

@@ -33,6 +33,7 @@
 - <a href="Firestarter">Firestarter</a>
 - <a href="Glass%20Cannon">Glass Cannon</a>
 - <a href="Grakata">Grakata</a>
+- <a href="Hades%20by%20TheRealVenom">Hades</a>
 - <a href="HAL%209001">HAL 9001</a>
 - <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>
 - <a href="Hot%20Potato">Hot Potato</a>
@@ -43,6 +44,7 @@
 - <a href="Kraken">Kraken</a>
 - <a href="Logan%27s%20Gun%20-%20Doll">Logan&#x27;s Gun - Doll</a>
 - <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>
+- <a href="Mesa">Mesa</a>
 - <a href="Minefield">Minefield</a>
 - <a href="New%20Gemstones">New Gemstones</a>
 - <a href="Omohundro">Omohundro</a>
