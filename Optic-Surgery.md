@@ -42,5 +42,5 @@
 ## Screenshots
 
 
-[![screenshot](https://i.imgur.com/xAEpCp1.jpg)](https://i.imgur.com/xAEpCp1.jpg)
+[![screenshot](https://i.imgur.com/6hjNT4W.jpg)](https://i.imgur.com/6hjNT4W.jpg)
 
