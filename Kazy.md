@@ -23,7 +23,7 @@
 - <a href="Decepti0n">Decepti0n</a>
 - <a href="Defender%20by%20Kazy">Defender</a>
 - <a href="Devastator%20Fix">Devastator Fix</a>
-- <a href="Dove">Dove</a>
+- <a href="Dove%20by%20Kazy">Dove</a>
 - <a href="Echelon">Echelon</a>
 - <a href="Elemental%20Resistance%20Shield%20Glows">Elemental Resistance Shield Glows</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>

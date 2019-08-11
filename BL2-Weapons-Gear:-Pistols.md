@@ -28,7 +28,8 @@
 - <a href="DevastatorRedone">DevastatorRedone</a>, by <a href="Greem">Greem</a>
 - <a href="Discipline">Discipline</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="DOOM">DOOM</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Dove">Dove</a>, by <a href="Kazy">Kazy</a>
+- <a href="Dove%20by%20Kazy">Dove</a>, by <a href="Kazy">Kazy</a>
+- <a href="Dove%20by%20TheRealVenom">Dove</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Dracula">Dracula</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>

@@ -23,6 +23,7 @@
 - <a href="Crux%20-%20Replaces%20Dog">Crux - Replaces Dog</a>
 - <a href="Divider">Divider</a>
 - <a href="Dominator">Dominator</a>
+- <a href="Dove%20by%20TheRealVenom">Dove</a>
 - <a href="Dripper">Dripper</a>
 - <a href="Ersatz">Ersatz</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>
