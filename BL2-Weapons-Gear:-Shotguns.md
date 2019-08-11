@@ -102,6 +102,7 @@
 - <a href="Sandstorm">Sandstorm</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Signature%20-%20BL2">Signature - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Sledge%27s%20Shotgun">Sledge&#x27;s Shotgun</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Slowhand">Slowhand</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug%20Shotguns%20-%20BL2">Slug Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>

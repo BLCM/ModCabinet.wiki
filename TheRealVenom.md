@@ -65,6 +65,7 @@
 - <a href="Skullmasher">Skullmasher</a>
 - <a href="Slaggie">Slaggie</a>
 - <a href="Sledge%27s%20Masher">Sledge&#x27;s Masher</a>
+- <a href="Sledge%27s%20Shotgun">Sledge&#x27;s Shotgun</a>
 - <a href="Slugger">Slugger</a>
 - <a href="Squirt%20Gun">Squirt Gun</a>
 - <a href="SWORDSPLOSION%21%21%21">SWORDSPLOSION!!!</a>
