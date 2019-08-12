@@ -48,7 +48,7 @@ Hive:
 
 
 Mug:
-[![Mug](http://i.imgur.com/BMUII5d.jpg)](http://i.imgur.com/BMUII5d.jpg)
+[![Mug](http://i.imgur.com/BMUII5d.jpg)](http://i.imgur.com/T7uznjs.jpg)
 
 
 Silent:
