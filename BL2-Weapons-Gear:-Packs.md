@@ -4,6 +4,7 @@
 
 
 - <a href="aasFT">aasFT</a>, by <a href="soze">soze</a>
+- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports">BL1-Enhanced Legendary Gun Ports</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL1V1">BL1V1</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="BL2%20Hybrids">BL2 Hybrids</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL2VaultHunterGunPack">BL2VaultHunterGunPack</a>, by <a href="Dashiku">Dashiku</a>
