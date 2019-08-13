@@ -8,6 +8,7 @@
 
 
 - <a href="Aegrus%20Not-So-Rare%20Monsters">Aegrus Not-So-Rare Monsters</a>
+- <a href="Always%20Active%20Friendship%20Gulag%20Searchlights">Always Active Friendship Gulag Searchlights</a>
 - <a href="Always%20Visible%20Urine">Always Visible Urine</a>
 - <a href="BL2%20Better%20Loot%20Mod">BL2 Better Loot Mod</a>
 - <a href="BL2%20Cold%20Dead%20Hands">BL2 Cold Dead Hands</a>

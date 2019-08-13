@@ -3,6 +3,7 @@
 <a href="Borderlands%202">← Go Back</a>
 
 
+- <a href="Always%20Active%20Friendship%20Gulag%20Searchlights">Always Active Friendship Gulag Searchlights</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Always%20Visible%20Urine">Always Visible Urine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Armored%20Deathtrap">Armored Deathtrap</a>, by <a href="Kazy">Kazy</a>
 - <a href="ARPG%20Style%20Loot%20Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

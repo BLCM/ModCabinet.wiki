@@ -3,6 +3,7 @@
 <a href="Borderlands%202">← Go Back</a>
 
 
+- <a href="Always%20Active%20Friendship%20Gulag%20Searchlights">Always Active Friendship Gulag Searchlights</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Arena%20Overhauls">Arena Overhauls</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Better%20Progression%20In%20Digistruct%20Peak">Better Progression In Digistruct Peak</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BL1%20Chest%20Farm%20Recreation">BL1 Chest Farm Recreation</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
