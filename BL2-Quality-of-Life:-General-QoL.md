@@ -65,5 +65,6 @@
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw%20Grenades%20in%20FFYL">Throw Grenades in FFYL</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

@@ -14,4 +14,5 @@
 - <a href="Quest%20Fixes">Quest Fixes</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="RareMonsterFix">RareMonsterFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Second%20Chances">Second Chances</a>, by <a href="Ethel">Ethel</a>
+- <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Unlocked%20MMORPGFPS">Unlocked MMORPGFPS</a>, by <a href="Apocalyptech">Apocalyptech</a>
