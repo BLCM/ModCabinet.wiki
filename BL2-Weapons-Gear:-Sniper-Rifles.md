@@ -34,6 +34,7 @@
 - <a href="Divider">Divider</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Dragunov">Dragunov</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Elegance">Elegance</a>, by <a href="VoidRose">VoidRose</a>
+- <a href="Elephant%20Gun">Elephant Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Executioner%20by%20Kazy">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>

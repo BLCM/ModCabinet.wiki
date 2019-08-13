@@ -25,6 +25,7 @@
 - <a href="Dominator">Dominator</a>
 - <a href="Dove%20by%20TheRealVenom">Dove</a>
 - <a href="Dripper">Dripper</a>
+- <a href="Elephant%20Gun">Elephant Gun</a>
 - <a href="Ersatz">Ersatz</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>
 - <a href="Fangs%20of%20Terra">Fangs of Terra</a>
