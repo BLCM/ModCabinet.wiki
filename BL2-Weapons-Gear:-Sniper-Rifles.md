@@ -60,6 +60,7 @@
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
+- <a href="Optimiser">Optimiser</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by <a href="Kazy">Kazy</a>
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
