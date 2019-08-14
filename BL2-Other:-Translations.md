@@ -5,6 +5,7 @@
 
 - <a href="Bandit%20Brand%20Tweaks%20by%20Orudeon%20-%20French%20Add-On%20v1.0.1">Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>
 - <a href="Better%20Mysterious%20Amulet%20by%20Aaron0000%20-%20French%20Add-On%20v1.0.0">Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports%20by%20Astor">BL1-Enhanced Legendary Gun Ports</a>, by <a href="Astor">Astor</a>
 - <a href="Gear%20Overhaul%20by%20Orudeon%20-%20French%20Add-On%20v1.0.0">Gear Overhaul by Orudeon - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Godspeed%20by%20Aaron0000%20-%20French%20Add-On%20v1.0.0">Godspeed by Aaron0000 - French Add-On v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Jakobs%20Brand%20Tweaks%20by%20Orudeon%20-%20French%20Add-On%20v1.0.1">Jakobs Brand Tweaks by Orudeon - French Add-On v1.0.1</a>, by <a href="Astor">Astor</a>

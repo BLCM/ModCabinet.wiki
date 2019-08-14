@@ -27,7 +27,7 @@
 - <a href="BetterMysteriousAmulet">BetterMysteriousAmulet</a>
 - <a href="Big%20Standard%20Gear%20Reskin%20Pack">Big Standard Gear Reskin Pack</a>
 - <a href="BL1%20Colors">BL1 Colors</a>
-- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports">BL1-Enhanced Legendary Gun Ports</a>
+- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports%20by%20Aaron0000">BL1-Enhanced Legendary Gun Ports</a>
 - <a href="BL1-Style%20Rarity">BL1-Style Rarity</a>
 - <a href="BL2%20Hybrids">BL2 Hybrids</a>
 - <a href="BLassic%20Krieg%20COM%20Roid%20Damage%20Nerf%20Compatibility%20Patches%20for%20COM%20Mods">BLassic Krieg COM Roid Damage Nerf Compatibility Patches for COM Mods</a>

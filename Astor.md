@@ -9,6 +9,7 @@
 
 - <a href="Bandit%20Brand%20Tweaks%20by%20Orudeon%20-%20French%20Add-On%20v1.0.1">Bandit Brand Tweaks by Orudeon - French Add-On v1.0.1</a>
 - <a href="Better%20Mysterious%20Amulet%20by%20Aaron0000%20-%20French%20Add-On%20v1.0.0">Better Mysterious Amulet by Aaron0000 - French Add-On v1.0.0</a>
+- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports%20by%20Astor">BL1-Enhanced Legendary Gun Ports</a>
 - <a href="Deathtrap%20in%20FFYL%20v1.0.0">Deathtrap in FFYL v1.0.0</a>
 - <a href="Double%20Quests%20Rewards%20Redux%20v1.0.7">Double Quests Rewards Redux v1.0.7</a>
 - <a href="Dr%20Zed%20E-Tech%20Geek">Dr Zed E-Tech Geek</a>

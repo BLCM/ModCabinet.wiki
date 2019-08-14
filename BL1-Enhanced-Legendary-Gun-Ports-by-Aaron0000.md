@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
+**Other mods with the same name:**
+
+- <a href="BL1-Enhanced%20Legendary%20Gun%20Ports%20by%20Astor">BL1-Enhanced Legendary Gun Ports</a>, by Astor
+
+
 ## Download Methods
 
 <table>
