@@ -1,8 +1,8 @@
-# Unofficial Community Patch 4.2
+# Unofficial Community Patch 5.0
 
 **Author:** <a href="Community%20Patch%20Team">Community Patch Team</a>
 
-**Last Updated:** June 11, 2019
+**Last Updated:** August 16, 2019
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
@@ -32,7 +32,6 @@
 
     Original author and published by shadowevil
     Credits to:
-    55tumbl, Aaron0000, Adudney, AngrierPat, apocalyptech, B33PB00PJOE, Dave Rabbit, empireScum,
-    Ethel, FromDarkHell, Hydrattler, Jim Raven, Kazy, Koby, laxlife, LightChaosman, MegaCyber,
-    MikeyRay, mopioid, Orudeon, Our Lord And Savior Gabe Newell, SentySent, SirUmnei, Sommer, the_Nocturni, Zububu
-    say Running UCP 4.2. To check if the UCP is running, look at your Badass Rank Screen and make sure you see "Running UCP 4.2"
+    55tumbl, Aaron0000, Adudney, AngrierPat, apocalyptech, B33PB00PJOE, Dave Rabbit, empireScum, Freya,
+    Ethel, FromDarkHell, Hydrattler, Jim Raven, Kazy, Kumakobi, laxlife, LightChaosman, MegaCyber,
+    MikeyRay, mopioid, Orudeon, Our Lord And Savior Gabe Newell, SentySent, SirUmnei, the_Nocturni, Zububu
