@@ -1,8 +1,8 @@
-# Unofficial Community Patch 5.0
+# Unofficial Community Patch 5.0.1
 
 **Author:** <a href="Community%20Patch%20Team">Community Patch Team</a>
 
-**Last Updated:** August 16, 2019
+**Last Updated:** August 17, 2019
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
@@ -27,6 +27,25 @@
 </td>
 </tr>
 </table>
+
+## README
+
+The official **Unofficial Community Patch (UCP)** for Borderlands 2 attempts
+to fix many known issues and bugs in the game as well as address dozens of
+gameplay and balance related issues.
+
+Features:
+
+* Bug Fixes
+* Cosmetic Changes
+* Unique Features
+* Gear Changes
+* Skill Changes
+* Loot Pool & Drop Changes
+* Quest Changes
+* Enemy Changes
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Community%20Patch%20Team/README.md)
 
 ## Description (from inside mod)
 
