@@ -36,6 +36,7 @@
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>
 - <a href="Unlocked%20MMORPGFPS">Unlocked MMORPGFPS</a>
+- <a href="Wildlife%20Preservation%20Fewer%20Injured%20Loaders">Wildlife Preservation Fewer Injured Loaders</a>
 
 
 
