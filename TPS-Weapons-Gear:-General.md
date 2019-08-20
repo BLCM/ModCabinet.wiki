@@ -20,5 +20,4 @@
 - <a href="Revolvers%20%28from%20Revolvers.txt%29%20-%20TPS">Revolvers (from Revolvers.txt) - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug%20Shotguns%20-%20TPS">Slug Shotguns - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20TPS">Speed-Boosting Shotgun Accessory - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="TedioreCarnageV3">TedioreCarnageV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Vertical%20Grip%20Fix%20-%20TPS">Vertical Grip Fix - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
