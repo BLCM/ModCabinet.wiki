@@ -4,7 +4,6 @@
 
 
 - <a href="Buff%20Vulcano%20Fix%20v1.0.0">Buff Vulcano Fix v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="HyperCv6">HyperCv6</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Lyuda">Lyuda</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Meltdown">Meltdown</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Orion%20-%20TPS">Orion - TPS</a>, by <a href="Jim%20Raven">Jim Raven</a>

@@ -34,8 +34,5 @@
 
 
 - <a href="Better%20Marek%27s%20Mouth">Better Marek&#x27;s Mouth</a>
-- <a href="ButcherV2">ButcherV2</a>
-- <a href="EraserV2">EraserV2</a>
-- <a href="HyperCv6">HyperCv6</a>
 - <a href="PersesV5">PersesV5</a>
 

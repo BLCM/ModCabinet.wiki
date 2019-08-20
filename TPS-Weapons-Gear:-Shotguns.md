@@ -7,7 +7,6 @@
 - <a href="Assault%20Shotguns%20-%20TPS">Assault Shotguns - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Backhand%20-%20TPS">Backhand - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bloodlust">Bloodlust</a>, by <a href="DaShiku">DaShiku</a>
-- <a href="ButcherV2">ButcherV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Carnage">Carnage</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Classic%20Sledge%27s%20Shotgun%20-%20TPS">Classic Sledge&#x27;s Shotgun - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Conference_Call">Conference_Call</a>, by <a href="Natsu235">Natsu235</a>
