@@ -1,8 +1,8 @@
-# Accumulat0r
+# velocity ammo
 
 **Author:** <a href="pyromaniac420710">pyromaniac420710</a>
 
-**Last Updated:** July 20, 2019
+**Last Updated:** August 19, 2019
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Zer0%20Changes">Zer0 Changes</a>
 
@@ -27,8 +27,3 @@
 </td>
 </tr>
 </table>
-
-## Description (from inside mod)
-
-    Turns "Vel0city" into "Accumulat0r" swaps bullet speed for max sniper ammo by 4% per skill point.
-    Some credit goes to Lollo, I got the idea from his accelerate mod.
