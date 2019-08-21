@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 27, 2018
+**Last Updated:** August 21, 2019
 
 **In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -51,7 +51,7 @@ result in undefined behavior.
 
 ## Description (from inside mod)
 
-    TPS Expanded Legendary Pools v1.0.0
+    TPS Expanded Legendary Pools v1.0.1
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -64,6 +64,9 @@ result in undefined behavior.
 
 
 ## Changelog
+
+**v1.0.1**, August 21, 2019:
+* Added the Heart Breaker as a potential legendary shotgun
 
 **v1.0.0**, July 27, 2018:
 * Initial public release
