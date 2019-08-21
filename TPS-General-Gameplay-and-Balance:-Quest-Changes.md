@@ -5,3 +5,4 @@
 
 - <a href="FelicityBlastTurret">FelicityBlastTurret</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Less%20Tedious%20Quests%20v1.0.3">Less Tedious Quests v1.0.3</a>, by <a href="Astor">Astor</a>
+- <a href="TPS%20Invulnerable%20Escortees">TPS Invulnerable Escortees</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -21,4 +21,5 @@
 - <a href="TPS%20Container%20TimeSaver%20XL">TPS Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Cutscene%20Disabler">TPS Cutscene Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="TPS%20Improved%20Hyperion%20Stabilizers">TPS Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TPS%20Invulnerable%20Escortees">TPS Invulnerable Escortees</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Sorted%20Fast%20Travel">TPS Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
