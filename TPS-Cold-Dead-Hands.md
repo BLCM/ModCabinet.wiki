@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 27, 2018
+**Last Updated:** August 21, 2019
 
 **In Categories:** <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -65,7 +65,7 @@ full details of how you've got it configured, and I can take a look.
 
 ## Description (from inside mod)
 
-    TPS Cold Dead Hands v1.1.0
+    TPS Cold Dead Hands v1.1.1
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -82,7 +82,10 @@ full details of how you've got it configured, and I can take a look.
 
 ## Changelog
 
-**v1.1.0**, July 27, 2018:
+**v1.1.1**, August 21, 2019:
+* Added the Heart Breaker as a potential legendary shotgun
+
+**v1.1.0**, July 27, 2018 (commit `889a322f5f4e370ad3ccbad14395355b590bda9d`):
 * Converted to BLCM format *(BLCMM is now required; FilterTool is not supported)*
 * Added more options for rocket launcher equip chances other than the binary
 choice from previous versions.
