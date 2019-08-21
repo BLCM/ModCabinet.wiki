@@ -1,8 +1,8 @@
-# Unofficial Community Patch 5.0.1
+# Unofficial Community Patch 5.0.2
 
 **Author:** <a href="Community%20Patch%20Team">Community Patch Team</a>
 
-**Last Updated:** August 17, 2019
+**Last Updated:** August 21, 2019
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
