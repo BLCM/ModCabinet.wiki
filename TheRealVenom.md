@@ -50,6 +50,7 @@
 - <a href="Minefield">Minefield</a>
 - <a href="Multi-Missile%20Launcher">Multi-Missile Launcher</a>
 - <a href="New%20Gemstones">New Gemstones</a>
+- <a href="New%20Gun">New Gun</a>
 - <a href="Omohundro">Omohundro</a>
 - <a href="Oompa%20Loompa">Oompa Loompa</a>
 - <a href="Optic%20Surgery">Optic Surgery</a>

@@ -83,6 +83,7 @@
 - <a href="MisterMcshotty">MisterMcshotty</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Moonface">Moonface</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Nemesis%20by%20Sku11k1d1998">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
+- <a href="New%20Gun">New Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Night%20Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>
