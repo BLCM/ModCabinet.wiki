@@ -21,6 +21,7 @@
 - <a href="BlackDeath">BlackDeath</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Blockade%20-%20BL2">Blockade - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
+- <a href="Blue%20Rarity%20Vladof%20Gun%20Skin%20Tweaks">Blue Rarity Vladof Gun Skin Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="BonusPackage">BonusPackage</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BreathOfTerra">BreathOfTerra</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Carnage%20Tunguska%20Reskin%20by%20SentySent">Carnage Tunguska Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>

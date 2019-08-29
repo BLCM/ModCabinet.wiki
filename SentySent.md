@@ -8,6 +8,7 @@
 
 
 - <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>
+- <a href="Blue%20Rarity%20Vladof%20Gun%20Skin%20Tweaks">Blue Rarity Vladof Gun Skin Tweaks</a>
 - <a href="Carnage%20Tunguska%20Reskin%20by%20SentySent">Carnage Tunguska Reskin by SentySent</a>
 - <a href="DeBanditized%20Bitch%20Reskin%20by%20SentySent">DeBanditized Bitch Reskin by SentySent</a>
 - <a href="Juicy%20Fruit%20Interfacer%20Reskins%20by%20SentySent">Juicy Fruit Interfacer Reskins by SentySent</a>
