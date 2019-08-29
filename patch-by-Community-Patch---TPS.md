@@ -2,7 +2,7 @@
 
 **Author:** <a href="Community%20Patch">Community Patch</a>
 
-**Last Updated:** August 10, 2018
+**Last Updated:** August 29, 2019
 
 **In Categories:** <a href="TPS%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
