@@ -45,6 +45,7 @@
 - <a href="Loot%20Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="My%20Kingdom%20for%20a%20Wand%20Unlocker">My Kingdom for a Wand Unlocker</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Blocked%20Missions">No Blocked Missions</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>

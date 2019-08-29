@@ -30,6 +30,7 @@
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
+- <a href="My%20Kingdom%20for%20a%20Wand%20Unlocker">My Kingdom for a Wand Unlocker</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>
 - <a href="No%20More%20Knocking">No More Knocking</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>
