@@ -30,13 +30,13 @@
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
-- <a href="My%20Kingdom%20for%20a%20Wand%20Unlocker">My Kingdom for a Wand Unlocker</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>
 - <a href="No%20More%20Knocking">No More Knocking</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>
 - <a href="Unlocked%20MMORPGFPS">Unlocked MMORPGFPS</a>
+- <a href="Unlocked%20My%20Kingdom%20for%20a%20Wand">Unlocked My Kingdom for a Wand</a>
 - <a href="Wildlife%20Preservation%20Fewer%20Injured%20Loaders">Wildlife Preservation Fewer Injured Loaders</a>
 
 

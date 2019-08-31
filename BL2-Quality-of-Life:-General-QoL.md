@@ -45,7 +45,6 @@
 - <a href="Loot%20Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
-- <a href="My%20Kingdom%20for%20a%20Wand%20Unlocker">My Kingdom for a Wand Unlocker</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Blocked%20Missions">No Blocked Missions</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
@@ -68,6 +67,7 @@
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw%20Grenades%20in%20FFYL">Throw Grenades in FFYL</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Unlocked%20My%20Kingdom%20for%20a%20Wand">Unlocked My Kingdom for a Wand</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>
 - <a href="Wildlife%20Preservation%20Fewer%20Injured%20Loaders">Wildlife Preservation Fewer Injured Loaders</a>, by <a href="Apocalyptech">Apocalyptech</a>
