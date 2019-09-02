@@ -39,6 +39,7 @@
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Quaker%20-%20BL2">Quaker - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
+- <a href="Rickettsia">Rickettsia</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Rocket%20Barrel%20%22Rework%22">Rocket Barrel &quot;Rework&quot;</a>, by <a href="Kazy">Kazy</a>
 - <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
