@@ -131,6 +131,7 @@
 - <a href="Torgue_Pulverizer">Torgue_Pulverizer</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Troll">Troll</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by <a href="xilph3718">xilph3718</a>
+- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Unforgiven%20Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>

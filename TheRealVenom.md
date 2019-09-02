@@ -80,6 +80,7 @@
 - <a href="Thunder">Thunder</a>
 - <a href="Thunderclap">Thunderclap</a>
 - <a href="Troika">Troika</a>
+- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>
 - <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>
 - <a href="Vendetta">Vendetta</a>
 - <a href="Viper%20by%20TheRealVenom">Viper</a>
