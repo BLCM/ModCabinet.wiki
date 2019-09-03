@@ -20,6 +20,7 @@
 - <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>
 - <a href="BL2%20Invulnerable%20Escortees">BL2 Invulnerable Escortees</a>
+- <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>
 - <a href="BL2%20Movement%20Speed%20Cheats">BL2 Movement Speed Cheats</a>
 - <a href="BL2%20No%20Wasted%20COMs">BL2 No Wasted COMs</a>
 - <a href="BL2%20Sorted%20Fast%20Travel">BL2 Sorted Fast Travel</a>

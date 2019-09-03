@@ -5,6 +5,7 @@
 
 - <a href="Always%20Visible%20Urine">Always Visible Urine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Invulnerable%20Escortees">BL2 Invulnerable Escortees</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Earlier%20Missions">Earlier Missions</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Less%20Tedious%20Quest%20v1.0.0">Less Tedious Quest v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Make%20Don%27t%20Copy%20That%20Floppy%20Repeatable">Make Don&#x27;t Copy That Floppy Repeatable</a>, by <a href="LollosaurusRex">LollosaurusRex</a>

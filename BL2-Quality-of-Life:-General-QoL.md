@@ -13,6 +13,7 @@
 - <a href="BL2%20Container%20TimeSaver%20XL">BL2 Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Invulnerable%20Escortees">BL2 Invulnerable Escortees</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Sorted%20Fast%20Travel">BL2 Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Character%20Commands">Character Commands</a>, by <a href="AngrierPat">AngrierPat</a>
