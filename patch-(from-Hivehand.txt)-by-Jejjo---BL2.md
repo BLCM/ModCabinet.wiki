@@ -58,8 +58,6 @@
 
 - <a href="patch%20by%20R34KT0R%20-%20BL2">patch - BL2</a>, by R34KT0R
 
-- <a href="patch%20by%20apple1417%20-%20TPS">patch - TPS</a>, by apple1417
-
 - <a href="patch%20by%20iNSANE990%20-%20TPS">patch - TPS</a>, by iNSANE990
 
 

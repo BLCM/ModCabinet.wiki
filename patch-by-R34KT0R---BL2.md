@@ -58,8 +58,6 @@
 
 - <a href="patch%20by%20Community%20Patch%20-%20TPS">patch - TPS</a>, by Community Patch
 
-- <a href="patch%20by%20apple1417%20-%20TPS">patch - TPS</a>, by apple1417
-
 - <a href="patch%20by%20iNSANE990%20-%20TPS">patch - TPS</a>, by iNSANE990
 
 
