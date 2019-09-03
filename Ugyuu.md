@@ -34,8 +34,10 @@
 
 
 - <a href="Better%20Marek%27s%20Mouth">Better Marek&#x27;s Mouth</a>
+- <a href="Class%20Mod%20Overhaul">Class Mod Overhaul</a>
 - <a href="Eraser%20V3">Eraser V3</a>
 - <a href="Hyper%20Collider%20V7">Hyper Collider V7</a>
 - <a href="PersesV5">PersesV5</a>
 - <a href="Pre-Sequel%20Butcher%20V3">Pre-Sequel Butcher V3</a>
+- <a href="Tediore%20Barrel%20Carnage%20Shotguns%20V4">Tediore Barrel Carnage Shotguns V4</a>
 

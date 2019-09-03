@@ -24,6 +24,7 @@
 - <a href="Slug%20Shotguns%20-%20TPS">Slug Shotguns - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20TPS">Speed-Boosting Shotgun Accessory - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Striker%20Real%20Fandir%20Edition%20v1.0.0">Striker Real Fandir Edition v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="Tediore%20Barrel%20Carnage%20Shotguns%20V4">Tediore Barrel Carnage Shotguns V4</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="The%20PenetratorV2">The PenetratorV2</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Twiser">Twiser</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Vertical%20Grip%20Fix%20-%20TPS">Vertical Grip Fix - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
