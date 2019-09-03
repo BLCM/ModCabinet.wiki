@@ -64,6 +64,8 @@
 - <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by <a href="Kazy">Kazy</a>
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="patch%20%28from%20LazyBones.txt%29%20by%20Jejjo%20-%20BL2">patch (from LazyBones.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Patience.txt%29%20by%20Jejjo%20-%20BL2">patch (from Patience.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="patriotrakehell">patriotrakehell</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Penetrator%5BPatriot%20Repacement%5D">Penetrator[Patriot Repacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Perforator">Perforator</a>, by <a href="Dalekin31">Dalekin31</a>

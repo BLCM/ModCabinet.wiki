@@ -88,8 +88,13 @@
 - <a href="Night%20Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Ororo%20%28Commerce%29">Ororo (Commerce)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Outsourced%20Development">Outsourced Development</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="PartyLine%20V1">PartyLine V1</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="patch%20by%20R34KT0R%20-%20BL2">patch - BL2</a>, by <a href="R34KT0R">R34KT0R</a>
+- <a href="patch%20%28from%20Flimsy.txt%29%20by%20Jejjo%20-%20BL2">patch (from Flimsy.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Thunderstruck.txt%29%20by%20Jejjo%20-%20BL2">patch (from Thunderstruck.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Wasteland.txt%29%20by%20Jejjo%20-%20BL2">patch (from Wasteland.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Western.txt%29%20by%20Jejjo%20-%20BL2">patch (from Western.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Penance%20%28Teeth%20of%20Terra%20Replacer%29">Penance (Teeth of Terra Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="Pile%20O%27%20F%2Ack">Pile O&#x27; F*ck</a>, by <a href="Kazy">Kazy</a>
 - <a href="Plague">Plague</a>, by <a href="Kazy">Kazy</a>

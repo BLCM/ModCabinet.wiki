@@ -83,6 +83,8 @@
 - <a href="Oompa%20Loompa">Oompa Loompa</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Painbringer%5BSeeker%20Replacement%5D">Painbringer[Seeker Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Paparazzi">Paparazzi</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="patch%20%28from%20Hivehand.txt%29%20by%20Jejjo%20-%20BL2">patch (from Hivehand.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Terran.txt%29%20by%20Jejjo%20-%20BL2">patch (from Terran.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Pentad">Pentad</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Powerhous%5BSeraphim%20Replacement%5D">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Private%5BVeruc%20Replacement%5D">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>

@@ -37,6 +37,8 @@
 - <a href="Nidhogg">Nidhogg</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="NUK3R">NUK3R</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Nuka-Nuke">Nuka-Nuke</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="patch%20%28from%20D20.txt%29%20by%20Jejjo%20-%20BL2">patch (from D20.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Moment.txt%29%20by%20Jejjo%20-%20BL2">patch (from Moment.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Quaker%20-%20BL2">Quaker - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Rickettsia">Rickettsia</a>, by <a href="TheRealVenom">TheRealVenom</a>

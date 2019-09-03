@@ -82,6 +82,11 @@
 - <a href="Omohundro">Omohundro</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Optic%20Surgery">Optic Surgery</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
+- <a href="patch%20%28from%20Heist.txt%29%20by%20Jejjo%20-%20BL2">patch (from Heist.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Lotus.txt%29%20by%20Jejjo%20-%20BL2">patch (from Lotus.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Pop.txt%29%20by%20Jejjo%20-%20BL2">patch (from Pop.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Riposte.txt%29%20by%20Jejjo%20-%20BL2">patch (from Riposte.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
+- <a href="patch%20%28from%20Stylo.txt%29%20by%20Jejjo%20-%20BL2">patch (from Stylo.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="PDW%5BDevastator%20Replacement%5D">PDW[Devastator Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Peacekeeper">Peacekeeper</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Pepperbox%20Projectile%20Multiplier">Pepperbox Projectile Multiplier</a>, by <a href="Checometer">Checometer</a>

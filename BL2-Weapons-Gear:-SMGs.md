@@ -70,6 +70,7 @@
 - <a href="Nightshade">Nightshade</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Not%20as%20Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
 - <a href="owl">owl</a>, by <a href="ozay3444">ozay3444</a>
+- <a href="patch%20%28from%20Calypso.txt%29%20by%20Jejjo%20-%20BL2">patch (from Calypso.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Phoenix">Phoenix</a>, by <a href="Kazy">Kazy</a>
 - <a href="Photon">Photon</a>, by <a href="CMD_Obvious">CMD_Obvious</a>
 - <a href="Plasma%20Caster%20Dahl%20Prototype%20SX-1%20v1.0.1">Plasma Caster Dahl Prototype SX-1 v1.0.1</a>, by <a href="Astor">Astor</a>
