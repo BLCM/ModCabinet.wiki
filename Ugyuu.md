@@ -34,5 +34,8 @@
 
 
 - <a href="Better%20Marek%27s%20Mouth">Better Marek&#x27;s Mouth</a>
+- <a href="Eraser%20V3">Eraser V3</a>
+- <a href="Hyper%20Collider%20V7">Hyper Collider V7</a>
 - <a href="PersesV5">PersesV5</a>
+- <a href="Pre-Sequel%20Butcher%20V3">Pre-Sequel Butcher V3</a>
 

@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **September 03, 2019 09:40 PM +0000 (UTC)**
+this site was: **September 03, 2019 09:50 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -23,8 +23,3 @@ in the `#bl-modding` channel.
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `FastTravel-Bank-Stash-QuickChangeFromAnywhere.blcm` specified in `Borderlands 2 mods/OurLordAndSaviorGabeNewell/cabinet.info`
 - ERROR: Invalid modfile `pointandclick` specified in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Sniper Rifles/cabinet.info`
-- ERROR: Invalid modfile `COM_OverhaulV1.txt` specified in `Pre Sequel Mods/Ugyuu/cabinet.info`
-- ERROR: Invalid modfile `TedioreCarnageV3.txt` specified in `Pre Sequel Mods/Ugyuu/cabinet.info`
-- ERROR: Invalid modfile `ButcherV2.txt` specified in `Pre Sequel Mods/Ugyuu/Weapons/cabinet.info`
-- ERROR: Invalid modfile `EraserV2.txt` specified in `Pre Sequel Mods/Ugyuu/Weapons/cabinet.info`
-- ERROR: Invalid modfile `HyperCv6.txt` specified in `Pre Sequel Mods/Ugyuu/Weapons/cabinet.info`

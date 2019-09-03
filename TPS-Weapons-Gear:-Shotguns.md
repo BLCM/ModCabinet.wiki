@@ -16,6 +16,7 @@
 - <a href="MAINFRAME">MAINFRAME</a>, by <a href="Exotek">Exotek</a>
 - <a href="Mam%20-%20TPS">Mam - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="PersesV5">PersesV5</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Pre-Sequel%20Butcher%20V3">Pre-Sequel Butcher V3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Punter%20by%20Aaron0000%20-%20TPS">Punter - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Punter%20by%20Laxlife%20-%20TPS">Punter - TPS</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Signature%20-%20TPS">Signature - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
