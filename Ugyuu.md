@@ -10,7 +10,6 @@
 - <a href="BeatrixV4">BeatrixV4</a>
 - <a href="BFC">BFC</a>
 - <a href="Caldarius">Caldarius</a>
-- <a href="Coconuts">Coconuts</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>
 - <a href="ErnestV2">ErnestV2</a>
 - <a href="GhaltV2">GhaltV2</a>

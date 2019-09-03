@@ -40,7 +40,6 @@
 - <a href="Classic%20Sledge%27s%20Shotgun%20-%20BL2">Classic Sledge&#x27;s Shotgun - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Cleaver">Cleaver</a>, by <a href="Greem">Greem</a>
 - <a href="CLFAC">CLFAC</a>, by <a href="Yaksher">Yaksher</a>
-- <a href="Coconuts">Coconuts</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Company%20Man">Company Man</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
