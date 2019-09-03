@@ -4,7 +4,7 @@
 
 **Last Updated:** September 03, 2019
 
-**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
+**In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
 ## Download Methods
 

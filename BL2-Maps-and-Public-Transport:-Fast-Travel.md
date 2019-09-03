@@ -5,6 +5,7 @@
 
 - <a href="Anemone%20Fast%20Travels">Anemone Fast Travels</a>, by <a href="apple1417">apple1417</a>
 - <a href="BL2%20Fast%20Travel%20TimeSaver%20XL">BL2 Fast Travel TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Christmas%20Fast%20Travel%20Fix">Christmas Fast Travel Fix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Custom%20Fast%20Travel%20Farms">Custom Fast Travel Farms</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="FarmHouse%202%20NSA">FarmHouse 2 NSA</a>, by <a href="Ethel">Ethel</a>

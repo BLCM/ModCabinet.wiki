@@ -4,6 +4,7 @@
 
 
 - <a href="Better%20Vehicles">Better Vehicles</a>, by <a href="Teratorn43906">Teratorn43906</a>
+- <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="CarAnywhere%20-%20BL2">CarAnywhere - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Configurable%20Catch-A-Ride">Configurable Catch-A-Ride</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Configurable%20Vehicles">Configurable Vehicles</a>, by <a href="FromDarkHell">FromDarkHell</a>
