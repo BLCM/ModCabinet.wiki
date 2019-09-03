@@ -23,7 +23,7 @@
 - <a href="Head%20And%20Skin%20Usability%20Unlocker">Head And Skin Usability Unlocker</a>
 - <a href="Jack%20U">Jack U</a>
 - <a href="Larger%20Midget%20Containers">Larger Midget Containers</a>
-- <a href="Loot%20Despawner">Loot Despawner</a>
+- <a href="Loot%20Despawner%20-%20Version%203.0">Loot Despawner - Version 3.0</a>
 - <a href="Loot%20Radar">Loot Radar</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>

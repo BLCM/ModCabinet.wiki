@@ -42,7 +42,7 @@
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Less%20Dumb%20Visuals%20v3.2.0">Less Dumb Visuals v3.2.0</a>, by <a href="Freya">Freya</a>
 - <a href="LessBlindingFotFH">LessBlindingFotFH</a>, by <a href="theNocturni">theNocturni</a>
-- <a href="Loot%20Despawner">Loot Despawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Loot%20Despawner%20-%20Version%203.0">Loot Despawner - Version 3.0</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="No%20Blocked%20Missions">No Blocked Missions</a>, by <a href="Ostrix">Ostrix</a>
