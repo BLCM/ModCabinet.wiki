@@ -9,7 +9,6 @@
 
 - <a href="BeatrixV4">BeatrixV4</a>
 - <a href="BFC">BFC</a>
-- <a href="BlackDeath">BlackDeath</a>
 - <a href="Caldarius">Caldarius</a>
 - <a href="Coconuts">Coconuts</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>

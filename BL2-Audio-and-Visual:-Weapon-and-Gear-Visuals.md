@@ -18,7 +18,6 @@
 - <a href="Big%20Standard%20Gear%20Reskin%20Pack">Big Standard Gear Reskin Pack</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BigBoomBlaster">BigBoomBlaster</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="BL1%20Colors">BL1 Colors</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="BlackDeath">BlackDeath</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Blockade%20-%20BL2">Blockade - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Blue%20Bomber%20Bearcat%20Reskin%20by%20SentySent">Blue Bomber Bearcat Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="Blue%20Rarity%20Vladof%20Gun%20Skin%20Tweaks">Blue Rarity Vladof Gun Skin Tweaks</a>, by <a href="SentySent">SentySent</a>

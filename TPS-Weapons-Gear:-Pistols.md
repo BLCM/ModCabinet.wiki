@@ -9,7 +9,6 @@
 - <a href="Colored_Fibber_Barrels%20-%20TPS">Colored_Fibber_Barrels - TPS</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Defiler%20-%20TPS">Defiler - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Eraser%20V3">Eraser V3</a>, by <a href="Ugyuu">Ugyuu</a>
-- <a href="GLITCH_MAGGIE">GLITCH_MAGGIE</a>, by <a href="Exotek">Exotek</a>
 - <a href="Gunshow%20-%20TPS">Gunshow - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Honest%20Fibbers%20-%20TPS">Honest Fibbers - TPS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Infinity">Infinity</a>, by <a href="Greem">Greem</a>

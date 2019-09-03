@@ -25,6 +25,5 @@
 [(Go directly to Exotek's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/Exotek)
 
 
-- <a href="GLITCH_MAGGIE">GLITCH_MAGGIE</a>
 - <a href="MAINFRAME">MAINFRAME</a>
 
