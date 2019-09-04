@@ -19,7 +19,7 @@
 - <a href="Lemniscate">Lemniscate</a>
 - <a href="Marquis">Marquis</a>
 - <a href="MontanaV2">MontanaV2</a>
-- <a href="Tediore%20Carnage">Tediore Carnage</a>
+- <a href="Tediore%20Barrel%20Carnage%20Shotguns">Tediore Barrel Carnage Shotguns</a>
 - <a href="ThornV2">ThornV2</a>
 - <a href="TobyV2">TobyV2</a>
 - <a href="WhiskeyFoxtrotV3">WhiskeyFoxtrotV3</a>

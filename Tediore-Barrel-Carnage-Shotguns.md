@@ -1,8 +1,8 @@
-# Tediore Carnage
+# Tediore Barrel Carnage Shotguns
 
 **Author:** <a href="Ugyuu">Ugyuu</a>
 
-**Last Updated:** May 31, 2019
+**Last Updated:** September 04, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Ugyuu/CarnageShotgunsV9.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Ugyuu/TBCSV9.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -37,4 +37,4 @@
 ## Description (from inside mod)
 
     Turns the Tediore barrel on shotguns into a carnage barrel; the old classic carnage from Borderlands 1 is back!
-    Also has a Pre-Sequel version. (Outdated, needs updating)
+    Also has a Pre-Sequel version.

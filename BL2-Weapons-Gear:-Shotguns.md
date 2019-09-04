@@ -125,7 +125,7 @@
 - <a href="Swordsplosion">Swordsplosion</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="SwordsplosionV2">SwordsplosionV2</a>, by <a href="Greem">Greem</a>
 - <a href="T2000-Concept">T2000-Concept</a>, by <a href="Tsunami">Tsunami</a>
-- <a href="Tediore%20Carnage">Tediore Carnage</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Tediore%20Barrel%20Carnage%20Shotguns">Tediore Barrel Carnage Shotguns</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="The%20%5BName%5D">The [Name]</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The%20Barrier%20Defender%20MKII">The Barrier Defender MKII</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20Fat%20Bitch">The Fat Bitch</a>, by <a href="00Schmidt">00Schmidt</a>
