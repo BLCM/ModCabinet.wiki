@@ -61,6 +61,7 @@
 - <a href="Pimputcher%20Fist">Pimputcher Fist</a>
 - <a href="Poindexter">Poindexter</a>
 - <a href="Psychodelia">Psychodelia</a>
+- <a href="Puma">Puma</a>
 - <a href="Rickettsia">Rickettsia</a>
 - <a href="RYNO%20-%20BL2">RYNO - BL2</a>
 - <a href="RYNO%20V">RYNO V</a>

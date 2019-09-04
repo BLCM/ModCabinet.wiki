@@ -88,6 +88,7 @@
 - <a href="Pentad">Pentad</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Powerhous%5BSeraphim%20Replacement%5D">Powerhous[Seraphim Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="Private%5BVeruc%20Replacement%5D">Private[Veruc Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
+- <a href="Puma">Puma</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Quicksilver%20v1">Quicksilver v1</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Rapier%20With%20Life%20Steal">Rapier With Life Steal</a>, by <a href="goldensun87">goldensun87</a>
 - <a href="Revolution%20-%20BL2">Revolution - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
