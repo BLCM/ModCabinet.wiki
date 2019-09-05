@@ -54,6 +54,7 @@
 - <a href="Infinite%20Air%20Boosts">Infinite Air Boosts</a>
 - <a href="Luneshine%20on%20Uniques">Luneshine on Uniques</a>
 - <a href="No%20Broken%20Chests%20Near%20Denial%20Subroutine">No Broken Chests Near Denial Subroutine</a>
+- <a href="No%20Meathunks%20Required%20for%20Lost%20Legion%20Invasion">No Meathunks Required for Lost Legion Invasion</a>
 - <a href="No%20SpyBugs%20in%20The%20Cortex">No SpyBugs in The Cortex</a>
 - <a href="Speedier%20Moon%20Buggies">Speedier Moon Buggies</a>
 - <a href="Speedier%20Stingrays">Speedier Stingrays</a>
