@@ -58,6 +58,7 @@
 - <a href="Hyperion%20Surprise">Hyperion Surprise</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Infinity%20Beyond%20-%20BL2">Infinity Beyond - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Infinity2">Infinity2</a>, by <a href="NIKITAzed">NIKITAzed</a>
+- <a href="Invader">Invader</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Irradiator">Irradiator</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
 - <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Jumpstarter">Jumpstarter</a>, by <a href="TheRealVenom">TheRealVenom</a>
