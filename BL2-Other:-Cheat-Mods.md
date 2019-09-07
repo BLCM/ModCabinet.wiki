@@ -11,6 +11,7 @@
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
 - <a href="God%20Mode">God Mode</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Neogenator%20Super%20Buff">Neogenator Super Buff</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="No%20Respec%20Cost%20-%20BL2">No Respec Cost - BL2</a>, by <a href="AngrierPat">AngrierPat</a>
@@ -18,6 +19,7 @@
 - <a href="No%20Self%20Damage%20by%20AngrierPat">No Self Damage</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Pawn%20Grenade%20-%20Enemy%20-%20Ally%20-%20Vehicle%20-%20Loot%20Spawner">Pawn Grenade - Enemy - Ally - Vehicle - Loot Spawner</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Perfect%20Anarchy">Perfect Anarchy</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="Shredifier%20Super%20Buff">Shredifier Super Buff</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TheMostOPModInExistence...">TheMostOPModInExistence...</a>, by <a href="Greem">Greem</a>
 - <a href="Unlocked%20MMORPGFPS">Unlocked MMORPGFPS</a>, by <a href="Apocalyptech">Apocalyptech</a>

@@ -31,8 +31,10 @@
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>
 - <a href="More%20Muscles">More Muscles</a>
+- <a href="Neogenator%20Super%20Buff">Neogenator Super Buff</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>
 - <a href="No%20More%20Knocking">No More Knocking</a>
+- <a href="Shredifier%20Super%20Buff">Shredifier Super Buff</a>
 - <a href="Speedier%20Sandskiffs">Speedier Sandskiffs</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>
@@ -56,6 +58,8 @@
 - <a href="No%20Broken%20Chests%20Near%20Denial%20Subroutine">No Broken Chests Near Denial Subroutine</a>
 - <a href="No%20Meathunks%20Required%20for%20Lost%20Legion%20Invasion">No Meathunks Required for Lost Legion Invasion</a>
 - <a href="No%20SpyBugs%20in%20The%20Cortex">No SpyBugs in The Cortex</a>
+- <a href="Proletarian%20Revolution%20Super%20Buff">Proletarian Revolution Super Buff</a>
+- <a href="Reogenator%20Super%20Buff">Reogenator Super Buff</a>
 - <a href="Speedier%20Moon%20Buggies">Speedier Moon Buggies</a>
 - <a href="Speedier%20Stingrays">Speedier Stingrays</a>
 - <a href="TPS%20Better%20Loot%20Mod">TPS Better Loot Mod</a>
