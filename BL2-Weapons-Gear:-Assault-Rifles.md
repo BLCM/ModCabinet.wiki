@@ -102,6 +102,7 @@
 - <a href="Shower">Shower</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sparrow%20-%20BL2">Sparrow - BL2</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Spinning%20Leaf">Spinning Leaf</a>, by <a href="Rhysand">Rhysand</a>
+- <a href="Sputnik">Sputnik</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="The%2000TheMessiah00">The 00TheMessiah00</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20assault%20rifle%20that%20used%20to%20have%20someone%27s%20name%20on%20it">The assault rifle that used to have someone&#x27;s name on it</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20DOCTOR%20LEAD">The DOCTOR LEAD</a>, by <a href="Tsunami">Tsunami</a>
