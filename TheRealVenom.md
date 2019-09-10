@@ -45,6 +45,7 @@
 - <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>
 - <a href="Jumpstarter">Jumpstarter</a>
 - <a href="Kraken">Kraken</a>
+- <a href="Leviathan">Leviathan</a>
 - <a href="Logan%27s%20Gun%20-%20Doll">Logan&#x27;s Gun - Doll</a>
 - <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>
 - <a href="Mesa">Mesa</a>
