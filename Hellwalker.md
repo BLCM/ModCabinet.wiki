@@ -31,7 +31,7 @@
 ## Description (from inside mod)
 
     By Aaron0000
-    Replaces the Striker (or some other Jakobs shotguns) with the Hellraiser from Borderlands 3.
+    Replaces the Striker (or some other Jakobs shotguns) with the Hellwalker from Borderlands 3.
     Features:
     Incendiary Damage.
     Increased damage.
