@@ -69,6 +69,7 @@
 - <a href="HeartStopper">HeartStopper</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hekk">Hekk</a>, by <a href="Kazy">Kazy</a>
+- <a href="Hellwalker">Hellwalker</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Killbot">Killbot</a>, by <a href="Dashiku">Dashiku</a>

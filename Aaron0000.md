@@ -79,6 +79,7 @@
 - <a href="Hard%20Reboot">Hard Reboot</a>
 - <a href="Health-Leech%20Moxxi%27s%20Endowment">Health-Leech Moxxi&#x27;s Endowment</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>
+- <a href="Hellwalker">Hellwalker</a>
 - <a href="Honest%20Fibbers%20-%20BL2">Honest Fibbers - BL2</a>
 - <a href="Infinity%20Beyond%20-%20BL2">Infinity Beyond - BL2</a>
 - <a href="Jakobs%20and%20Torgue%20E-Tech%20Weapons">Jakobs and Torgue E-Tech Weapons</a>
