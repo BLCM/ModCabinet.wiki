@@ -71,6 +71,7 @@
 - <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>
 - <a href="Select%20Fire">Select Fire</a>
 - <a href="Serpens">Serpens</a>
+- <a href="Shock%20Rocket">Shock Rocket</a>
 - <a href="Shower">Shower</a>
 - <a href="Skullmasher">Skullmasher</a>
 - <a href="Slaggie">Slaggie</a>

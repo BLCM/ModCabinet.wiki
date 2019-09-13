@@ -48,6 +48,7 @@
 - <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="RYNO%20-%20BL2">RYNO - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="RYNO%20V">RYNO V</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Shock%20Rocket">Shock Rocket</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="SuicideGun">SuicideGun</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Teelfron">Teelfron</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="The%20Neutron%20Star%20Launcher">The Neutron Star Launcher</a>, by <a href="Tsunami">Tsunami</a>
