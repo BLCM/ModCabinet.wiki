@@ -114,6 +114,8 @@
 - <a href="Tsunami%20by%20vwolvenn">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="Tsunami%20-%20Pearlescent%20SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Twin%20Annarki%20-%20Red%20Text%20Material%20%20%20Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
+- <a href="Vermillion%20Bird">Vermillion Bird</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Vitriolage">Vitriolage</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Witch">Witch</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="YellowJacket%20Buff-Skin">YellowJacket Buff-Skin</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Yellowjacket2.0">Yellowjacket2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

@@ -88,7 +88,9 @@
 - <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>
 - <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>
 - <a href="Vendetta">Vendetta</a>
+- <a href="Vermillion%20Bird">Vermillion Bird</a>
 - <a href="Viper%20by%20TheRealVenom">Viper</a>
+- <a href="Vitriolage">Vitriolage</a>
 - <a href="Volcano%20by%20TheRealVenom">Volcano</a>
 - <a href="Welrod">Welrod</a>
 - <a href="WH1T3%20D34TH">WH1T3 D34TH</a>
