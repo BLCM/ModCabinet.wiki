@@ -39,6 +39,7 @@
 - <a href="HAL%209001">HAL 9001</a>
 - <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>
 - <a href="Hot%20Potato">Hot Potato</a>
+- <a href="Infernal%20Blaze">Infernal Blaze</a>
 - <a href="Inferno">Inferno</a>
 - <a href="Influenza">Influenza</a>
 - <a href="Invader">Invader</a>
