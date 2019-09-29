@@ -34,6 +34,7 @@
 - <a href="Osmosis">Osmosis</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pocket%20Money">Pocket Money</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Shield%20Behavior%20Overhaul%20V1.3a%20by%20Orudeon">Shield Behavior Overhaul V1.3a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Shield%20Capacity%20Buff%20Uncapper">Shield Capacity Buff Uncapper</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Shield%20of%20Ages">Shield of Ages</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Shield%20Parts%20Spawn%20Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Shield%20Stat%20Tweaks%20V1.1%20by%20Orudeon">Shield Stat Tweaks V1.1 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

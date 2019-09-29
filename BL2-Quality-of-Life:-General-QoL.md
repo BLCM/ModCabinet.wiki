@@ -61,6 +61,7 @@
 - <a href="Rendered%20Cutscene%20Disabler">Rendered Cutscene Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Respawning%20Enemies%20And%20Allies%20-%20BL2">Respawning Enemies And Allies - BL2</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Respawning%20Loot">Respawning Loot</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Shield%20Capacity%20Buff%20Uncapper">Shield Capacity Buff Uncapper</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Shock%20and%20AUGH">Shock and AUGH</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20BL2">Shorter Fast Travel Waiting Time v1.0.0 - BL2</a>, by <a href="Astor">Astor</a>
