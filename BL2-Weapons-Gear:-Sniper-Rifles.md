@@ -81,6 +81,7 @@
 - <a href="Ranger">Ranger</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
+- <a href="Remove%20ADS%20Sway%20on%20Hot%20Mama">Remove ADS Sway on Hot Mama</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION%20by%20Reclaimer%20Shawn">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>

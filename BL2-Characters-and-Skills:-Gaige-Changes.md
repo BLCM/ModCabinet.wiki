@@ -20,6 +20,7 @@
 - <a href="Potent%20as%20a%20Pony%20Change">Potent as a Pony Change</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Rationaliest%20Anarchist">Rationaliest Anarchist</a>, by <a href="mopioid">mopioid</a>
 - <a href="RationalSMASHer">RationalSMASHer</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Remove%20ADS%20Sway%20on%20Hot%20Mama">Remove ADS Sway on Hot Mama</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Roboteers%20Boost%20Deathtrap">Roboteers Boost Deathtrap</a>, by <a href="Kazy">Kazy</a>
 - <a href="Shock%20Storm%20Change">Shock Storm Change</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Slag%20Make%20it%20Sparkle">Slag Make it Sparkle</a>, by <a href="AngrierPat">AngrierPat</a>
