@@ -9,3 +9,4 @@
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">TPS - Bank &amp; Backpack Space Activator (Part 1)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">TPS - Bank &amp; Backpack Space Customizer (Part 2)</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="TPS%20-%20Uncapped%20Pause%20%20%20Main%20Menu%20Settings">TPS - Uncapped Pause / Main Menu Settings</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="TPS%20Red%20Text%20Explainer">TPS Red Text Explainer</a>, by <a href="Apocalyptech">Apocalyptech</a>

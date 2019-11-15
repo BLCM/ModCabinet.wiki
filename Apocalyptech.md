@@ -74,6 +74,7 @@
 - <a href="TPS%20Mega%20TimeSaver%20XL">TPS Mega TimeSaver XL</a>
 - <a href="TPS%20Movement%20Speed%20Cheats">TPS Movement Speed Cheats</a>
 - <a href="TPS%20No%20Wasted%20COMs">TPS No Wasted COMs</a>
+- <a href="TPS%20Red%20Text%20Explainer">TPS Red Text Explainer</a>
 - <a href="TPS%20Skinpool%20Reassignments">TPS Skinpool Reassignments</a>
 - <a href="TPS%20Sorted%20Fast%20Travel">TPS Sorted Fast Travel</a>
 
