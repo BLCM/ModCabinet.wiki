@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 29, 2019
+**Last Updated:** November 18, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>, <a href="BL2%20Other%3A%20Joke%20Mods">Joke Mods</a>
 
@@ -73,7 +73,7 @@ It can also be found wherever a Mongol might have otherwise been found.
 
 ## Description (from inside mod)
 
-    BL2 Happy Horizontal People Transporter v1.0.1
+    BL2 Happy Horizontal People Transporter v1.0.2
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -87,6 +87,11 @@ It can also be found wherever a Mongol might have otherwise been found.
 
 
 ## Changelog
+
+**v1.0.2** - November 18, 2019
+* Explicitly lock the main projectile to its intended speed, in case the user has
+a mod enabled which alters it (such as my Faster Rockets and Gyrojets mod).  That
+way there'll at least be an overwrite alert in BLCMM.
 
 **v1.0.1** - July 29, 2019
 * Changed name to include `BL2`, so there's no confusion between this and
