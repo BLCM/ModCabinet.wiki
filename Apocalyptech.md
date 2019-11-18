@@ -69,6 +69,7 @@
 - <a href="TPS%20Container%20TimeSaver%20XL">TPS Container TimeSaver XL</a>
 - <a href="TPS%20Early%20Bloomer">TPS Early Bloomer</a>
 - <a href="TPS%20Expanded%20Legendary%20Pools">TPS Expanded Legendary Pools</a>
+- <a href="TPS%20Faster%20Rockets%20and%20Gyrojets">TPS Faster Rockets and Gyrojets</a>
 - <a href="TPS%20Happy%20Horizontal%20People%20Transporter">TPS Happy Horizontal People Transporter</a>
 - <a href="TPS%20Improved%20Hyperion%20Stabilizers">TPS Improved Hyperion Stabilizers</a>
 - <a href="TPS%20Invulnerable%20Escortees">TPS Invulnerable Escortees</a>
