@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** November 17, 2019
+**Last Updated:** November 18, 2019
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Brand%20Overhauls">Brand Overhauls</a>, <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
@@ -55,6 +55,7 @@ that's been given a bit of a boost:
 * Bunny
 * Carnage
 * Hive
+* KerBlaster
 * Landscaper
 * Mongol
 * Norfleet
@@ -75,7 +76,7 @@ but I have never been one to shy away from OP gear.
 
 ## Description (from inside mod)
 
-    BL2 Faster Rockets and Gyrojets v1.0.0
+    BL2 Faster Rockets and Gyrojets v1.0.1
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -90,6 +91,10 @@ but I have never been one to shy away from OP gear.
 
 
 ## Changelog
+
+**v1.0.1**, November 18, 2019:
+* Fixed an organizational error where the KerBlaster change wasn't in its
+own category
 
 **v1.0.0**, November 17, 2019:
 * Initial public release
