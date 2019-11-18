@@ -17,6 +17,7 @@
 - <a href="BL2%20Early%20Bloomer">BL2 Early Bloomer</a>
 - <a href="BL2%20Expanded%20Legendary%20Pools">BL2 Expanded Legendary Pools</a>
 - <a href="BL2%20Fast%20Travel%20TimeSaver%20XL">BL2 Fast Travel TimeSaver XL</a>
+- <a href="BL2%20Faster%20Rockets%20and%20Gyrojets">BL2 Faster Rockets and Gyrojets</a>
 - <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>
 - <a href="BL2%20Invulnerable%20Escortees">BL2 Invulnerable Escortees</a>

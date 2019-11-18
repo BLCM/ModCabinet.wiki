@@ -9,6 +9,7 @@
 - <a href="BadassasaurusRex">BadassasaurusRex</a>, by <a href="Greem">Greem</a>
 - <a href="Berrigan">Berrigan</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL10">BL10</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
+- <a href="BL2%20Faster%20Rockets%20and%20Gyrojets">BL2 Faster Rockets and Gyrojets</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Burst-Fire%20Rockets%20-%20BL2">Burst-Fire Rockets - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>

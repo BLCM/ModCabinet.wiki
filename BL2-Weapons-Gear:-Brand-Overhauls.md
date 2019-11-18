@@ -6,6 +6,7 @@
 - <a href="Atlas%20Reborn%20-%20BL2">Atlas Reborn - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bandit%20Brand%20Tweaks%20V1.21%20by%20Orudeon">Bandit Brand Tweaks V1.21 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="BL1%20Style%20Classic%20Jakob%20ShotgunsV1">BL1 Style Classic Jakob ShotgunsV1</a>, by <a href="NB55NB">NB55NB</a>
+- <a href="BL2%20Faster%20Rockets%20and%20Gyrojets">BL2 Faster Rockets and Gyrojets</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Dahl%20Brand%20Tweaks%20V1.2%20by%20Orudeon">Dahl Brand Tweaks V1.2 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Dahl%20Shotgun%20Snipers">Dahl Shotgun Snipers</a>, by <a href="Checometer">Checometer</a>
