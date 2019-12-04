@@ -15,6 +15,7 @@
 - <a href="Better%20Progression%20In%20Digistruct%20Peak">Better Progression In Digistruct Peak</a>
 - <a href="BL1%20Chest%20Farm%20Recreation">BL1 Chest Farm Recreation</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>
+- <a href="Border%20Disputes">Border Disputes</a>
 - <a href="Compact%20Sanctuary">Compact Sanctuary</a>
 - <a href="Custom%20Fast%20Travel%20Farms">Custom Fast Travel Farms</a>
 - <a href="Customizable%20Player%20Audio%20Muter">Customizable Player Audio Muter</a>

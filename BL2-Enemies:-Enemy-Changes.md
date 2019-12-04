@@ -5,6 +5,7 @@
 
 - <a href="Better%20Enemy%20Shields%20%5BFilterTool%5D">Better Enemy Shields [FilterTool]</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="BL2%20Cold%20Dead%20Hands">BL2 Cold Dead Hands</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Border%20Disputes">Border Disputes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Enemy%20Regen">Enemy Regen</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="God-Liath%20to%20Absolute%20Unit">God-Liath to Absolute Unit</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="GrenadeResistance%20%28from%20All%28hotfix%29%20v3.txt%29">GrenadeResistance (from All(hotfix) v3.txt)</a>, by <a href="theNocturni">theNocturni</a>
