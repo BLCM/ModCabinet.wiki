@@ -1,8 +1,8 @@
-# Player HUD Element Remover
+# Player HUD Element Remover - Version 1.1
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** April 18, 2019
+**Last Updated:** December 03, 2019
 
 **In Categories:** <a href="BL2%20Quality%20of%20Life%3A%20UI%20QoL%20Changes">UI QoL Changes</a>
 
@@ -37,12 +37,12 @@
 ## Description (from inside mod)
 
     Mod written by GitHub: Our Lord And Savior Gabe Newell / Nexus Mods: OB4MA
-    This mod simply allows you to toggle off various parts of your HUD.
+    This mod simply allows you to toggle off various parts of your HUD and now crosshairs.
     
     Customize portions of your HUD that you would like to disable outright.
     
-    Don't want to see your level and class mod name either? No problem.
+    Tired of reload messages or fight for your life health bars?
+    Don't want to see your level and class mod name either?
     If you are level 72 and don't care to see your XP Bar, no problem.
-    Tired of reload messages or fight for your life health bars? No problem.
     
-    This really can disable just about everything on your HUD without screwing functionality of anything like ToggleHUD.
+    This really can disable just about everything on your HUD without screwing functionality of anything like ToggleHUD does.
