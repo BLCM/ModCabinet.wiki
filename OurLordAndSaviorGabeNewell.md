@@ -54,6 +54,7 @@
 - <a href="Respawning%20Enemies%20And%20Allies%20-%20TPS">Respawning Enemies And Allies - TPS</a>
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">TPS - Bank &amp; Backpack Space Activator (Part 1)</a>
 - <a href="TPS%20-%20Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">TPS - Bank &amp; Backpack Space Customizer (Part 2)</a>
+- <a href="TPS%20-%20Player%20HUD%20Element%20Remover">TPS - Player HUD Element Remover</a>
 - <a href="TPS%20-%20Respawning%20Loot">TPS - Respawning Loot</a>
 - <a href="TPS%20-%20Uncapped%20Pause%20%20%20Main%20Menu%20Settings">TPS - Uncapped Pause / Main Menu Settings</a>
 
