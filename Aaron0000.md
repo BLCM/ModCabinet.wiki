@@ -51,6 +51,7 @@
 - <a href="Customizable%20Boosted%20Characters">Customizable Boosted Characters</a>
 - <a href="Cyber%20Eagle">Cyber Eagle</a>
 - <a href="Darlin%27%20-%20BL2">Darlin&#x27; - BL2</a>
+- <a href="Deathless">Deathless</a>
 - <a href="Defense-Boosting%20Assault%20Rifle%20Accessory%20-%20BL2">Defense-Boosting Assault Rifle Accessory - BL2</a>
 - <a href="Defiler%20by%20Aaron0000%20-%20BL2">Defiler - BL2</a>
 - <a href="Deliverence%20Alternative">Deliverence Alternative</a>

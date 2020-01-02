@@ -15,6 +15,7 @@
 - <a href="Breath_%26_Blood_of_Terra_Rarity">Breath_&amp;_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ChaoticNeutralRelic">ChaoticNeutralRelic</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="CommandoRELIC">CommandoRELIC</a>, by <a href="Nytimz">Nytimz</a>
+- <a href="Deathless">Deathless</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Health-Leech%20Moxxi%27s%20Endowment">Health-Leech Moxxi&#x27;s Endowment</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Heart%20of%20the%20Ancients">Heart of the Ancients</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="HeartOfTheTardisRelic">HeartOfTheTardisRelic</a>, by <a href="Zma">Zma</a>
