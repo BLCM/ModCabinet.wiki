@@ -30,7 +30,7 @@
 
 ## Description (from inside mod)
 
-    By Aaron0000
+    By Aaron0000 (and thanks to apocalyptech for figuring out the Overcompensator's ammo-chance stuff)
     Turns the Overcompensator into the One Pump Chump from Borderlands 3.
     Features:
     Fires a single, high damage and highly accurate bullet.
