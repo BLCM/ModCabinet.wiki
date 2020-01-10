@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** September 10, 2019
+**Last Updated:** January 10, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
@@ -44,5 +44,5 @@
 ## Screenshots
 
 
-[![screenshot](https://imgur.com/lMfb2ae.jpg)](https://imgur.com/lMfb2ae.jpg)
+[![screenshot](https://imgur.com/lN7Ajyi.jpg)](https://imgur.com/lN7Ajyi.jpg)
 

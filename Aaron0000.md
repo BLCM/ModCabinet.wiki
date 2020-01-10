@@ -107,6 +107,7 @@
 - <a href="Ol%27%20Painful">Ol&#x27; Painful</a>
 - <a href="Old%20Hyperion">Old Hyperion</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>
+- <a href="One%20Pump%20Chump">One Pump Chump</a>
 - <a href="Orphan%20Blinger">Orphan Blinger</a>
 - <a href="Osmosis">Osmosis</a>
 - <a href="OverpowerLevelBonuses">OverpowerLevelBonuses</a>
