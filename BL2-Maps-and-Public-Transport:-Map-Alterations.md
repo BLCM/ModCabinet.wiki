@@ -13,7 +13,7 @@
 - <a href="Compact%20Sanctuary">Compact Sanctuary</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="DexiEridiumFix">DexiEridiumFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Disable_Boundary_Turrets%20-%20BL2">Disable_Boundary_Turrets - BL2</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Farming%20Uranus">Farming Uranus</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Farming%20Uranus%20-%20Version%201.1">Farming Uranus - Version 1.1</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Firing%20Range%20Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="no%20more%20barrels">no more barrels</a>, by <a href="Ethel">Ethel</a>

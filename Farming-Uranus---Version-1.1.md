@@ -1,8 +1,8 @@
-# Farming Uranus
+# Farming Uranus - Version 1.1
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** December 03, 2019
+**Last Updated:** January 14, 2020
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>
 
@@ -38,6 +38,6 @@
 
     Mod written by GitHub: Our Lord And Savior Gabe Newell / Nexus Mods: OB4MA
     
-    This mod makes Uranus respawn every 100 seconds, his body disappears right away so you can loot, when he respawns he is neutral so he doesn't kill you while looting.
+    This mod makes Uranus respawn every 100 seconds by default, his body disappears right away so you can loot, when he respawns he is neutral so he doesn't kill you while looting.
     I added more vending machines around his arena and you can teleport directly to his arena from any available fast travel method.
     The fast travel is listed as "Uranus" under the Fight For Sanctuary category.

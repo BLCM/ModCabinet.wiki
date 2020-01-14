@@ -19,7 +19,7 @@
 - <a href="Compact%20Sanctuary">Compact Sanctuary</a>
 - <a href="Custom%20Fast%20Travel%20Farms">Custom Fast Travel Farms</a>
 - <a href="Customizable%20Player%20Audio%20Muter">Customizable Player Audio Muter</a>
-- <a href="Farming%20Uranus">Farming Uranus</a>
+- <a href="Farming%20Uranus%20-%20Version%201.1">Farming Uranus - Version 1.1</a>
 - <a href="God-Liath%20to%20Absolute%20Unit">God-Liath to Absolute Unit</a>
 - <a href="Gunless%20Unique%20Drop%20Sound%20Notifier">Gunless Unique Drop Sound Notifier</a>
 - <a href="Head%20And%20Skin%20Usability%20Unlocker">Head And Skin Usability Unlocker</a>
