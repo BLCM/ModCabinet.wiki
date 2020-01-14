@@ -62,6 +62,7 @@
 - <a href="Earlier%20Missions">Earlier Missions</a>
 - <a href="Electrum">Electrum</a>
 - <a href="Entendre">Entendre</a>
+- <a href="Face-puncher">Face-puncher</a>
 - <a href="Fast%20Talker">Fast Talker</a>
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>
 - <a href="FiringMode-Free-er-Upper">FiringMode-Free-er-Upper</a>
