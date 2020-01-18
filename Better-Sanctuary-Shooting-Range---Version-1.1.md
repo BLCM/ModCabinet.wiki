@@ -1,4 +1,4 @@
-# Better Sanctuary Shooting Range
+# Better Sanctuary Shooting Range - Version 1.1
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 

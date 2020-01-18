@@ -6,7 +6,7 @@
 - <a href="Always%20Active%20Friendship%20Gulag%20Searchlights">Always Active Friendship Gulag Searchlights</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Arena%20Overhauls">Arena Overhauls</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Better%20Progression%20In%20Digistruct%20Peak">Better Progression In Digistruct Peak</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
-- <a href="Better%20Sanctuary%20Shooting%20Range">Better Sanctuary Shooting Range</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.1">Better Sanctuary Shooting Range - Version 1.1</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BL1%20Chest%20Farm%20Recreation">BL1 Chest Farm Recreation</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BL2%20Mega%20TimeSaver%20XL">BL2 Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
