@@ -34,6 +34,7 @@
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
+- <a href="Explodinator">Explodinator</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Fatal%20Attraction">Fatal Attraction</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>

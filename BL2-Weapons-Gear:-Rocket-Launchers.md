@@ -12,6 +12,7 @@
 - <a href="BL2%20Faster%20Rockets%20and%20Gyrojets">BL2 Faster Rockets and Gyrojets</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Happy%20Horizontal%20People%20Transporter">BL2 Happy Horizontal People Transporter</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Burst-Fire%20Rockets%20-%20BL2">Burst-Fire Rockets - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Carpet%20Cleaner">Carpet Cleaner</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="chopperhopper">chopperhopper</a>, by <a href="Laxlife">Laxlife</a>
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>

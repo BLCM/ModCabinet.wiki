@@ -122,7 +122,9 @@
 - <a href="Splitters">Splitters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Strax">Strax</a>, by <a href="Zma">Zma</a>
 - <a href="Striker%202.0">Striker 2.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
+- <a href="Striker%203.0">Striker 3.0</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Super%20Shotgun">Super Shotgun</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Swarm">Swarm</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="SwarmV2">SwarmV2</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="SwitchIt">SwitchIt</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Swordsplosion">Swordsplosion</a>, by <a href="Rhysand">Rhysand</a>

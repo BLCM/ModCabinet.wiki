@@ -60,6 +60,7 @@
 - <a href="Influenza">Influenza</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Instant%20Spiniguns">Instant Spiniguns</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Interchanger">Interchanger</a>, by <a href="Dashiku">Dashiku</a>
+- <a href="Interdictor">Interdictor</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Iron%20Bear">Iron Bear</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Jakobs%20Clockwork%20Rifles">Jakobs Clockwork Rifles</a>, by <a href="Coleby">Coleby</a>
 - <a href="Killer%20Wasp">Killer Wasp</a>, by <a href="Tifa">Tifa</a>

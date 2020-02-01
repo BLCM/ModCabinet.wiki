@@ -9,11 +9,15 @@
 
 - <a href="Agony">Agony</a>
 - <a href="Broomstick">Broomstick</a>
+- <a href="Carpet%20Cleaner">Carpet Cleaner</a>
 - <a href="Cheater">Cheater</a>
 - <a href="Chomp">Chomp</a>
 - <a href="Dracula">Dracula</a>
+- <a href="Explodinator">Explodinator</a>
 - <a href="G18">G18</a>
+- <a href="Get%20paid%20to%20die">Get paid to die</a>
 - <a href="Guerrilla">Guerrilla</a>
+- <a href="Interdictor">Interdictor</a>
 - <a href="Kitten%20Buff">Kitten Buff</a>
 - <a href="Legendary%20Gunner">Legendary Gunner</a>
 - <a href="LegendaryDemoman">LegendaryDemoman</a>
@@ -23,6 +27,8 @@
 - <a href="No%20Self%20Damage%20by%20silverxpenguin">No Self Damage</a>
 - <a href="Revelation%20by%20silverxpenguin">Revelation</a>
 - <a href="Striker%202.0">Striker 2.0</a>
+- <a href="Striker%203.0">Striker 3.0</a>
+- <a href="Swarm">Swarm</a>
 - <a href="Teelfron">Teelfron</a>
 - <a href="Unforgiven%20Masher">Unforgiven Masher</a>
 

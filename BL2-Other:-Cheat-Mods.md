@@ -9,6 +9,7 @@
 - <a href="Cheaper%20Gambling">Cheaper Gambling</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
+- <a href="Get%20paid%20to%20die">Get paid to die</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="God%20Mode">God Mode</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="Neogenator%20Super%20Buff">Neogenator Super Buff</a>, by <a href="Apocalyptech">Apocalyptech</a>
