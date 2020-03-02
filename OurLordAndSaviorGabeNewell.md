@@ -13,7 +13,7 @@
 - <a href="Bank%20%26%20Backpack%20Space%20Activator%20%28Part%201%29">Bank &amp; Backpack Space Activator (Part 1)</a>
 - <a href="Bank%20%26%20Backpack%20Space%20Customizer%20%28Part%202%29">Bank &amp; Backpack Space Customizer (Part 2)</a>
 - <a href="Better%20Progression%20In%20Digistruct%20Peak">Better Progression In Digistruct Peak</a>
-- <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.1">Better Sanctuary Shooting Range - Version 1.1</a>
+- <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.2">Better Sanctuary Shooting Range - Version 1.2</a>
 - <a href="BL1%20Chest%20Farm%20Recreation">BL1 Chest Farm Recreation</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>
 - <a href="Border%20Disputes">Border Disputes</a>

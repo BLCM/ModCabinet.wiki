@@ -9,7 +9,7 @@
 - <a href="ARPG%20Style%20Loot%20Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Auto%20Trash%20%20%20Favorite%20Items">Auto Trash / Favorite Items</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
-- <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.1">Better Sanctuary Shooting Range - Version 1.1</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.2">Better Sanctuary Shooting Range - Version 1.2</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BL1_Boundary_Turrets">BL1_Boundary_Turrets</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="BL2%20Container%20TimeSaver%20XL">BL2 Container TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
