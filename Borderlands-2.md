@@ -9,6 +9,7 @@ Categories:
   - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Scaling%20Changes">Scaling Changes</a>
   - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Elements%20and%20Damage%20Types">Elements and Damage Types</a>
   - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
+  - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Currencies">Currencies</a>
   - <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 - Characters and Skills
   - <a href="BL2%20Characters%20and%20Skills%3A%20Full%20Character%20Overhauls">Full Character Overhauls</a>

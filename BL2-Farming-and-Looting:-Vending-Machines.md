@@ -7,6 +7,7 @@
 - <a href="BL1%20Vendors">BL1 Vendors</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Cheaper%20Black%20Market">Cheaper Black Market</a>, by <a href="Coleby">Coleby</a>
 - <a href="Cobra%20in%20Torgue%20Machine">Cobra in Torgue Machine</a>, by <a href="Alex">Alex</a>
+- <a href="Economy%20Fixes%20%26%20Improvements">Economy Fixes &amp; Improvements</a>, by <a href="Seud">Seud</a>
 - <a href="EZAmmoVendors">EZAmmoVendors</a>, by <a href="Ethel">Ethel</a>
 - <a href="Firing%20Range%20Vendors">Firing Range Vendors</a>, by <a href="Ethel">Ethel</a>
 - <a href="Hotfixes%20%28from%20Vendor%2B%20v2.2.txt%29%20by%20theNocturni">Hotfixes (from Vendor+ v2.2.txt)</a>, by <a href="theNocturni">theNocturni</a>
@@ -15,6 +16,7 @@
 - <a href="MakeVendorsGreatAgain2017">MakeVendorsGreatAgain2017</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="OPWeaponVendors">OPWeaponVendors</a>, by <a href="Greem">Greem</a>
+- <a href="Price%20Calculation%20Fixes%20-%20BL2">Price Calculation Fixes - BL2</a>, by <a href="Seud">Seud</a>
 - <a href="Quicker%20Shop%20Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>
 - <a href="RefillVendors">RefillVendors</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Seraph%20Vendor%20Compat%20Fix">Seraph Vendor Compat Fix</a>, by <a href="Ethel">Ethel</a>
