@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** July 27, 2019
+**Last Updated:** May 22, 2020
 
 **In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -78,7 +78,7 @@ full details of how you've got it configured, and I can take a look.
 
 ## Description (from inside mod)
 
-    BL2 Cold Dead Hands v1.1.4
+    BL2 Cold Dead Hands v1.1.5
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -95,7 +95,14 @@ full details of how you've got it configured, and I can take a look.
 
 ## Changelog
 
-**v1.1.4** - July 27, 2019:
+**v1.1.5** - May 22, 2020:
+* Ensure that health vending machines in Southern Shelf always contain a few
+shields, for the mission "Shielded Favors."  (Fully compatible with Jim
+Raven's MakeVendorsGreatAgain and theNocturni's Vendor+, mostly compatible
+with SirUmnei's COM Overhaul Pack and Koby's Vendors Enhanced, incompatible
+with Jim Raven's BL1 Vendors and Seud's Economy Fixes & Improvements.)
+
+**v1.1.4** - July 27, 2019 (commit `14f8d9ee75858a0f49d0c54fc38939cb37f022ba`):
 * Fixed the Fire Drill so that it doesn't disappear from your inventory
 between runs.
 
