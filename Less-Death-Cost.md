@@ -1,8 +1,8 @@
 # Less Death Cost
 
-**Author:** <a href="AngrierPat">AngrierPat</a>
+**Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** July 02, 2017
+**Last Updated:** June 28, 2020
 
 **In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/Less%20Death%20Cost">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AutumnWitch/Quality%20of%20life%20changes/Less%20Death%20Cost">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Quality%20of%20life%20changes">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,4 +32,4 @@
 
 Lowers the cost of being revived after death to 1% of current money from 7%.
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/Quality%20of%20life%20changes/rEAdmE.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Quality%20of%20life%20changes/rEAdmE.md)

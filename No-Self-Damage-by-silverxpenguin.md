@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="No%20Self%20Damage%20by%20AngrierPat">No Self Damage</a>, by AngrierPat
+- <a href="No%20Self%20Damage%20by%20AutumnWitch">No Self Damage</a>, by AutumnWitch
 
 
 ## Download Methods

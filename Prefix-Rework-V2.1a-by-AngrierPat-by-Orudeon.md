@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by AngrierPat
+- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AutumnWitch">Prefix Rework V2.1a by AngrierPat</a>, by AutumnWitch
 
 
 ## Download Methods

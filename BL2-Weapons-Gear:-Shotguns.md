@@ -67,7 +67,7 @@
 - <a href="HAL">HAL</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="HAL%209001">HAL 9001</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Hammer%20-%20BL2">Hammer - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="HeartStopper">HeartStopper</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="HeartStopper">HeartStopper</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hekk">Hekk</a>, by <a href="Kazy">Kazy</a>
 - <a href="Hellwalker">Hellwalker</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -85,7 +85,7 @@
 - <a href="Moonface">Moonface</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Nemesis%20by%20Sku11k1d1998">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="New%20Gun">New Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Newfoundlands">Newfoundlands</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Newfoundlands">Newfoundlands</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Night%20Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="One%20Pump%20Chump">One Pump Chump</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="OokaTikiOokaTiki">OokaTikiOokaTiki</a>, by <a href="ozay3444">ozay3444</a>

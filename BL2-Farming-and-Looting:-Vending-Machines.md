@@ -17,7 +17,7 @@
 - <a href="Manufacturer%20Sorted%20Vending%20Machines">Manufacturer Sorted Vending Machines</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="OPWeaponVendors">OPWeaponVendors</a>, by <a href="Greem">Greem</a>
 - <a href="Price%20Calculation%20Fixes%20-%20BL2">Price Calculation Fixes - BL2</a>, by <a href="Seud">Seud</a>
-- <a href="Quicker%20Shop%20Resets">Quicker Shop Resets</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Quicker%20Shop%20Resets">Quicker Shop Resets</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="RefillVendors">RefillVendors</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Seraph%20Vendor%20Compat%20Fix">Seraph Vendor Compat Fix</a>, by <a href="Ethel">Ethel</a>
 - <a href="Seraphs%20Sell%20for%20Crystals%20V1.0%20by%20Mike">Seraphs Sell for Crystals V1.0 by Mike</a>, by <a href="Orudeon">Orudeon</a>

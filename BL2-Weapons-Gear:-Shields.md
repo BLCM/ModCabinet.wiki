@@ -13,12 +13,12 @@
 - <a href="Better%20Boom%20Blaster">Better Boom Blaster</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="BetterBlackHoleAndImpaler">BetterBlackHoleAndImpaler</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Boss%20Rush">Boss Rush</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="CandyBag">CandyBag</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="CandyBag">CandyBag</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Continuous%20amp%20drain">Continuous amp drain</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="CorrosiveFOTFH">CorrosiveFOTFH</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="CorrosiveThumper">CorrosiveThumper</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Divergence%20%281340%20Shield%20Replacer%29">Divergence (1340 Shield Replacer)</a>, by <a href="Freya">Freya</a>
-- <a href="Electro">Electro</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Electro">Electro</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Feral%20Rage%20%28Order%29">Feral Rage (Order)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="FireThumper">FireThumper</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Ghostrider%20%28from%20Ghostrider.txt%29">Ghostrider (from Ghostrider.txt)</a>, by <a href="WarMocK">WarMocK</a>
@@ -28,7 +28,7 @@
 - <a href="Inferno">Inferno</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Jakobs%20Order">Jakobs Order</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="JavaPowerhouse">JavaPowerhouse</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="ModPack">ModPack</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="ModPack">ModPack</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Moxxi%20Shield">Moxxi Shield</a>, by <a href="Robeth">Robeth</a>
 - <a href="OPSham">OPSham</a>, by <a href="Greem">Greem</a>
 - <a href="Osmosis">Osmosis</a>, by <a href="Aaron0000">Aaron0000</a>

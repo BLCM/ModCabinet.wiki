@@ -24,7 +24,7 @@
 - <a href="Monster%20of%20the%20Seraphs">Monster of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Profanity%20of%20the%20Seraphs">Profanity of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Relic%20Overhaul%20V1.1b%20by%20Orudeon">Relic Overhaul V1.1b by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
-- <a href="StoneMask">StoneMask</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="StoneMask">StoneMask</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="The%20Replenisher">The Replenisher</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="TheTaestingRelic">TheTaestingRelic</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="VaultHunter">VaultHunter</a>, by <a href="Shadowevil">Shadowevil</a>

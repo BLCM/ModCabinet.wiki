@@ -33,7 +33,7 @@
 - <a href="patch%20by%20Aaron0000%20-%20BL2">patch - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pistol%20Double%20Accessory%20Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AngrierPat">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20AutumnWitch">Prefix Rework V2.1a by AngrierPat</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20Orudeon">Prefix Rework V2.1a by AngrierPat</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="RarityChanges%20by%20Greem">RarityChanges</a>, by <a href="Greem">Greem</a>
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>

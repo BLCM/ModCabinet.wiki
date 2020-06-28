@@ -108,7 +108,7 @@
 - <a href="The%20SUNSPOLSION%21">The SUNSPOLSION!</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheFairyBluster">TheFairyBluster</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Thunderfire">Thunderfire</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="TinglingSensation">TinglingSensation</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="TinglingSensation">TinglingSensation</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Troika">Troika</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Tsunami%20by%20vwolvenn">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>

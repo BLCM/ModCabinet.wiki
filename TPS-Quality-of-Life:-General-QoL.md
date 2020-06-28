@@ -10,7 +10,7 @@
 - <a href="More%20Pick-Up%20Radius%20v1.0.0">More Pick-Up Radius v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No%20More%20Fast%20Travel%20Animation%20v1.0.0">No More Fast Travel Animation v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="No%20More%20Reload%20Messages%20v1.0.0">No More Reload Messages v1.0.0</a>, by <a href="Astor">Astor</a>
-- <a href="No%20Respec%20Cost%20-%20TPS">No Respec Cost - TPS</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="No%20Respec%20Cost%20-%20TPS">No Respec Cost - TPS</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Removes%20Muffle%20From%20vaccum">Removes Muffle From vaccum</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Respawnable%20Excalibastard">Respawnable Excalibastard</a>, by <a href="Freya">Freya</a>
 - <a href="Respawning%20Enemies%20And%20Allies%20-%20TPS">Respawning Enemies And Allies - TPS</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

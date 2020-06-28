@@ -1,8 +1,8 @@
 # ModPack
 
-**Author:** <a href="AngrierPat">AngrierPat</a>
+**Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** July 24, 2017
+**Last Updated:** June 28, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AutumnWitch/HeadHunter%20Mods/AngrierPat%27s%20HH%20Mod%20Pack">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/HeadHunter%20Mods">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -32,7 +32,7 @@
 
 
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AngrierPat/HeadHunter%20Mods/Readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/HeadHunter%20Mods/Readme.md)
 
 ## Description (from inside mod)
 

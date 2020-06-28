@@ -16,7 +16,7 @@
 - <a href="no%20bore%20noise">no bore noise</a>, by <a href="Ethel">Ethel</a>
 - <a href="NoLines">NoLines</a>, by <a href="Robeth">Robeth</a>
 - <a href="PsychoPatch">PsychoPatch</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="silent%20amps">silent amps</a>, by <a href="Ethel">Ethel</a>
 - <a href="Splash%20v2.1">Splash v2.1</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="StVBlindness">StVBlindness</a>, by <a href="soze">soze</a>

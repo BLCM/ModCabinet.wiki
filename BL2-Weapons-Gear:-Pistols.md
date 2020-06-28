@@ -153,4 +153,4 @@
 - <a href="WingBoy">WingBoy</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="X-23%20%28Law%29">X-23 (Law)</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Ye%20Oldy%20Getting%20Around%20Pistol">Ye Oldy Getting Around Pistol</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="YippeeKiYay">YippeeKiYay</a>, by <a href="AngrierPat">AngrierPat</a>
+- <a href="YippeeKiYay">YippeeKiYay</a>, by <a href="AutumnWitch">AutumnWitch</a>
