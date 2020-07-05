@@ -31,5 +31,6 @@
 ## README
 
     Swaped Gaige and DTs health stat bonuses.
+    Logic: Gaige doesnt need the hp boost as much because of her many shield synergies, but DT benifits heavily with the added heath.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/reAdMe.me)

@@ -30,6 +30,6 @@
 
 ## README
 
-
+    Increased chance per point from 4% to 6%.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/reAdMe.me)

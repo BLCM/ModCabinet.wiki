@@ -30,6 +30,8 @@
 
 ## README
 
-
+    Changed Shock Storm from procing on Crit kill to procing on shock damage kill.
+    This allows Shock Storm to "chain" due to the skill itself doing shock damage.
+    DT can also prock Shock Storm when he kills.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/reAdMe.me)

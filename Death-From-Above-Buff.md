@@ -34,6 +34,6 @@
     Increased the radius from 500 to 750.
     Added a Stagger effect.
     Changed the damage type from Explosive to Shock.
-    Increased the Cooldown from 2s to 5s.
+    Increased the Cooldown from 2s to 5s to prevent accidental loss of stacks.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/reAdMe.me)
