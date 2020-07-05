@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
@@ -46,7 +46,7 @@ The Stone Mask can be seen [here](https://cdn.discordapp.com/attachments/2975671
     But at a grave cost
     DPS stats significantly improved, at the cost of health
     Kill lesser beings to survive, or perish in the sun
-    Thought up by AngrierPat, coded my SirUmnei
+    Thought up by AutumnWitch, coded my SirUmnei
 
 
 ## Screenshots

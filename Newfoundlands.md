@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
@@ -41,7 +41,7 @@ The Newfoundlands can be seen [here](https://cdn.discordapp.com/attachments/2975
     Newfoundlands
     Replaces the Deliverance
     Now drops from The Waddle Gobbler
-    Created by AngrierPat
+    Created by AutumnWitch
     Assistance from the_Nocturni
 
 

@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shotguns">Shotguns</a>
 
@@ -44,7 +44,7 @@ The Heart Stopper has 2 skins, [Light](https://images.discordapp.net/attachments
     Now drops from The Goliath Couple
     Moxxi got the Newly Weds some of her own 'custom guns'
     The Couple can also drop other Moxxi Weapons (no grog)
-    Created by AngrierPat
+    Created by AutumnWitch
 
 
 ## Screenshots

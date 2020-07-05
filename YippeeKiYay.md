@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
@@ -42,7 +42,7 @@ The Yippee Ki Yay can be seen [here](https://cdn.discordapp.com/attachments/2975
     Replaces the Veritas
     Low Base damage but high firerate and crit bonus
     Now drops from The Snowman, and the Loot Train
-    Created by AngrierPat
+    Created by AutumnWitch
 
 
 ## Screenshots

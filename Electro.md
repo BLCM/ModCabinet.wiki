@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
@@ -44,7 +44,7 @@ The Electro can be seen [here](https://cdn.discordapp.com/attachments/2975671363
     Now drops from Sparky, Son of Flynt
     Become a little more than immune to shock damage
     Goes well with the Tingling Sensation
-    Created by AngrierPat
+    Created by AutumnWitch
 
 
 ## Screenshots

@@ -28,7 +28,6 @@
 - <a href="Inferno">Inferno</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Jakobs%20Order">Jakobs Order</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="JavaPowerhouse">JavaPowerhouse</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="ModPack">ModPack</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Moxxi%20Shield">Moxxi Shield</a>, by <a href="Robeth">Robeth</a>
 - <a href="OPSham">OPSham</a>, by <a href="Greem">Greem</a>
 - <a href="Osmosis">Osmosis</a>, by <a href="Aaron0000">Aaron0000</a>

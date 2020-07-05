@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
@@ -45,7 +45,7 @@
     Blue Candy- Ammo Regen and Melee Knockback
     Green Candy- Health Regen
     Yellow Candy- Movespeed and Reload Boost
-    Created by AngrierPat, with help from the_Nocturni and MIKE
+    Created by AutumnWitch, with help from the_Nocturni and MIKE
 
 
 ## Screenshots

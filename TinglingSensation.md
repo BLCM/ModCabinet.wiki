@@ -2,7 +2,7 @@
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
@@ -47,7 +47,7 @@ The Tingling Sensation can be seen [here](https://cdn.discordapp.com/attachments
     Now drops from The Goliath Couple
     Moxxi got the Newly Weds some of her own 'custom guns'
     The Couple can also drop other Moxxi Weapons (no grog)
-    Created by AngrierPat
+    Created by AutumnWitch
 
 
 ## Screenshots

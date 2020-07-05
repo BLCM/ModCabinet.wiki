@@ -26,7 +26,6 @@
 - <a href="Hide%20Undiscovered%20Missions">Hide Undiscovered Missions</a>
 - <a href="Interspersed%20Outburst%20Buff">Interspersed Outburst Buff</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>
-- <a href="ModPack">ModPack</a>
 - <a href="Myelin%20Change">Myelin Change</a>
 - <a href="Newfoundlands">Newfoundlands</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>
