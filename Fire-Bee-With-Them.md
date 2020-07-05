@@ -27,3 +27,9 @@
 </td>
 </tr>
 </table>
+
+## README
+
+
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Farm-able%20Loot/readme)
