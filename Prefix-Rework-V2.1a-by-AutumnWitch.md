@@ -1,15 +1,10 @@
-# Prefix Rework V2.1a by AngrierPat
+# Prefix Rework V2.1a by AutumnWitch
 
 **Author:** <a href="AutumnWitch">AutumnWitch</a>
 
-**Last Updated:** June 28, 2020
+**Last Updated:** July 04, 2020
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
-
-**Other mods with the same name:**
-
-- <a href="Prefix%20Rework%20V2.1a%20by%20AngrierPat%20by%20Orudeon">Prefix Rework V2.1a by AngrierPat</a>, by Orudeon
-
 
 ## Download Methods
 
@@ -35,7 +30,7 @@
 
 ## README
 
-Hello again! Pat here highlighting a brief rundown of the changes the Prefix Rework. Thank you to Aaron0000 for letting me use his Sniper Regen Accessory as a part of this mod.
+Hello again! Autumn here highlighting a brief rundown of the changes the Prefix Rework. Thank you to Aaron0000 for letting me use his Sniper Regen Accessory as a part of this mod.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/AutumnWitch/Prefix%20Rework/REAdME.md)
 
