@@ -8,8 +8,6 @@
 
 
 - <a href="Legendary%20Crunch%20Class%20Mod">Legendary Crunch Class Mod</a>
-- <a href="Legendary%20Flanker%20Class%20Mod">Legendary Flanker Class Mod</a>
-- <a href="Legendary%20Rocketeer">Legendary Rocketeer</a>
 
 
 
