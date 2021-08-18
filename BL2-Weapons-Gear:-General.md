@@ -24,6 +24,7 @@
 - <a href="Harold-Devastator%20and%20Lyuda-Patriot%20Swapper">Harold-Devastator and Lyuda-Patriot Swapper</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Lawed%26OrderedUp">Lawed&amp;OrderedUp</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Litho%27s%20Armory%3A%20Pandora%20Edition">Litho&#x27;s Armory: Pandora Edition</a>, by <a href="Lithobraker">Lithobraker</a>
 - <a href="Mashers%20-%20BL2">Mashers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="MissingSights">MissingSights</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="More%20Ammo%20-%20BL2">More Ammo - BL2</a>, by <a href="Coleby">Coleby</a>
