@@ -2,7 +2,7 @@
 
 **Author:** <a href="Lithobraker">Lithobraker</a>
 
-**Last Updated:** August 17, 2021
+**Last Updated:** August 30, 2021
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
@@ -30,7 +30,7 @@
 
 ## Description (from inside mod)
 
-    V1.0
+    V1.1
     This is a small modpack consisting of 10 weapon replacements.
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     --------------------------------------------
@@ -38,6 +38,4 @@
     --------------------------------------------
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     If BL2 Reborn is enabled, for this pack to work properly, it must be below BL2 Reborn in BLCMM(so it loads after).
-    Additionally, certain weapons must be disabled in BL2 Reborn for their replacements to work correctly.
-    In BL2 Reborn Core/Weapons and Items/Single Item Changes/Shotguns/Legendary, uncheck the "Laser Disker (Octo)" box.
-    In BL2 Reborn Core/Weapons and Items/Single Item Changes/Sniper Rifles/Legendary, uncheck the "Headbanger (Skullmasher)" box.
+    v1.1 - Balance changes made to several weapons(many were really underpowered). 10 new weapons added. It's no longer necessary to disable the Laser Disker or Headbanger from Reborn for the A.S.H.M.D. and Garandfather to work correctly.
