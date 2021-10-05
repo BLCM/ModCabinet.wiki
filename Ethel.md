@@ -24,6 +24,7 @@
 - <a href="King%20Bonerfart">King Bonerfart</a>
 - <a href="legendary%20loot%20giants">legendary loot giants</a>
 - <a href="Michael%20Bay%20Mode">Michael Bay Mode</a>
+- <a href="no%20BAR%20skin%20rewards">no BAR skin rewards</a>
 - <a href="no%20bore%20noise">no bore noise</a>
 - <a href="No%20Fidget%20spinners">No Fidget spinners</a>
 - <a href="no%20more%20barrels">no more barrels</a>
