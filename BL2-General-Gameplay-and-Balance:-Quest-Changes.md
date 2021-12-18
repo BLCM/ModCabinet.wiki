@@ -11,6 +11,7 @@
 - <a href="Make%20Don%27t%20Copy%20That%20Floppy%20Repeatable">Make Don&#x27;t Copy That Floppy Repeatable</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Make%20Shoot%20Me%20In%20the%20Face%20repeatable">Make Shoot Me In the Face repeatable</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="No%20Blocked%20Missions">No Blocked Missions</a>, by <a href="Ostrix">Ostrix</a>
+- <a href="No%20Space%20Cowboy">No Space Cowboy</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="no_more_orders_">no_more_orders_</a>, by <a href="Exotek">Exotek</a>
 - <a href="optional_objectives%2B_">optional_objectives+_</a>, by <a href="Exotek">Exotek</a>
 - <a href="Quest%20Fixes">Quest Fixes</a>, by <a href="FromDarkHell">FromDarkHell</a>

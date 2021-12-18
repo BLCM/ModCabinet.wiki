@@ -2,6 +2,15 @@
 
 
 
+## Borderlands 2
+
+[(Go directly to ZetaDaemon's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ZetaDaemon)
+
+
+- <a href="No%20Space%20Cowboy">No Space Cowboy</a>
+
+
+
 ## Pre-Sequel
 
 [(Go directly to ZetaDaemon's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/ZetaDaemon)
