@@ -2,7 +2,7 @@
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
-**Last Updated:** December 18, 2021
+**Last Updated:** December 21, 2021
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
