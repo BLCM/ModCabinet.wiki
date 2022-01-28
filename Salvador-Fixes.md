@@ -37,21 +37,5 @@ Secondly the tiny tina DLC COMs are now fixed so that the passive bonuses will a
 
 ## Description (from inside mod)
 
-    Load_Package GD_Mercenary_Streaming_SF
-    clone -x BehaviorProviderDefinition'GD_Shields.Accessory.Accessory8_Juggernaut_Legendary:BehaviorProviderDefinition_0' BehaviorProviderDefinition'GD_Mercenary_Skills.Gun_Lust.MoneyShot:BehaviorProviderDefinition_0'
-    clone -x SkillDefinition'GD_Orchid_BossWeapons.Skills.Skill_Evie:BehaviorProviderDefinition_0.Behavior_AttributeEffect_117.SkillDefinition_0' SkillDefinition'GD_Mercenary_Skills.Gun_Lust.MoneyShot_Left'
-    clone -x SkillDefinition'GD_Orchid_BossWeapons.Skills.Skill_Evie:BehaviorProviderDefinition_0.Behavior_AttributeEffect_117.SkillDefinition_0' SkillDefinition'GD_Mercenary_Skills.Gun_Lust.MoneyShot_Right'
-    clone -x Behavior_ActivateSkill'GD_Shields.Accessory.Accessory8_Juggernaut_Legendary:BehaviorProviderDefinition_0.Behavior_ActivateSkill_107' Behavior_ActivateSkill'GD_Mercenary_Skills.Gun_Lust.MoneyShot:BehaviorProviderDefinition_0.Behavior_ActivateSkill_1'
-    clone -x Behavior_ActivateSkill'GD_Shields.Accessory.Accessory8_Juggernaut_Legendary:BehaviorProviderDefinition_0.Behavior_ActivateSkill_107' Behavior_ActivateSkill'GD_Mercenary_Skills.Gun_Lust.MoneyShot:BehaviorProviderDefinition_0.Behavior_ActivateSkill_2'
-    clone -x Behavior_DeactivateSkill'GD_Shields.Accessory.Accessory8_Juggernaut_Legendary:BehaviorProviderDefinition_0.Behavior_DeactivateSkill_142' Behavior_DeactivateSkill'GD_Mercenary_Skills.Gun_Lust.MoneyShot:BehaviorProviderDefinition_0.Behavior_DeactivateSkill_1'
-    clone -x Behavior_DeactivateSkill'GD_Shields.Accessory.Accessory8_Juggernaut_Legendary:BehaviorProviderDefinition_0.Behavior_DeactivateSkill_142' Behavior_DeactivateSkill'GD_Mercenary_Skills.Gun_Lust.MoneyShot:BehaviorProviderDefinition_0.Behavior_DeactivateSkill_2'
-    clone -x AttributeDefinition'D_Attributes.OffHandWeapon.WeaponClipSize_Offhand' AttributeDefinition'D_Attributes.OffHandWeapon.WeaponBulletsRemainingInClip_Offhand'
-    clone -x OffHandWeaponAttributeContextResolver'D_Attributes.OffHandWeapon.WeaponClipSize_Offhand:OffHandWeaponAttributeContextResolver_0' OffHandWeaponAttributeContextResolver'D_Attributes.OffHandWeapon.WeaponBulletsRemainingInClip_Offhand:OffHandWeaponAttributeContextResolver_0'
-    clone -x ObjectPropertyAttributeValueResolver'D_Attributes.OffHandWeapon.WeaponClipSize_Offhand:ObjectPropertyAttributeValueResolver_600' ObjectPropertyAttributeValueResolver'D_Attributes.OffHandWeapon.WeaponBulletsRemainingInClip_Offhand:ObjectPropertyAttributeValueResolver_600'
-    clone -x AttributeExpressionEvaluator'GD_Weap_SMG.A_Weapons.WT_SMG_Bandit:AttributeExpressionEvaluator_20' AttributeExpressionEvaluator'GD_Mercenary_Skills.Gun_Lust.MoneyShot_Left:AttributeExpressionEvaluator_20'
-    clone -x AttributeExpressionEvaluator'GD_Weap_SMG.A_Weapons.WT_SMG_Bandit:AttributeExpressionEvaluator_20' AttributeExpressionEvaluator'GD_Mercenary_Skills.Gun_Lust.MoneyShot_Right:AttributeExpressionEvaluator_20'
-    clone -x AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc' AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_ByLevel'
-    clone -x AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc' AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_ByLevel_Offhand'
-    clone -x AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc' AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_Offhand'
-    clone -x AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_SmallClipGovernor_P1' AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_SmallClipGovernor_P1_Offhand'
-    clone -x AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_SmallClipGovernor_P2' AttributeInitializationDefinition'GD_Mercenary_Skills.Misc.Init_MoneyShot_DamageCalc_SmallClipGovernor_P2_Offhand'
+    Licensed under Attribution 4.0 International (CC BY 4.0)
+    Fixes up moneyshot to now only look at the proper hand for the last shot damage bonus as well as the tina COMs now properly use the offhand bonuses as well
