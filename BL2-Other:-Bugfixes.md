@@ -18,6 +18,7 @@
 - <a href="patch%20%28from%20fixVoracHyperiusHealth.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixVoracHyperiusHealth.blcm) - BL2</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Pete%20Loot%20Pool%20Fixer">Pete Loot Pool Fixer</a>, by <a href="Freya">Freya</a>
 - <a href="Physx%20Fix%20-%20Execute%20only%20in%20main%20menu">Physx Fix - Execute only in main menu</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="Salvador%20Fixes">Salvador Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Salvador_Lay_Waste_Skill_%5BEN%5D">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Seraph%20Vendor%20Compat%20Fix">Seraph Vendor Compat Fix</a>, by <a href="Ethel">Ethel</a>
 - <a href="Skill%20Scaling%20Patch">Skill Scaling Patch</a>, by <a href="55tumbl">55tumbl</a>

@@ -4,7 +4,7 @@
 
 **Last Updated:** January 28, 2022
 
-**In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
+**In Categories:** <a href="BL2%20Other%3A%20Bugfixes">Bugfixes</a>, <a href="BL2%20Characters%20and%20Skills%3A%20Salvador%20Changes">Salvador Changes</a>
 
 ## Download Methods
 
