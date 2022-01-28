@@ -18,5 +18,6 @@
 - <a href="Sal%20the%20Invincible">Sal the Invincible</a>, by <a href="Akathris">Akathris</a>
 - <a href="Sal%27s%20a%20Rightie">Sal&#x27;s a Rightie</a>, by <a href="Kazy">Kazy</a>
 - <a href="Salvador">Salvador</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
+- <a href="Salvador%20Fixes">Salvador Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Salvador_Lay_Waste_Skill_%5BEN%5D">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ToggleSal">ToggleSal</a>, by <a href="soze">soze</a>

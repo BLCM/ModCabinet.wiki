@@ -28,6 +28,12 @@
 </tr>
 </table>
 
+## README
+
+Removes the need for the space cowboy mission to be active for the loot midget to spawn in the toilet.
+
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ZetaDaemon/README.md)
+
 ## Description (from inside mod)
 
     Removes the need for the space cowboy mission to be active for the loot midget to spawn in the toilet.
