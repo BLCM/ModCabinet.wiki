@@ -8,6 +8,7 @@ in your mod to the Github.  Here's how!
 - [Assigning Multiple Categories](#assigning-multiple-categories)
 - [Update Frequency / Error Reporting](#update-frequency--error-reporting)
 - [Screenshots and Nexus Mods Links](#screenshots-and-nexus-mods-links)
+- [Omitting In-Mod Comments](#omitting-in-mod-comments)
 - [Comments](#comments)
 - [Mods Whose Filenames Start With A Hash Sign](#mods-whose-filenames-start-with-a-hash-sign-)
 - [Formatting your README for Maximum Results](#formatting-your-readme-for-maximum-results)
