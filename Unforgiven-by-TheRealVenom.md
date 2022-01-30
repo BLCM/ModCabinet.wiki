@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by PsychoPatate
-
 - <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by xilph3718
+
+- <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by PsychoPatate
 
 
 ## Download Methods

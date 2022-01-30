@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by TheRealVenom
-
 - <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by xilph3718
+
+- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by TheRealVenom
 
 
 ## Download Methods

@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Executioner%20by%20Kazy">Executioner</a>, by Kazy
-
 - <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>, by Malafolf Mom
+
+- <a href="Executioner%20by%20Kazy">Executioner</a>, by Kazy
 
 
 ## Download Methods

@@ -8,11 +8,11 @@
 
 **Other mods with the same name:**
 
+- <a href="GrenadeResistance%20%28from%20Jack%28hotfix%29%20v3.txt%29">GrenadeResistance (from Jack(hotfix) v3.txt)</a>, by theNocturni
+
 - <a href="GrenadeResistance%20%28from%20All%28hotfix%29%20v3.txt%29">GrenadeResistance (from All(hotfix) v3.txt)</a>, by theNocturni
 
 - <a href="GrenadeResistance%20%28from%20Constructor%28hotfix%29%20v3.txt%29">GrenadeResistance (from Constructor(hotfix) v3.txt)</a>, by theNocturni
-
-- <a href="GrenadeResistance%20%28from%20Jack%28hotfix%29%20v3.txt%29">GrenadeResistance (from Jack(hotfix) v3.txt)</a>, by theNocturni
 
 - <a href="GrenadeResistance%20%28from%20Saturn%28hotfix%29%20v3.txt%29">GrenadeResistance (from Saturn(hotfix) v3.txt)</a>, by theNocturni
 

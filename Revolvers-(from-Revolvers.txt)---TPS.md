@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Revolvers%20%28from%20Revolvers%20%28JakobsBarrelVersion%29.txt%29%20-%20TPS">Revolvers (from Revolvers (JakobsBarrelVersion).txt) - TPS</a>, by Aaron0000
-
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>, by Aaron0000
+
+- <a href="Revolvers%20%28from%20Revolvers%20%28JakobsBarrelVersion%29.txt%29%20-%20TPS">Revolvers (from Revolvers (JakobsBarrelVersion).txt) - TPS</a>, by Aaron0000
 
 
 ## Download Methods

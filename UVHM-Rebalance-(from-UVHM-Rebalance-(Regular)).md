@@ -10,9 +10,9 @@
 
 - <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%20with%20UVHM%2B%29%29">UVHM Rebalance (from UVHM Rebalance (Hard with UVHM+))</a>, by Nifsara
 
-- <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%29%29">UVHM Rebalance (from UVHM Rebalance (Hard))</a>, by Nifsara
-
 - <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Regular%20with%20UVHM%2B%29%29">UVHM Rebalance (from UVHM Rebalance (Regular with UVHM+))</a>, by Nifsara
+
+- <a href="UVHM%20Rebalance%20%28from%20UVHM%20Rebalance%20%28Hard%29%29">UVHM Rebalance (from UVHM Rebalance (Hard))</a>, by Nifsara
 
 
 ## Download Methods
