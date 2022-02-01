@@ -7,8 +7,8 @@
 [(Go directly to ZetaDaemon's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ZetaDaemon)
 
 
+- <a href="Moneyshot%20and%20Tina%20COM%20Fix">Moneyshot and Tina COM Fix</a>
 - <a href="No%20Space%20Cowboy">No Space Cowboy</a>
-- <a href="Salvador%20Fixes">Salvador Fixes</a>
 
 
 

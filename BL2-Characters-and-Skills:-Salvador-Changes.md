@@ -12,12 +12,12 @@
 - <a href="Gunless%20Gunzerk">Gunless Gunzerk</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="GUNZERKING%20FOREVERRR%20AND%20EVERRR%21%21">GUNZERKING FOREVERRR AND EVERRR!!</a>, by <a href="Akathris">Akathris</a>
+- <a href="Moneyshot%20and%20Tina%20COM%20Fix">Moneyshot and Tina COM Fix</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Nozerker">Nozerker</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="RealOverkill">RealOverkill</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Sal%20Less%20Annoying%20Screaming">Sal Less Annoying Screaming</a>, by <a href="soze">soze</a>
 - <a href="Sal%20the%20Invincible">Sal the Invincible</a>, by <a href="Akathris">Akathris</a>
 - <a href="Sal%27s%20a%20Rightie">Sal&#x27;s a Rightie</a>, by <a href="Kazy">Kazy</a>
 - <a href="Salvador">Salvador</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
-- <a href="Salvador%20Fixes">Salvador Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Salvador_Lay_Waste_Skill_%5BEN%5D">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="ToggleSal">ToggleSal</a>, by <a href="soze">soze</a>
