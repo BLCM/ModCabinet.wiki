@@ -13,7 +13,7 @@
 - <a href="Gemstone%20Loot%20Pools%20by%20Orudeon">Gemstone Loot Pools by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
-- <a href="Moneyshot%20and%20Tina%20COM%20Fix">Moneyshot and Tina COM Fix</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
+- <a href="Moneyshot%20Fix">Moneyshot Fix</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="no%20more%20permaslag">no more permaslag</a>, by <a href="Ethel">Ethel</a>
 - <a href="patch%20%28from%20fixUCPerrors.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixUCPerrors.blcm) - BL2</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="patch%20%28from%20fixVoracHyperiusHealth.blcm%29%20by%2055tumbl%20-%20BL2">patch (from fixVoracHyperiusHealth.blcm) - BL2</a>, by <a href="55tumbl">55tumbl</a>
@@ -26,4 +26,5 @@
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Various%20Sal%20Fixes">Various Sal Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Yellow_Jacket_Red_Text_%5BFR%5D">Yellow_Jacket_Red_Text_[FR]</a>, by <a href="Natsu235">Natsu235</a>
