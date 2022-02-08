@@ -31,6 +31,7 @@
 - <a href="double%20auto%20pickup%20range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy%20name%20fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="FightForSanctuaryTVHMFix">FightForSanctuaryTVHMFix</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
 - <a href="Global%20Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
@@ -63,7 +64,6 @@
 - <a href="Rendered%20Cutscene%20Disabler">Rendered Cutscene Disabler</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Respawning%20Enemies%20And%20Allies%20-%20BL2">Respawning Enemies And Allies - BL2</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Respawning%20Loot">Respawning Loot</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
-- <a href="root">root</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Shield%20Capacity%20Buff%20Uncapper">Shield Capacity Buff Uncapper</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Shock%20and%20AUGH">Shock and AUGH</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AutumnWitch">AutumnWitch</a>
