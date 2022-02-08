@@ -31,7 +31,6 @@
 - <a href="double%20auto%20pickup%20range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy%20name%20fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="FightForSanctuaryTVHMFix">FightForSanctuaryTVHMFix</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
 - <a href="Global%20Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
@@ -72,6 +71,7 @@
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw%20Grenades%20in%20FFYL">Throw Grenades in FFYL</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="TVHMScalingFixForHeadhunters%20FFS">TVHMScalingFixForHeadhunters/FFS</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Unlocked%20My%20Kingdom%20for%20a%20Wand">Unlocked My Kingdom for a Wand</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

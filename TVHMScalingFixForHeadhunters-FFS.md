@@ -1,4 +1,4 @@
-# FightForSanctuaryTVHMFix
+# TVHMScalingFixForHeadhunters/FFS
 
 **Author:** <a href="temmmmy">temmmmy</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/temmmmy/FightForSanctuaryTVHMFix.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/temmmmy/TVHMScalingFixForHeadhuntersFFS.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -27,3 +27,7 @@
 </td>
 </tr>
 </table>
+
+## Description (from inside mod)
+
+    Strangely, it seems that TK Baha's Headhunter already scales post Warrior, but every other headhunter doesn't.
