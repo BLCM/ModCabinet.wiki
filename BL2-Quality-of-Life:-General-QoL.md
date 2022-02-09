@@ -71,7 +71,7 @@
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Throw%20Grenades%20in%20FFYL">Throw Grenades in FFYL</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Trailer%20Trashing%20Always%20Counts%20as%20Night">Trailer Trashing Always Counts as Night</a>, by <a href="Apocalyptech">Apocalyptech</a>
-- <a href="TVHMScalingFixForHeadhunters%20FFS">TVHMScalingFixForHeadhunters/FFS</a>, by <a href="temmmmy">temmmmy</a>
+- <a href="TVHM%20Scaling%20Fix%20For%20Headhunters%20and%20FFS">TVHM Scaling Fix For Headhunters and FFS</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Unlocked%20My%20Kingdom%20for%20a%20Wand">Unlocked My Kingdom for a Wand</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>

@@ -1,4 +1,4 @@
-# TVHMScalingFixForHeadhunters/FFS
+# TVHM Scaling Fix For Headhunters and FFS
 
 **Author:** <a href="temmmmy">temmmmy</a>
 
