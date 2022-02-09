@@ -24,6 +24,7 @@
 - <a href="Skill%20Scaling%20Patch">Skill Scaling Patch</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Text%20Fixes">Text Fixes</a>, by <a href="apple1417">apple1417</a>
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>
+- <a href="TVHM%20Scaling%20Fix%20For%20Headhunters%20and%20FFS">TVHM Scaling Fix For Headhunters and FFS</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Various%20Sal%20Fixes">Various Sal Fixes</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
