@@ -18,6 +18,7 @@
 - <a href="RavingRant%28hotfix%29">RavingRant(hotfix)</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="RavingRetribution%2B">RavingRetribution+</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="SilenceTheVoices%20%2B">SilenceTheVoices +</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="SilenceTheVoices%20Self-hit%20Scaling">SilenceTheVoices Self-hit Scaling</a>, by <a href="LaryIsland">LaryIsland</a>
 - <a href="Slag%20Fiend">Slag Fiend</a>, by <a href="expletivedeleted">expletivedeleted</a>
 - <a href="Slag%20Hellfire%20Halitosis">Slag Hellfire Halitosis</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="SlagDoTKrieg">SlagDoTKrieg</a>, by <a href="theNocturni">theNocturni</a>
