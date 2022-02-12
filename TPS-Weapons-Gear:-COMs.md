@@ -11,7 +11,6 @@
 - <a href="Celestial%20Roboninja">Celestial Roboninja</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Celestial%20S4P-TP">Celestial S4P-TP</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Celestial%20Subroutine">Celestial Subroutine</a>, by <a href="Rhysand">Rhysand</a>
-- <a href="ChemicalTrooper">ChemicalTrooper</a>, by <a href="berylmantra">berylmantra</a>
 - <a href="Chronicler%27sColdFront">Chronicler&#x27;sColdFront</a>, by <a href="MW2366">MW2366</a>
 - <a href="Class%20Mod%20Overhaul">Class Mod Overhaul</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Legendary%20Crapshooter">Legendary Crapshooter</a>, by <a href="Kieitrio">Kieitrio</a>
@@ -19,5 +18,4 @@
 - <a href="Legendary%20Roboninja%20Class%20Mod">Legendary Roboninja Class Mod</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
 - <a href="Legendary%20Sapper">Legendary Sapper</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="PurpleComBuff%20-%20TPS">PurpleComBuff - TPS</a>, by <a href="Jim%20Raven">Jim Raven</a>
-- <a href="TeamNisha">TeamNisha</a>, by <a href="berylmantra">berylmantra</a>
 - <a href="Yakuzomoto">Yakuzomoto</a>, by <a href="Kieitrio">Kieitrio</a>

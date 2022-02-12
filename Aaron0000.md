@@ -67,7 +67,7 @@
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>
 - <a href="FiringMode-Free-er-Upper">FiringMode-Free-er-Upper</a>
 - <a href="Friendly%20Fire">Friendly Fire</a>
-- <a href="Frostfire%20-%20BL2">Frostfire - BL2</a>
+- <a href="Frostfire">Frostfire</a>
 - <a href="Fusillade">Fusillade</a>
 - <a href="Gearbox%20Guns%20Plus">Gearbox Guns Plus</a>
 - <a href="Gemstone%20E-Tech%20and%20Special%20Weapons">Gemstone E-Tech and Special Weapons</a>
