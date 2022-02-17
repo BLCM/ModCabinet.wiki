@@ -12,6 +12,7 @@
 - <a href="Gunless%20Gunzerk">Gunless Gunzerk</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="GUNZERKING%20FOREVERRR%20AND%20EVERRR%21%21">GUNZERKING FOREVERRR AND EVERRR!!</a>, by <a href="Akathris">Akathris</a>
+- <a href="Moneyshot%20Fix">Moneyshot Fix</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Nozerker">Nozerker</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="RealOverkill">RealOverkill</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Sal%20Less%20Annoying%20Screaming">Sal Less Annoying Screaming</a>, by <a href="soze">soze</a>
