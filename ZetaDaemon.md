@@ -7,7 +7,6 @@
 [(Go directly to ZetaDaemon's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ZetaDaemon)
 
 
-- <a href="Moneyshot%20Fix">Moneyshot Fix</a>
 - <a href="No%20Space%20Cowboy">No Space Cowboy</a>
 - <a href="Various%20Sal%20Fixes">Various Sal Fixes</a>
 
