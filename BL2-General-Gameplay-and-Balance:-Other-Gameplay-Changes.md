@@ -18,6 +18,7 @@
 - <a href="Combat%20Plus">Combat Plus</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Cupid%20Mode">Cupid Mode</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Duel">Duel</a>, by <a href="MagicGonads">MagicGonads</a>
+- <a href="Enemy%20Bullets">Enemy Bullets</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Enemy_Randomizer">Enemy_Randomizer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="FFYLaim">FFYLaim</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Juggernaut">Juggernaut</a>, by <a href="MagicGonads">MagicGonads</a>
