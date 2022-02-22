@@ -41,6 +41,7 @@
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Revolvers%20%28Jakobs%20Barrel%20Version%29">Revolvers (Jakobs Barrel Version)</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rocket%20Barrel%20%22Rework%22">Rocket Barrel &quot;Rework&quot;</a>, by <a href="Kazy">Kazy</a>
+- <a href="Rocket%20Jump%20Mod">Rocket Jump Mod</a>, by <a href="DrBones">DrBones</a>
 - <a href="Scopeless%20Snipers">Scopeless Snipers</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="SeraphimEdit">SeraphimEdit</a>, by <a href="Greem">Greem</a>
 - <a href="Shield%20Parts%20Spawn%20Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
