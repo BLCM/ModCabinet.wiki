@@ -13,6 +13,7 @@
 - <a href="DTAIFix">DTAIFix</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Electrical%20Burn%20Buff">Electrical Burn Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="GaigeReworkV1.1">GaigeReworkV1.1</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="GaigeSkillTreeRework">GaigeSkillTreeRework</a>, by <a href="HorrorInfinity">HorrorInfinity</a>
 - <a href="Interspersed%20Outburst%20Buff">Interspersed Outburst Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Lazy%20Gaige%20Buffs">Lazy Gaige Buffs</a>, by <a href="Evanito">Evanito</a>
 - <a href="Myelin%20Change">Myelin Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
