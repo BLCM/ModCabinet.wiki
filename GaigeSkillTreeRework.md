@@ -2,7 +2,7 @@
 
 **Author:** <a href="HorrorInfinity">HorrorInfinity</a>
 
-**Last Updated:** February 23, 2022
+**Last Updated:** February 24, 2022
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
