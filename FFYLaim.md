@@ -32,4 +32,4 @@
 
 
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni/World/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/theNocturni/World/readme.md~)

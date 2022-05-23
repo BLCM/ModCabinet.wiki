@@ -14,8 +14,8 @@
 - <a href="Atlas%2020mm%20%28Call%20of%20duty%20Advanced%20Warfare%20Weapon%29">Atlas 20mm (Call of duty Advanced Warfare Weapon)</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="BeatrixV4">BeatrixV4</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Bedrum">Bedrum</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="bessie%20by%20MegaCyber151">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Bessie%20by%20Kazy">Bessie</a>, by <a href="Kazy">Kazy</a>
+- <a href="bessie%20by%20MegaCyber151">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
 - <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
 - <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
@@ -61,8 +61,8 @@
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>
 - <a href="Optimiser">Optimiser</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by <a href="Kazy">Kazy</a>
+- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by <a href="Jim%20Raven">Jim Raven</a>
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="patch%20%28from%20LazyBones.txt%29%20by%20Jejjo%20-%20BL2">patch (from LazyBones.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="patch%20%28from%20Patience.txt%29%20by%20Jejjo%20-%20BL2">patch (from Patience.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
@@ -82,8 +82,8 @@
 - <a href="Regen%20Snipers%20-%20BL2">Regen Snipers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Rekr">Rekr</a>, by <a href="Mintbloke">Mintbloke</a>
 - <a href="Remove%20ADS%20Sway%20on%20Hot%20Mama">Remove ADS Sway on Hot Mama</a>, by <a href="HypeRabbit">HypeRabbit</a>
-- <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATION%20by%20Reclaimer%20Shawn">REVELATION</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
+- <a href="Revelation%20by%20silverxpenguin">Revelation</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="REVELATIONNOP">REVELATIONNOP</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="SemiAutoDahlSnipers">SemiAutoDahlSnipers</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Sequoia">Sequoia</a>, by <a href="Rhysand">Rhysand</a>

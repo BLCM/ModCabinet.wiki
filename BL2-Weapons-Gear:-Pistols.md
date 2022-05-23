@@ -7,8 +7,8 @@
 - <a href="88_Fragnum">88_Fragnum</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Adds%20Grenade%20Damage%20to%20Lil%20Evie">Adds Grenade Damage to Lil Evie</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Adrenaline%20Rush">Adrenaline Rush</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
-- <a href="Anaconda%20by%20Aaron0000">Anaconda</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Anaconda%20by%20Kazy">Anaconda</a>, by <a href="Kazy">Kazy</a>
+- <a href="Anaconda%20by%20Aaron0000">Anaconda</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Annunaki">Annunaki</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Another%20Spiker%20Mod%20V1.0c%20by%20Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Aries%20-%20BL2">Aries - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -48,8 +48,8 @@
 - <a href="GodlyStarter">GodlyStarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Gunshow%20-%20BL2">Gunshow - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hades%20by%20TheRealVenom">Hades</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Handcannon%20by%20Kazy">Handcannon</a>, by <a href="Kazy">Kazy</a>
+- <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Handkanone">Handkanone</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Hard%20Reboot">Hard Reboot</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hecc%20-%20Gear-Dependant%20Shotgun">Hecc - Gear-Dependant Shotgun</a>, by <a href="Kazy">Kazy</a>

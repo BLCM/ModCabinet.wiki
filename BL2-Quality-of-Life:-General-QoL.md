@@ -31,6 +31,7 @@
 - <a href="double%20auto%20pickup%20range">double auto pickup range</a>, by <a href="Ethel">Ethel</a>
 - <a href="Enemy%20name%20fixer">Enemy name fixer</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fast%20Travel%20Portal%20Disabler%20-%20BL2">Fast Travel Portal Disabler - BL2</a>, by <a href="FromDarkHell">FromDarkHell</a>
+- <a href="FFS%20Dialog%20Remover">FFS Dialog Remover</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
 - <a href="Global%20Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
