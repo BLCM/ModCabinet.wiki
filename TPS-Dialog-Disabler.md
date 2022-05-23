@@ -2,7 +2,7 @@
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
-**Last Updated:** May 22, 2022
+**Last Updated:** May 23, 2022
 
 **In Categories:** <a href="TPS%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -30,7 +30,10 @@
 
 ## README
 
-Removes Dialog from the presequel, speeding up playthroughs a lot. If something is broken contact me at ZetaDæmon#1337 on discord
+Removes Dialog from the presequel, speeding up playthroughs a lot. If something is broken contact me at ZetaDæmon#1337 on discord.
+
+Some missions might not let dialog be skipped so they will still play dialog. The current ones that have not been skipped are:
+* Bunch of ice holes.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/ZetaDaemon/TPS%20Dialog%20Remover/README.md)
 
