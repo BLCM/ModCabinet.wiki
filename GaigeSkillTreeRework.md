@@ -2,7 +2,7 @@
 
 **Author:** <a href="HorrorInfinity">HorrorInfinity</a>
 
-**Last Updated:** February 24, 2022
+**Last Updated:** July 17, 2022
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
@@ -53,3 +53,11 @@
     This of course wouldn't be posssible without Coleby and AutumnWitch, both of whom inspired me and allowed me to include their code
     
     Big thanks as well to ShadowEvil, who helped with feedback and is an awesome guy :)
+    ==================================================Updates======================================================
+    
+    ver 1.1.0
+    
+    Some bugs were fixed, most notably the Interspersed Outburst
+    Some balance changes were made
+    Level 40 skills are more balanced now, with Guardian mech having a longer cooldown, while Chaos mech got a cooldown reduction
+    Elemental blood now provides shock resistance

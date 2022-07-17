@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **May 23, 2022 05:20 AM +0000 (UTC)**
+this site was: **July 17, 2022 03:20 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
