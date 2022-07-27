@@ -12,6 +12,7 @@
 - <a href="Get%20paid%20to%20die">Get paid to die</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="God%20Mode">God Mode</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Moxxi%27s%20Endowment">Moxxi&#x27;s Endowment</a>, by <a href="Handbra">Handbra</a>
 - <a href="Neogenator%20Super%20Buff">Neogenator Super Buff</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AutumnWitch">AutumnWitch</a>
