@@ -1,10 +1,10 @@
-# Moxxi's Endowment
+# No Level Moxxi's Endowment
 
 **Author:** <a href="Handbra">Handbra</a>
 
-**Last Updated:** July 27, 2022
+**Last Updated:** July 28, 2022
 
-**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>
+**In Categories:** <a href="BL2%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="BL2%20Weapons%20Gear%3A%20Relics">Relics</a>
 
 ## Download Methods
 

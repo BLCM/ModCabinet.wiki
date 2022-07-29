@@ -22,6 +22,7 @@
 - <a href="Improve%20Regen%20relic">Improve Regen relic</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Might">Might</a>, by <a href="SirUmnei">SirUmnei</a>
 - <a href="Monster%20of%20the%20Seraphs">Monster of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
+- <a href="No%20Level%20Moxxi%27s%20Endowment">No Level Moxxi&#x27;s Endowment</a>, by <a href="Handbra">Handbra</a>
 - <a href="Profanity%20of%20the%20Seraphs">Profanity of the Seraphs</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Relic%20Overhaul%20V1.1b%20by%20Orudeon">Relic Overhaul V1.1b by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="StoneMask">StoneMask</a>, by <a href="AutumnWitch">AutumnWitch</a>

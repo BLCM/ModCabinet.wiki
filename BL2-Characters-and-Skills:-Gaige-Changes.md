@@ -5,6 +5,7 @@
 
 - <a href="Anarchy%20Rework">Anarchy Rework</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Badass%20Rank%20Buff%20for%20Sabre%20Turret%20and%20Deathtrap">Badass Rank Buff for Sabre Turret and Deathtrap</a>, by <a href="Teratorn43906">Teratorn43906</a>
+- <a href="Buff%20Rational%20Anarchist">Buff Rational Anarchist</a>, by <a href="Handbra">Handbra</a>
 - <a href="Cooking%20Up%20Trouble%20Change">Cooking Up Trouble Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Death%20From%20Above%20Buff">Death From Above Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="DeathTrap%20benefits%20from%20various%20skills">DeathTrap benefits from various skills</a>, by <a href="Coleby">Coleby</a>
@@ -23,7 +24,6 @@
 - <a href="RationalSMASHer">RationalSMASHer</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Remove%20ADS%20Sway%20on%20Hot%20Mama">Remove ADS Sway on Hot Mama</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Roboteers%20Boost%20Deathtrap">Roboteers Boost Deathtrap</a>, by <a href="Kazy">Kazy</a>
-- <a href="root">root</a>, by <a href="Handbra">Handbra</a>
 - <a href="Shock%20Storm%20Change">Shock Storm Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Slag%20Make%20it%20Sparkle">Slag Make it Sparkle</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Smaller%20Lighter%20Faster%20Buff">Smaller Lighter Faster Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
