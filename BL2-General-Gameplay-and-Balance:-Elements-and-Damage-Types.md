@@ -9,3 +9,4 @@
 - <a href="Slag%20Overhaul">Slag Overhaul</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Slag%2B">Slag+</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Slagfree%20Vanilla">Slagfree Vanilla</a>, by <a href="Ezeith">Ezeith</a>
+- <a href="Working%20Elemental%20Torgue%20Gyrojets">Working Elemental Torgue Gyrojets</a>, by <a href="ilrathCXV">ilrathCXV</a>

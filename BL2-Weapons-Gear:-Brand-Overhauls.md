@@ -36,3 +36,4 @@
 - <a href="Torgue%20Brand%20Tweaks%20V%201.1a%20by%20Orudeon">Torgue Brand Tweaks V 1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Unvaulted%20Eridian">Unvaulted Eridian</a>, by <a href="Ethel">Ethel</a>
 - <a href="Vladof%20Brand%20Tweaks%20V1.1a%20by%20Orudeon">Vladof Brand Tweaks V1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Working%20Elemental%20Torgue%20Gyrojets">Working Elemental Torgue Gyrojets</a>, by <a href="ilrathCXV">ilrathCXV</a>

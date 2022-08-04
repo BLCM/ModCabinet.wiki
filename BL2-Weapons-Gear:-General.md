@@ -52,4 +52,5 @@
 - <a href="Splitters">Splitters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Vertical%20Grip%20Fix%20-%20BL2">Vertical Grip Fix - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Weapon%20Parts%20Spawn%20Fix">Weapon Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
+- <a href="Working%20Elemental%20Torgue%20Gyrojets">Working Elemental Torgue Gyrojets</a>, by <a href="ilrathCXV">ilrathCXV</a>
 - <a href="Zoomed%20Out%20Sights">Zoomed Out Sights</a>, by <a href="TheDerpOfGames">TheDerpOfGames</a>
