@@ -20,6 +20,8 @@
 - <a href="FiringPatternFix">FiringPatternFix</a>, by <a href="Nytimz">Nytimz</a>
 - <a href="Gear%20Overhaul%201.36">Gear Overhaul 1.36</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Gemstone%20E-Tech%20and%20Special%20Weapons">Gemstone E-Tech and Special Weapons</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Gemstone%20Skin%20Buffs">Gemstone Skin Buffs</a>, by <a href="ilrathCXV">ilrathCXV</a>
+- <a href="Gemstone%20Unlocker">Gemstone Unlocker</a>, by <a href="ilrathCXV">ilrathCXV</a>
 - <a href="GunUnlocker">GunUnlocker</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Harold-Devastator%20and%20Lyuda-Patriot%20Swapper">Harold-Devastator and Lyuda-Patriot Swapper</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
