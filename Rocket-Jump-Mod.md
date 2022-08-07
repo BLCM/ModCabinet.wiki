@@ -2,7 +2,7 @@
 
 **Author:** <a href="DrBones">DrBones</a>
 
-**Last Updated:** February 22, 2022
+**Last Updated:** August 07, 2022
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/DrBones/Rocket%20Jump%20Mod">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/DrBones/RocketJumpMod.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

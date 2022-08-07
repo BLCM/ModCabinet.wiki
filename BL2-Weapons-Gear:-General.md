@@ -12,6 +12,8 @@
 - <a href="Better%20Sights%20and%20Stocks%20-%20BL2">Better Sights and Stocks - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BL2%20Hybrids">BL2 Hybrids</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Burst-Fire%20Rockets%20-%20BL2">Burst-Fire Rockets - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Dark%20Magic%20%28SDK%29">Dark Magic (SDK)</a>, by <a href="DrBones">DrBones</a>
+- <a href="Dark%20Magic%20%28Text%29">Dark Magic (Text)</a>, by <a href="DrBones">DrBones</a>
 - <a href="Defense-Boosting%20Assault%20Rifle%20Accessory%20-%20BL2">Defense-Boosting Assault Rifle Accessory - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Double%20Anarchy%20-%20BL2">Double Anarchy - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="E-tech%20AR%20Buff">E-tech AR Buff</a>, by <a href="Edvartsen">Edvartsen</a>

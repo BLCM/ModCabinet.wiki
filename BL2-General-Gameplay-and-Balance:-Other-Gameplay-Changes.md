@@ -17,6 +17,8 @@
 - <a href="ChaoticTeams%20%28from%20ChaoticTeams%20v2.0.txt%29">ChaoticTeams (from ChaoticTeams v2.0.txt)</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Combat%20Plus">Combat Plus</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Cupid%20Mode">Cupid Mode</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="Dark%20Magic%20%28SDK%29">Dark Magic (SDK)</a>, by <a href="DrBones">DrBones</a>
+- <a href="Dark%20Magic%20%28Text%29">Dark Magic (Text)</a>, by <a href="DrBones">DrBones</a>
 - <a href="Duel">Duel</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Enemy%20Bullets">Enemy Bullets</a>, by <a href="temmmmy">temmmmy</a>
 - <a href="Enemy_Randomizer">Enemy_Randomizer</a>, by <a href="LightChaosman">LightChaosman</a>
