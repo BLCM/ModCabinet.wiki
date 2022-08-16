@@ -30,27 +30,9 @@
 
 ## README
 
-*This section will assume that you haven't installed a BL2 mod before. Feel free to skip steps if you have it set up already*
+If you are going to play with this mod and start at level 1, you need to make the character and get to the first fast travel point *before* you turn the mod on. If you enter the character select screen with Oselands turned on, your game will crash.
 
-**If you are completely new to modding**, please watch **[this video](https://www.youtube.com/watch?v=75NJ0G1sXmM)** done by Shadowevil to install the PythonSDK. This is required for both executing the mod in the game to apply its effects, and to make other mods work that Oselands requires to function.
-
-*You may also click [this link](https://bl-sdk.github.io/) for a written guide on how to install the SDK*
-
-**You then need to download the following PythonSDK mods if you have not already:**
-
-> **[Command Extensions](https://bl-sdk.github.io/mods/CommandExtensions/)** - Required in creation of new objects such as weapon parts
-
-> **[Sanity Saver](https://bl-sdk.github.io/mods/SanitySaver/)** - Required in saving new weapon parts onto your character
-
-Oselands **will not work** if you have not properly installed and enabled these 2 mods (mainly command extensions, but still)
-
-*Credits to Apple1417 for these mods*
-
-
-**Once you have all this setup, you may download the Oselands.blcm file at the top of this page, and execute it in-game like any other text file mod**
-
-
----
+Also, the mod is incompatible with Co-Op. That also makes the game crash.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/osetor74/Oselands/README.md)
 
