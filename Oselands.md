@@ -30,9 +30,11 @@
 
 ## README
 
-If you are going to play with this mod and start at level 1, you need to make the character and get to the first fast travel point *before* you turn the mod on. If you enter the character select screen with Oselands turned on, your game will crash.
+**Oselands** is a re-balance/overhaul of Borderlands 2 with the single goal of making the experience from start to finish more fun through polishing the gameplay experience and trying to make as many good options as possible. Obviously fun is subjective, but I've tried to cover as many bases as possible.
 
-Also, the mod is incompatible with Co-Op. That also makes the game crash.
+
+
+Things the mod includes to achieve that goal:
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/osetor74/Oselands/README.md)
 
