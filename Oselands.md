@@ -32,9 +32,7 @@
 
 **Oselands** is a re-balance/overhaul of Borderlands 2 with the single goal of making the experience from start to finish more fun through polishing the gameplay experience and trying to make as many good options as possible. Obviously fun is subjective, but I've tried to cover as many bases as possible.
 
-
-
-Things the mod includes to achieve that goal:
+**Scroll down for a slightly more detailed summary of the mod**
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/osetor74/Oselands/README.md)
 
