@@ -2,7 +2,7 @@
 
 **Author:** <a href="Teratorn43906">Teratorn43906</a>
 
-**Last Updated:** April 15, 2018
+**Last Updated:** September 24, 2022
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
