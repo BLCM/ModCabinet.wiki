@@ -10,6 +10,7 @@
 - <a href="BL2%20Improved%20Hyperion%20Stabilizers">BL2 Improved Hyperion Stabilizers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Dahl%20Brand%20Tweaks%20V1.2%20by%20Orudeon">Dahl Brand Tweaks V1.2 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Dahl%20Shotgun%20Snipers">Dahl Shotgun Snipers</a>, by <a href="Checometer">Checometer</a>
+- <a href="Hyperion%20Better%20Kick">Hyperion Better Kick</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Hyperion%20Brand%20Tweaks%20V1.1a%20by%20Orudeon">Hyperion Brand Tweaks V1.1a by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques)</a>, by <a href="NB55NB">NB55NB</a>
