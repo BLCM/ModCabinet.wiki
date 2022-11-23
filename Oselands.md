@@ -2,7 +2,7 @@
 
 **Author:** <a href="osetor74">osetor74</a>
 
-**Last Updated:** September 24, 2022
+**Last Updated:** November 23, 2022
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
@@ -49,8 +49,8 @@ The following links are meant solely for if you are within the ModCabinet page f
     @title Oselands
     @main-author osetor74
     @author Temmmmy
-    @version 1.1.5
-    @description A large rework/rebalance of the game. Visit the NexusMods page or read the changelog that came with the mod download for more details.
+    @version 1.2
+    @description A large rework/rebalance of the game. Visit the GitHub page for more details.
     -
     Created by osetor74
     
