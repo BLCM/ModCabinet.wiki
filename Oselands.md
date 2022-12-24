@@ -49,7 +49,7 @@ The following links are meant solely for if you are within the ModCabinet page f
     @title Oselands
     @main-author osetor74
     @author Temmmmy
-    @version 1.2
+    @version 1.2.2
     @description A large rework/rebalance of the game. Visit the GitHub page for more details.
     -
     Created by osetor74
