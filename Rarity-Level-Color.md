@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/pyromaniac420710/white%20color%20cycle%20fix/Rarity%20Level%20Color.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/pyromaniac420710/white%20color%20cycle%20fix/Rarity%20Level%20Color.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Revolvers%20%28from%20Revolvers%20%28JakobsBarrelVersion%29.txt%29%20-%20TPS">Revolvers (from Revolvers (JakobsBarrelVersion).txt) - TPS</a>, by Aaron0000
-
 - <a href="Revolvers%20%28from%20Revolvers.txt%29%20-%20TPS">Revolvers (from Revolvers.txt) - TPS</a>, by Aaron0000
+
+- <a href="Revolvers%20%28from%20Revolvers%20%28JakobsBarrelVersion%29.txt%29%20-%20TPS">Revolvers (from Revolvers (JakobsBarrelVersion).txt) - TPS</a>, by Aaron0000
 
 
 ## Download Methods
@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/Revolvers.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Weapon-Item%20Parts%20and%20Accessories/Revolvers.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

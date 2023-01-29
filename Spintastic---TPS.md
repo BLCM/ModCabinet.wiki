@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Aaron0000/Gear%20Packs/Spintastic.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Aaron0000/Gear%20Packs/Spintastic.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

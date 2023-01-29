@@ -8,15 +8,15 @@
 
 **Other mods with the same name:**
 
-- <a href="Hotfixes%20%28from%20Enemy%20Enhancer%20Extreme%20v3.2.1.txt%29%20by%20theNocturni">Hotfixes (from Enemy Enhancer Extreme v3.2.1.txt)</a>, by theNocturni
-
-- <a href="Hotfixes%20by%20Riftedge">Hotfixes</a>, by Riftedge
+- <a href="Hotfixes%20%28from%20Badassify%20Extreme%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Badassify Extreme v2.1.txt)</a>, by theNocturni
 
 - <a href="Hotfixes%20%28from%20Enemy%20Enhancer%20v3.2.1.txt%29%20by%20theNocturni">Hotfixes (from Enemy Enhancer v3.2.1.txt)</a>, by theNocturni
 
-- <a href="Hotfixes%20%28from%20Badassify%20Extreme%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Badassify Extreme v2.1.txt)</a>, by theNocturni
+- <a href="Hotfixes%20%28from%20Enemy%20Enhancer%20Extreme%20v3.2.1.txt%29%20by%20theNocturni">Hotfixes (from Enemy Enhancer Extreme v3.2.1.txt)</a>, by theNocturni
 
 - <a href="Hotfixes%20%28from%20Phaselock%28hotfix%29%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Phaselock(hotfix) v2.1.txt)</a>, by theNocturni
+
+- <a href="Hotfixes%20by%20Riftedge">Hotfixes</a>, by Riftedge
 
 
 ## Download Methods
@@ -24,7 +24,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/theNocturni/UVHM%2B/Vendor%2B/Vendor%2B%20v2.2.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/theNocturni/UVHM%2B/Vendor%2B/Vendor%2B%20v2.2.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

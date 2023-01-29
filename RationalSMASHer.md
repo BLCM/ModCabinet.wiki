@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/Custom%20Skills/Smashed%20Reload">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/AutumnWitch/Skill%20Changes/Custom%20Skills/Smashed%20Reload" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Defiler%20by%20Juso%20-%20BL2">Defiler - BL2</a>, by Juso
-
 - <a href="Defiler%20-%20TPS">Defiler - TPS</a>, by Aaron0000
+
+- <a href="Defiler%20by%20Juso%20-%20BL2">Defiler - BL2</a>, by Juso
 
 
 ## Download Methods
@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pistols/DefilerV3.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Aaron0000/Pistols/DefilerV3.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

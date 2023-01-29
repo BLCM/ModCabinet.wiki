@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Hemaxhu/Old%20Mods/More%20Legendary%20Drops%20%28x3%29">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Hemaxhu/Old%20Mods/More%20Legendary%20Drops%20%28x3%29" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

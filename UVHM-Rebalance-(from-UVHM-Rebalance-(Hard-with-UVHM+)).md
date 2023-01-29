@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Nifsara/UVHM%20Rebalance/UVHM%20Rebalance%20%28Hard%20with%20UVHM%2B%29">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Nifsara/UVHM%20Rebalance/UVHM%20Rebalance%20%28Hard%20with%20UVHM%2B%29" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

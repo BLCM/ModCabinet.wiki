@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Battle-Bee/Better%20E-Tech%20Pistols">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Battle-Bee/Better%20E-Tech%20Pistols" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

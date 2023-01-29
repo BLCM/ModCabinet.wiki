@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Ostrix/Buffed%20Gear/Weapons/Ammo%20Friendl-E-Techs.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Ostrix/Buffed%20Gear/Weapons/Ammo%20Friendl-E-Techs.blcm" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

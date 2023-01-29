@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Punter%20by%20Laxlife%20-%20TPS">Punter - TPS</a>, by Laxlife
-
 - <a href="Punter%20-%20BL2">Punter - BL2</a>, by Aaron0000
+
+- <a href="Punter%20by%20Laxlife%20-%20TPS">Punter - TPS</a>, by Laxlife
 
 
 ## Download Methods
@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Aaron0000/Shotguns/Punterv3.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Aaron0000/Shotguns/Punterv3.txt" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

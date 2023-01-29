@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/No%20Broken%20Chests%20Near%20Denial%20Subroutine/No%20Broken%20Chests%20Near%20Denial%20Subroutine.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/No%20Broken%20Chests%20Near%20Denial%20Subroutine/No%20Broken%20Chests%20Near%20Denial%20Subroutine.blcm" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

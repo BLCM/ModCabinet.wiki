@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Happy%20Horizontal%20People%20Transporter/TPS%20Happy%20Horizontal%20People%20Transporter.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/TPS%20Happy%20Horizontal%20People%20Transporter/TPS%20Happy%20Horizontal%20People%20Transporter.blcm" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

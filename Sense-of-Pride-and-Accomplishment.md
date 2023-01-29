@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Sense%20of%20Pride%20And%20Accomplishment">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Sense%20of%20Pride%20And%20Accomplishment" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

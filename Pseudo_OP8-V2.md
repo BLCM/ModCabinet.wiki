@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Pseudo_OP8%20V2">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/Pseudo_OP8%20V2" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

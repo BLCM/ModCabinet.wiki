@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/%28WIP%29%20Common%20and%20Rare%20weapon%20overhaul">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/%28WIP%29%20Common%20and%20Rare%20weapon%20overhaul" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

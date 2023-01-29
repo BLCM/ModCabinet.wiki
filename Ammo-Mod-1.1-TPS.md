@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/LollosaurusRex/Ammo%20Mod%20TPS/AmmoModTPS%201.1.lol">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/LollosaurusRex/Ammo%20Mod%20TPS/AmmoModTPS%201.1.lol" download>Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
