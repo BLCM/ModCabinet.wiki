@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by Kazy
-
 - <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by Jim Raven
+
+- <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>, by Kazy
 
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by TheRealVenom
 
@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/BL1%20Orion%20WIP">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Jim%20Raven/BL1%20Orion%20WIP">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

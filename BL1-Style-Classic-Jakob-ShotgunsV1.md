@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/BL1%20Style%20Classic%20Jakob%20ShotgunsV1.1">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/BL1%20Style%20Classic%20Jakob%20ShotgunsV1.1">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

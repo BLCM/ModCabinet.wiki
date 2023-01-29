@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Shields/Blockade.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Shields/Blockade.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

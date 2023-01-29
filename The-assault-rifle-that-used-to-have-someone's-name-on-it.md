@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/The%20assault%20rifle%20that%20used%20to%20have%20someone%27s%20name%20on%20it.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/The%20assault%20rifle%20that%20used%20to%20have%20someone%27s%20name%20on%20it.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

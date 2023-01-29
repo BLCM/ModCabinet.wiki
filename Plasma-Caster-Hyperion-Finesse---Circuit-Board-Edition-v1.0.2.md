@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/Custom%20Gears/Plasma%20Caster/Plasma%20Caster%20Hyperion%20Finesse%20-%20Circuit%20Board%20Edition/Plasma%20Caster%20Hyperion%20Finesse%20-%20Circuit%20Board%20Edition%20v1.0.2.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/Custom%20Gears/Plasma%20Caster/Plasma%20Caster%20Hyperion%20Finesse%20-%20Circuit%20Board%20Edition/Plasma%20Caster%20Hyperion%20Finesse%20-%20Circuit%20Board%20Edition%20v1.0.2.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Gears%20%26%20Brands%20Overhauls/Revolvers%20by%20Aaron0000%20-%20French%20Add-On/Revolvers%20by%20Aaron0000%20-%20French%20Add_On%20v1.0.1.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Gears%20%26%20Brands%20Overhauls/Revolvers%20by%20Aaron0000%20-%20French%20Add-On/Revolvers%20by%20Aaron0000%20-%20French%20Add_On%20v1.0.1.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

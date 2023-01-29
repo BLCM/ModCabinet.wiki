@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/mods_for_testing_mods/Reogenator%20Super%20Buff/Reogenator%20Super%20Buff.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/mods_for_testing_mods/Reogenator%20Super%20Buff/Reogenator%20Super%20Buff.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

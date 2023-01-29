@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/VariantLoki/God%20of%20Mischief%20v3.2">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/VariantLoki/God%20of%20Mischief%20v3.2">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

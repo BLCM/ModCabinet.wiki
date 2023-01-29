@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/BL2%20Faster%20Rockets%20and%20Gyrojets/BL2%20Faster%20Rockets%20and%20Gyrojets.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/BL2%20Faster%20Rockets%20and%20Gyrojets/BL2%20Faster%20Rockets%20and%20Gyrojets.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

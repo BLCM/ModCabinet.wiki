@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Orudeon/Laser%20Pistols%201.0%20by%20Orudeon.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Orudeon/Laser%20Pistols%201.0%20by%20Orudeon.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

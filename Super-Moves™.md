@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/GoldenGizzmo/RiseOfTheSeraphs/Gear%20Seperate/Super%20Moves%E2%84%A2.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/GoldenGizzmo/RiseOfTheSeraphs/Gear%20Seperate/Super%20Moves%E2%84%A2.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

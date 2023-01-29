@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/ProjectS/Project%20Skin%20COM/Customization%20COMs">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/ProjectS/Project%20Skin%20COM/Customization%20COMs">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

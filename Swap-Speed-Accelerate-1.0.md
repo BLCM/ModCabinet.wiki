@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Swap%20Speed%20Accelerate/Swap%20Speed%20Accelerate%201.0">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Swap%20Speed%20Accelerate/Swap%20Speed%20Accelerate%201.0">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

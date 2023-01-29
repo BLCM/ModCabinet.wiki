@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Double%20Quests%20Rewards%20Redux/Double%20Quests%20Rewards%20Redux%20v1.0.7.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/Quests%20Improvement/Double%20Quests%20Rewards%20Redux/Double%20Quests%20Rewards%20Redux%20v1.0.7.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Quests%20Improvement/Double%20Quest%20Rewards/Double%20Quest%20Rewards%20v1.0.0.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Quests%20Improvement/Double%20Quest%20Rewards/Double%20Quest%20Rewards%20v1.0.0.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by TheRealVenom
-
 - <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by xilph3718
+
+- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by TheRealVenom
 
 
 ## Download Methods
@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Unforgiven/Unforgiven.txt">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/PsychoPatate/Skins%20-%20Weapons/Unforgiven/Unforgiven.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Fixes/Vanilla%20Game%20Fixes/Supernova%20Missing%20Material%20Fix/SuperNova%20Missing%20Material%20Fix%20v1.0.0.blcm">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Fixes/Vanilla%20Game%20Fixes/Supernova%20Missing%20Material%20Fix/SuperNova%20Missing%20Material%20Fix%20v1.0.0.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

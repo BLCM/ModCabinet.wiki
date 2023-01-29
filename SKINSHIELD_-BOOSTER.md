@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Exotek/RESOURCES/SKINSHIELD_-BOOSTER.exo">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Exotek/RESOURCES/SKINSHIELD_-BOOSTER.exo">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

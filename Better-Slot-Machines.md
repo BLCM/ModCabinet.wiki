@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Hemaxhu/World%20Mods/Better%20Slot%20Machines">Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Hemaxhu/World%20Mods/Better%20Slot%20Machines">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
