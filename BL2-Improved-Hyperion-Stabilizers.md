@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/BL2%20Improved%20Hyperion%20Stabilizers/BL2%20Improved%20Hyperion%20Stabilizers.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/BL2%20Improved%20Hyperion%20Stabilizers/BL2%20Improved%20Hyperion%20Stabilizers.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

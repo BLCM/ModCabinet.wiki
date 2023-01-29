@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Natsu235/Misc/Fast_Travels%20%28All%20One-Way%29.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Natsu235/Misc/Fast_Travels%20%28All%20One-Way%29.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

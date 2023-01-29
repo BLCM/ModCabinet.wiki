@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Quality%20of%20Life/COMs/Legendary%20COM%20Reskin.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Quality%20of%20Life/COMs/Legendary%20COM%20Reskin.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

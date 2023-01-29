@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Custom%20Gears/Custom%20Items/Custom%20Shields/Black%20Hole%20%26%20SuperNova%20On%20Steroids/Black%20Hole%20%26%20SuperNova%20On%20Steroids%20v1.0.0.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Custom%20Gears/Custom%20Items/Custom%20Shields/Black%20Hole%20%26%20SuperNova%20On%20Steroids/Black%20Hole%20%26%20SuperNova%20On%20Steroids%20v1.0.0.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

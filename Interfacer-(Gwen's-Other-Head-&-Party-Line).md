@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Weapons/Interfacer%20%28Gwen%27s%20Other%20Head%20%26%20Party%20Line%29.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Natsu235/BL2%20Stuff/Weapons/Interfacer%20%28Gwen%27s%20Other%20Head%20%26%20Party%20Line%29.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

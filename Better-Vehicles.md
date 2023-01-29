@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Teratorn43906/Better%20Vehicles%20%28SLAG%20IMMUNITY%21%20NO%2C%20I%27M%20NOT%20JOKING%29/BetterVehicles.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Teratorn43906/Better%20Vehicles%20%28SLAG%20IMMUNITY%21%20NO%2C%20I%27M%20NOT%20JOKING%29/BetterVehicles.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

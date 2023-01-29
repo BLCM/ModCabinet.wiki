@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/Really%20bright%20gold%20ish%20skins%20that%20burns%20your%20eyes" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/Really%20bright%20gold%20ish%20skins%20that%20burns%20your%20eyes">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

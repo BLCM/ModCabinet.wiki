@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Always%20Active%20Friendship%20Gulag%20Searchlights/Always%20Active%20Friendship%20Gulag%20Searchlights.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Apocalyptech/Always%20Active%20Friendship%20Gulag%20Searchlights/Always%20Active%20Friendship%20Gulag%20Searchlights.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Apocalyptech/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger/Guaranteed%20M0RQ%2C%20Cutie%20Killer%2C%20and%20Heartfull%20Splodger.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

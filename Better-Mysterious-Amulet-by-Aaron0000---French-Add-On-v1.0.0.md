@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Single%20Gear%20Overhauls/Better%20Mysterious%20Amulet%20by%20Aaron0000%20-%20French%20Add-On/Better%20Mysterious%20Amulet%20by%20Aaron0000%20French%20Translation%20v1.0.0.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Single%20Gear%20Overhauls/Better%20Mysterious%20Amulet%20by%20Aaron0000%20-%20French%20Add-On/Better%20Mysterious%20Amulet%20by%20Aaron0000%20French%20Translation%20v1.0.0.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

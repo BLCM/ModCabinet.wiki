@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Dr%20Dapper/Legendary%20Banshee%20%28Uses%20Kazy%27s%20skin%20replacer%21%29" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Dr%20Dapper/Legendary%20Banshee%20%28Uses%20Kazy%27s%20skin%20replacer%21%29">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Bundles/Steel%20Meridian%20Hekk-of-a%20Bundle/Steel%20Meridian%20Hekk-of-a%20Bundle" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Bundles/Steel%20Meridian%20Hekk-of-a%20Bundle/Steel%20Meridian%20Hekk-of-a%20Bundle">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

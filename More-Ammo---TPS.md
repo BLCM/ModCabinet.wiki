@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Coleby/Bigger%20Ammo%20SDUs" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Coleby/Bigger%20Ammo%20SDUs">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

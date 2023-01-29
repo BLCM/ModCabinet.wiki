@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by xilph3718
-
 - <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by PsychoPatate
+
+- <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by xilph3718
 
 
 ## Download Methods
@@ -18,7 +18,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Pistols/unforgiven.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Pistols/unforgiven.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Moxxi%20Skins%20Packs/Moxxi%20Signature%20Pinky%20Collection/TPS%20-%20Moxxi%20Signature%20Pinky%20Collection%20v1.0.0.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/Astor/Moxxi%20Skins%20Packs/Moxxi%20Signature%20Pinky%20Collection/TPS%20-%20Moxxi%20Signature%20Pinky%20Collection%20v1.0.0.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

@@ -8,11 +8,11 @@
 
 **Other mods with the same name:**
 
+- <a href="Orion%20-%20TPS">Orion - TPS</a>, by Jim Raven
+
 - <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by Jim Raven
 
 - <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by TheRealVenom
-
-- <a href="Orion%20-%20TPS">Orion - TPS</a>, by Jim Raven
 
 
 ## Download Methods
@@ -20,7 +20,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Orion.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Kazy/Mods/Gear/Weapons/Ports/BL1/Orion.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

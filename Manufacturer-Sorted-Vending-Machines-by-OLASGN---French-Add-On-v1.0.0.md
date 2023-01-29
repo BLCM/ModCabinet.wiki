@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Quality%20Of%20Life/Manufacturer%20Sorted%20Vending%20Machines%20by%20OLASGN/Manufacturer%20Sorted%20Vending%20Machines%20by%20OLASGN%20-%20French%20Add-On%20v1.0.0.blcm" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Astor/French%20Translation/Quality%20Of%20Life/Manufacturer%20Sorted%20Vending%20Machines%20by%20OLASGN/Manufacturer%20Sorted%20Vending%20Machines%20by%20OLASGN%20-%20French%20Add-On%20v1.0.0.blcm">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

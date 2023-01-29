@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/pyromaniac420710/dragon%20keep%20mods%20to%20rare%20drop%20pool/Add%20Dragon%20Keep%20Class%20Mods%20to%20Rare%20Drop%20Pool.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/pyromaniac420710/dragon%20keep%20mods%20to%20rare%20drop%20pool/Add%20Dragon%20Keep%20Class%20Mods%20to%20Rare%20Drop%20Pool.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

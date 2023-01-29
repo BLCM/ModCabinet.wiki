@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Teratorn43906/Badass%20Rank%20Buff%20for%20Deathtrap%20and%20Sabre/BadassStatsToDTandSabre.txt" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Teratorn43906/Badass%20Rank%20Buff%20for%20Deathtrap%20and%20Sabre/BadassStatsToDTandSabre.txt">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

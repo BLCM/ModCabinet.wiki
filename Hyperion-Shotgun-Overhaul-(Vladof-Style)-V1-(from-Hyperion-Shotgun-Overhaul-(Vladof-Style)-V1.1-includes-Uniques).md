@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/NB55NB/Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

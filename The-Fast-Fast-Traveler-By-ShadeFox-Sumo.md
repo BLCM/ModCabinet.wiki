@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/ShadeFox-Sumo/The%20Fast%20Fast%20Traveler%20By%20ShadeFox-Sumo" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/ShadeFox-Sumo/The%20Fast%20Fast%20Traveler%20By%20ShadeFox-Sumo">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>

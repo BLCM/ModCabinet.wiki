@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/Barrier%20Defender%20MKII" download>Download from Github</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tsunami/Barrier%20Defender%20MKII">Download from Github</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
