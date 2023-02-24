@@ -8,7 +8,6 @@
 - <a href="5xLevelChals">5xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="actual%20duels">actual duels</a>, by <a href="Ethel">Ethel</a>
 - <a href="AutoPickerUpper">AutoPickerUpper</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Better%20FFYL">Better FFYL</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="BLassic%20Mode">BLassic Mode</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Candylands">Candylands</a>, by <a href="mopioid">mopioid</a>
 - <a href="CandySaver">CandySaver</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -31,7 +30,6 @@
 - <a href="Rocket%20Jump%20Mod">Rocket Jump Mod</a>, by <a href="DrBones">DrBones</a>
 - <a href="SecondWindStuff">SecondWindStuff</a>, by <a href="Hydrattler">Hydrattler</a>
 - <a href="Simulate_More_Vault_Hunters">Simulate_More_Vault_Hunters</a>, by <a href="Naarin">Naarin</a>
-- <a href="Skills%20Active%20In%20Vehicles">Skills Active In Vehicles</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="SuperAggressive">SuperAggressive</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="TeamBattle">TeamBattle</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Unlimited%20Candies">Unlimited Candies</a>, by <a href="FromDarkHell">FromDarkHell</a>

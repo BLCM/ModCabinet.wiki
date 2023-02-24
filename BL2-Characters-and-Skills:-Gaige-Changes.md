@@ -18,7 +18,6 @@
 - <a href="Interspersed%20Outburst%20Buff">Interspersed Outburst Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Lazy%20Gaige%20Buffs">Lazy Gaige Buffs</a>, by <a href="Evanito">Evanito</a>
 - <a href="Myelin%20Change">Myelin Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
-- <a href="Perfect%20Anarchy">Perfect Anarchy</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Potent%20as%20a%20Pony%20Change">Potent as a Pony Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Rationaliest%20Anarchist">Rationaliest Anarchist</a>, by <a href="mopioid">mopioid</a>
 - <a href="RationalSMASHer">RationalSMASHer</a>, by <a href="AutumnWitch">AutumnWitch</a>

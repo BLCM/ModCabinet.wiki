@@ -10,7 +10,6 @@
 - <a href="Constant%20Reaper">Constant Reaper</a>, by <a href="Akathris">Akathris</a>
 - <a href="Hotfixes%20%28from%20Phaselock%28hotfix%29%20v2.1.txt%29%20by%20theNocturni">Hotfixes (from Phaselock(hotfix) v2.1.txt)</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Longer%20Phaselock%20Duration">Longer Phaselock Duration</a>, by <a href="Coleby">Coleby</a>
-- <a href="No%20Phase-Loss">No Phase-Loss</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Phaselock%20in%20FFYL">Phaselock in FFYL</a>, by <a href="Coleby">Coleby</a>
 - <a href="Phaselock%20Tweaks">Phaselock Tweaks</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="RefundSubSequence">RefundSubSequence</a>, by <a href="LightChaosman">LightChaosman</a>

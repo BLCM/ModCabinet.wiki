@@ -9,8 +9,6 @@
 - <a href="Antagonist_Slag_Icon">Antagonist_Slag_Icon</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Auto-booster%20v2">Auto-booster v2</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
-- <a href="Better%20Bee">Better Bee</a>, by <a href="Ostrix">Ostrix</a>
-- <a href="Better%20Boom%20Blaster">Better Boom Blaster</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="BetterBlackHoleAndImpaler">BetterBlackHoleAndImpaler</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Boss%20Rush">Boss Rush</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="CandyBag">CandyBag</a>, by <a href="AutumnWitch">AutumnWitch</a>

@@ -5,7 +5,6 @@
 
 - <a href="%28WIP%29%20Common%20and%20Rare%20weapon%20overhaul">(WIP) Common and Rare weapon overhaul</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="%28WIP%29%20Unique%20Parts">(WIP) Unique Parts</a>, by <a href="NB55NB">NB55NB</a>
-- <a href="Ammo%20Friendl-E-Techs">Ammo Friendl-E-Techs</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Ammo%20Regen%20Accessories">Ammo Regen Accessories</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="Assault%20Shotguns%20-%20BL2">Assault Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bayonet%20Enhancements%20V1.6%20by%20Orudeon">Bayonet Enhancements V1.6 by Orudeon</a>, by <a href="Orudeon">Orudeon</a>

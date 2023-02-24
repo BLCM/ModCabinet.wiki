@@ -99,7 +99,6 @@
 - <a href="The%20Eridian%20Crossbow">The Eridian Crossbow</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20lightning">The lightning</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="The%20lightning%20%28None%20crushing%29">The lightning (None crushing)</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="The%20Longshot">The Longshot</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="The%20Waifu%27s%20Raifu">The Waifu&#x27;s Raifu</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20XxRobbieQuikscoprxX">The XxRobbieQuikscoprxX</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheDragonBreath">TheDragonBreath</a>, by <a href="ozay3444">ozay3444</a>

@@ -24,7 +24,6 @@
 - <a href="Krieg%20Legendary%20Torch%20Com">Krieg Legendary Torch Com</a>, by <a href="Forkinator">Forkinator</a>
 - <a href="Legendary%20Banshee%20%28Uses%20Kazy%27s%20skin%20replacer%21%29">Legendary Banshee (Uses Kazy&#x27;s skin replacer!)</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Legendary%20Cat%20Overhaul">Legendary Cat Overhaul</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Legendary%20Cataclyst">Legendary Cataclyst</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Legendary%20Crunch%20Class%20Mod">Legendary Crunch Class Mod</a>, by <a href="Robo%20The%20Hobo">Robo The Hobo</a>
 - <a href="LEGENDARY%20CRUNCH%20COM">LEGENDARY CRUNCH COM</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Legendary%20Duelist%20beta">Legendary Duelist beta</a>, by <a href="ninjahawk0824">ninjahawk0824</a>

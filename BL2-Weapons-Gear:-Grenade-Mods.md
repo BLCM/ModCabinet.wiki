@@ -7,8 +7,6 @@
 - <a href="Bandit_Nasty_Surprise">Bandit_Nasty_Surprise</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Better%20Grenades%20%28from%20BetterGrenades%20v2.1.txt%29">Better Grenades (from BetterGrenades v2.1.txt)</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Better%20Grenades%20%28from%20BetterGrenadeTweaks.txt%29">Better Grenades (from BetterGrenadeTweaks.txt)</a>, by <a href="theNocturni">theNocturni</a>
-- <a href="Better%20Magic%20Missile">Better Magic Missile</a>, by <a href="Ostrix">Ostrix</a>
-- <a href="Blessing%20or%20Burden">Blessing or Burden</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Dyn%20O%27%20mite">Dyn O&#x27; mite</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Grenade%20Unlocker">Grenade Unlocker</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="HoppinBeety">HoppinBeety</a>, by <a href="Ugyuu">Ugyuu</a>

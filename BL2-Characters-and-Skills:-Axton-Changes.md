@@ -3,7 +3,6 @@
 <a href="Borderlands%202">← Go Back</a>
 
 
-- <a href="Axton%20Revisited">Axton Revisited</a>, by <a href="Ostrix">Ostrix</a>
 - <a href="Axton%20the%20War%20Priest">Axton the War Priest</a>, by <a href="Juso">Juso</a>
 - <a href="Badass%20Rank%20Buff%20for%20Sabre%20Turret%20and%20Deathtrap">Badass Rank Buff for Sabre Turret and Deathtrap</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="FFYLTurret%28hotfix%29">FFYLTurret(hotfix)</a>, by <a href="theNocturni">theNocturni</a>
