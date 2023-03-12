@@ -17,6 +17,7 @@
 - <a href="Item%20Part%20Notifier">Item Part Notifier</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Item%20Part%20Notifier%20for%20BL2%20Reborn">Item Part Notifier for BL2 Reborn</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="Loot%20Radar">Loot Radar</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="No%20Damage%20Numbers">No Damage Numbers</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Player%20HUD%20Element%20Remover%20-%20Version%201.1">Player HUD Element Remover - Version 1.1</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Red%20text%20explainer">Red text explainer</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="Teleport">Teleport</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

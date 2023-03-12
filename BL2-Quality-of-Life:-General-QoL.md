@@ -50,6 +50,7 @@
 - <a href="More%20Vehicles%20by%20OurLordAndSaviorGabeNewell">More Vehicles</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="no%20BAR%20skin%20rewards">no BAR skin rewards</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="No%20Damage%20Numbers">No Damage Numbers</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="No%20Mimics">No Mimics</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="No%20More%20Knocking">No More Knocking</a>, by <a href="Apocalyptech">Apocalyptech</a>

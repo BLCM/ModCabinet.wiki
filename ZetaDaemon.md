@@ -10,6 +10,7 @@
 - <a href="FFS%20Dialog%20Remover">FFS Dialog Remover</a>
 - <a href="Hyperion%20Better%20Kick">Hyperion Better Kick</a>
 - <a href="Moneyshot%20Fix">Moneyshot Fix</a>
+- <a href="No%20Damage%20Numbers">No Damage Numbers</a>
 - <a href="No%20Space%20Cowboy">No Space Cowboy</a>
 - <a href="Various%20Sal%20Fixes">Various Sal Fixes</a>
 
