@@ -2,7 +2,7 @@
 
 **Author:** <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 
-**Last Updated:** December 03, 2018
+**Last Updated:** March 23, 2023
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>
 
