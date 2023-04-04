@@ -28,5 +28,4 @@
 - <a href="Smaller%20Lighter%20Faster%20Buff">Smaller Lighter Faster Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Smaller%2C%20Lighter%2C%20Faster%20No%20Magazine%20Penalty">Smaller, Lighter, Faster No Magazine Penalty</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="ToggleGaige">ToggleGaige</a>, by <a href="soze">soze</a>
-- <a href="TPS%20Gaige">TPS Gaige</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unstoppable%20Force%20Deathtrap%20Movement%20Speed%20Bonus">Unstoppable Force Deathtrap Movement Speed Bonus</a>, by <a href="SentySent">SentySent</a>

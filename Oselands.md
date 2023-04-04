@@ -2,7 +2,7 @@
 
 **Author:** <a href="osetor74">osetor74</a>
 
-**Last Updated:** March 22, 2023
+**Last Updated:** April 02, 2023
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 

@@ -91,6 +91,7 @@
 - <a href="Siren%27s%20flame">Siren&#x27;s flame</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Slagga%202">Slagga 2</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
+- <a href="SMG">SMG</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="SMG%20Dahl%20Discord%20Solver%20-%20Bloody%20Edition%20v1.1.2">SMG Dahl Discord Solver - Bloody Edition v1.1.2</a>, by <a href="Astor">Astor</a>
 - <a href="SMG%20Dahl%20Discord%20Solver%20-%20Moxxi%20Edition%20v1.1.5">SMG Dahl Discord Solver - Moxxi Edition v1.1.5</a>, by <a href="Astor">Astor</a>
 - <a href="SMG%20Hyperion%20Splish%20Splash%20-%20Stendhal%20Edition%20v1.0.0">SMG Hyperion Splish Splash - Stendhal Edition v1.0.0</a>, by <a href="Astor">Astor</a>

@@ -10,6 +10,7 @@
 - <a href="Ajax%20Ogre">Ajax Ogre</a>, by <a href="Alex">Alex</a>
 - <a href="AK-12">AK-12</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="AK-47">AK-47</a>, by <a href="Coleby">Coleby</a>
+- <a href="Assault%20Rifle">Assault Rifle</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Avelyn">Avelyn</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Bastard%20-%20BL2">Bastard - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Battlefront">Battlefront</a>, by <a href="Dashiku">Dashiku</a>

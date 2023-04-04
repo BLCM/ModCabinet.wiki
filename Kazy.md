@@ -29,7 +29,6 @@
 - <a href="eTech%20Infinity">eTech Infinity</a>
 - <a href="Executioner%20by%20Kazy">Executioner</a>
 - <a href="Gemini">Gemini</a>
-- <a href="GloryHog">GloryHog</a>
 - <a href="Handcannon%20by%20Kazy">Handcannon</a>
 - <a href="Hecc%20-%20Gear-Dependant%20Shotgun">Hecc - Gear-Dependant Shotgun</a>
 - <a href="Hekk">Hekk</a>
@@ -41,7 +40,6 @@
 - <a href="Lightly%20Mashing">Lightly Mashing</a>
 - <a href="Maliwan%20Photon%20Cannon">Maliwan Photon Cannon</a>
 - <a href="Marxist%20-%20Unique%20Double-Tap%20Shotgun">Marxist - Unique Double-Tap Shotgun</a>
-- <a href="No%20Skill">No Skill</a>
 - <a href="Not%20as%20Bane-ful">Not as Bane-ful</a>
 - <a href="Not-Even-A-Quarter-Assed%20AjaxOgre">Not-Even-A-Quarter-Assed AjaxOgre</a>
 - <a href="Orion%20by%20Kazy%20-%20BL2">Orion - BL2</a>
@@ -63,7 +61,6 @@
 - <a href="The%20Cocky%20Hare">The Cocky Hare</a>
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>
 - <a href="The%20Steel%20Meridian%27s%20Hekk-of-a%20Bundle">The Steel Meridian&#x27;s Hekk-of-a Bundle</a>
-- <a href="TPS%20Gaige">TPS Gaige</a>
 - <a href="Troll">Troll</a>
 - <a href="Tsunami%20-%20Pearlescent%20SMG">Tsunami - Pearlescent SMG</a>
 - <a href="Twin%20Annarki%20-%20Red%20Text%20Material%20%20%20Barrel">Twin Annarki - Red Text Material / Barrel</a>

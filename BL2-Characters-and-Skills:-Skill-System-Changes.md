@@ -5,7 +5,6 @@
 
 - <a href="antibar">antibar</a>, by <a href="Ethel">Ethel</a>
 - <a href="Kill-Skill%20Lands">Kill-Skill Lands</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="No%20Skill">No Skill</a>, by <a href="Kazy">Kazy</a>
 - <a href="SilenceTheVoices%20Self-hit%20Scaling">SilenceTheVoices Self-hit Scaling</a>, by <a href="LaryIsland">LaryIsland</a>
 - <a href="Skill%20Scaling%20Patch">Skill Scaling Patch</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Skill%20System%20Tweaks">Skill System Tweaks</a>, by <a href="Coleby">Coleby</a>
