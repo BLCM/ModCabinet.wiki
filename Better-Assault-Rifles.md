@@ -1,4 +1,4 @@
-# Assault Rifle
+# Better Assault Rifles
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
@@ -30,6 +30,15 @@
 
 ## README
 
+Improves the quality of Assault Rilfes.
+Bandit starts with 2 projectiles.
+Removed dahl burst delay.
+Vladof gets reduced ammo cost like the launchers.
+Changed the wild accessory into an increased pellet count accessory.
+Improved the spin barrel.
+Various weapon type improvements.
 
+
+You will need to install [Python SDK](https://bl-sdk.github.io/) and [Command Extentions](https://bl-sdk.github.io/mods/CommandExtensions/) for this to work.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ZetaDaemon/Better%20Assault%20Rifles/README.md)

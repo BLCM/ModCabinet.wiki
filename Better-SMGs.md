@@ -1,4 +1,4 @@
-# SMG
+# Better SMGs
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
@@ -30,6 +30,16 @@
 
 ## README
 
+Improves the quality of SMGs.
+Bandit starts with 2 projectiles.
+Removed dahl burst delay.
+Maliwan now has splash by default.
+Damage accessory is now double.
+SMGs with the double accessory can get the anarchy title.
+Included my hyperion better kick mod for hyperion smgs.
+Various weapon type improvements.
 
+
+You will need to install [Python SDK](https://bl-sdk.github.io/) and [Command Extentions](https://bl-sdk.github.io/mods/CommandExtensions/) for this to work.
 
 [View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/ZetaDaemon/Better%20SMGs/README.md)
