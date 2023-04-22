@@ -2,7 +2,7 @@
 
 **Author:** <a href="ZetaDaemon">ZetaDaemon</a>
 
-**Last Updated:** April 04, 2023
+**Last Updated:** April 21, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
