@@ -28,6 +28,7 @@
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hyperion%20Better%20Kick">Hyperion Better Kick</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Lawed%26OrderedUp">Lawed&amp;OrderedUp</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="LegendaryBartender">LegendaryBartender</a>, by <a href="Yuri287">Yuri287</a>
 - <a href="Litho%27s%20Armory%3A%20Pandora%20Edition">Litho&#x27;s Armory: Pandora Edition</a>, by <a href="Lithobraker">Lithobraker</a>
 - <a href="Mashers%20-%20BL2">Mashers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="MissingSights">MissingSights</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
