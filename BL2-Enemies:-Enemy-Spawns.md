@@ -19,6 +19,7 @@
 - <a href="Loot%20Midget%20World">Loot Midget World</a>, by <a href="mopioid">mopioid</a>
 - <a href="More%20Animals%20On%20Pandora">More Animals On Pandora</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="More%20Chubbies">More Chubbies</a>, by <a href="Hemaxhu">Hemaxhu</a>
+- <a href="More%20Chubbies%2BEdit">More Chubbies+Edit</a>, by <a href="AceKuper">AceKuper</a>
 - <a href="More%20Loaders%20On%20Pandora%202">More Loaders On Pandora 2</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="More%20Loot%20Midget%20Containers">More Loot Midget Containers</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="More%20Muscles">More Muscles</a>, by <a href="Apocalyptech">Apocalyptech</a>

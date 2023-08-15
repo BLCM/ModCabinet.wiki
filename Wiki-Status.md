@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **August 15, 2023 02:30 AM +0000 (UTC)**
+this site was: **August 15, 2023 02:40 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -22,6 +22,12 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Invalid modfile `TPSGaige.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `Aarons_Alliegance_COMs_-_ProjectS_v1.blcm` specified in `Borderlands 2 mods/Aaron0000/Class Mods/cabinet.info`
 - ERROR: Invalid modfile `Discord_Gun_Reskin` specified in `Borderlands 2 mods/Ugyuu/cabinet.info`
+- ERROR: Unknown line "Difference compared to the original More Chubbies mod by Hemaxhu" inside `Borderlands 2 mods/AceKuper/cabinet.info`
+- ERROR: Unknown line "Organized the description a little bit better and wrote actual icnrease size." inside `Borderlands 2 mods/AceKuper/cabinet.info`
+- ERROR: Unknown line "Set all numbers for identical categories of enemies to the same largest number." inside `Borderlands 2 mods/AceKuper/cabinet.info`
+- ERROR: Unknown line "The icnrease compared to Vanilla makes Chubbies chance to spawnaround 1% of the time at best" inside `Borderlands 2 mods/AceKuper/cabinet.info`
+- ERROR: Unknown line "Added increas for the chance of Chubby Skags to spawn during Bloodwing Fight and Necromancers to Summon Chubbies." inside `Borderlands 2 mods/AceKuper/cabinet.info`
+- ERROR: Unknown line "Those two were missing from the original mod." inside `Borderlands 2 mods/AceKuper/cabinet.info`
 - ERROR: Invalid modfile `AngrierPat's HH Mod Pack` specified in `Borderlands 2 mods/AutumnWitch/HeadHunter Mods/cabinet.info`
 - ERROR: Invalid modfile `DashikusRepeater.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
