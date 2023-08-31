@@ -104,6 +104,7 @@
 - <a href="TheDragonBreath">TheDragonBreath</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheTalco">TheTalco</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="ThornV2">ThornV2</a>, by <a href="Ugyuu">Ugyuu</a>
+- <a href="Titanentoter%20Titan%20Slayer%20%28Amigo%20Sincero%20reskin%29">Titanentoter/Titan Slayer (Amigo Sincero reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="TobyV2">TobyV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Toothprick">Toothprick</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Trojan">Trojan</a>, by <a href="soze">soze</a>

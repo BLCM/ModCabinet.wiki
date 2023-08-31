@@ -48,6 +48,7 @@
 - <a href="FlameThrower%20by%20Tsunami">FlameThrower</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Florentine%202.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Frostfire">Frostfire</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Give%20Maliwan%20SMG%20stock%20Dahl%20stats">Give Maliwan SMG stock Dahl stats</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Grakata">Grakata</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Hades%20by%20CzRSpecV">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>

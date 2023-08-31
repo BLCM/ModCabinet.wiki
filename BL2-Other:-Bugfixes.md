@@ -8,6 +8,7 @@
 - <a href="Breath_%26_Blood_of_Terra_Rarity">Breath_&amp;_Blood_of_Terra_Rarity</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Correct%20E-Tech%20Launcher%20Material.">Correct E-Tech Launcher Material.</a>, by <a href="Shadowevil">Shadowevil</a>
 - <a href="Crossfire_Fuse_Time">Crossfire_Fuse_Time</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Enemy%20lootpool%20adjuster">Enemy lootpool adjuster</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="Fight_for_Sanctuary_Weapons">Fight_for_Sanctuary_Weapons</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Gemstone%20Loot%20Pools%20by%20Orudeon">Gemstone Loot Pools by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
@@ -21,6 +22,7 @@
 - <a href="Physx%20Fix%20-%20Execute%20only%20in%20main%20menu">Physx Fix - Execute only in main menu</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Salvador_Lay_Waste_Skill_%5BEN%5D">Salvador_Lay_Waste_Skill_[EN]</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Seraph%20Vendor%20Compat%20Fix">Seraph Vendor Compat Fix</a>, by <a href="Ethel">Ethel</a>
+- <a href="Shadow%20of%20the%20Seraphs%20red%20text%20typo%20fix">Shadow of the Seraphs red text typo fix</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Skill%20Scaling%20Patch">Skill Scaling Patch</a>, by <a href="55tumbl">55tumbl</a>
 - <a href="Text%20Fixes">Text Fixes</a>, by <a href="apple1417">apple1417</a>
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>

@@ -24,6 +24,7 @@
 - <a href="Configurable%20Vehicles">Configurable Vehicles</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Customizable%20Boosted%20Characters">Customizable Boosted Characters</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Customizable%20Player%20Audio%20Muter">Customizable Player Audio Muter</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="DexiEridiumFix">DexiEridiumFix</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Dialog%20Remover">Dialog Remover</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Disable%20Pickup%20Equip%20and%20Down%20Suicide">Disable Pickup Equip and Down Suicide</a>, by <a href="Checometer">Checometer</a>

@@ -13,10 +13,12 @@
 - <a href="Booperlands">Booperlands</a>, by <a href="mopioid">mopioid</a>
 - <a href="Chubbies%20rename">Chubbies rename</a>, by <a href="Ezeith">Ezeith</a>
 - <a href="derptrap">derptrap</a>, by <a href="Ethel">Ethel</a>
+- <a href="Get%20Out%20Of%20FFYL%20Free%20Card%20%28Norfleet%20rename%29">Get Out Of FFYL Free Card (Norfleet rename)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="GiantLands">GiantLands</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="INFINITY%20MASS%20DROP">INFINITY MASS DROP</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Jagermeister">Jagermeister</a>, by <a href="dagossj999">dagossj999</a>
 - <a href="King%20Bonerfart">King Bonerfart</a>, by <a href="Ethel">Ethel</a>
+- <a href="Legendary%20Catgirl%20%28legendary%20cat%20rename%29">Legendary Catgirl (legendary cat rename)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="legendary%20loot%20giants">legendary loot giants</a>, by <a href="Ethel">Ethel</a>
 - <a href="Live%20Dismember">Live Dismember</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Makes%20FromDarkHell%20%28DorkHeck%29%20a%20loser">Makes FromDarkHell (DorkHeck) a loser</a>, by <a href="Akathris">Akathris</a>

@@ -38,12 +38,15 @@
 - <a href="Court%20of%20Dreams">Court of Dreams</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Dahl%20Skins%20V3">Dahl Skins V3</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="DAVE%27S%20SKIN%20PACK%20i01">DAVE&#x27;S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
 - <a href="DeBanditized%20Bitch%20Reskin%20by%20SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="Deliverence%20Alternative">Deliverence Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Desert%20Rose%20%28Pimpernel%20Maliwan%20reskin%29">Desert Rose (Pimpernel Maliwan reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Devastator">Devastator</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Elemental%20Resistance%20Shield%20Glows">Elemental Resistance Shield Glows</a>, by <a href="Kazy">Kazy</a>
 - <a href="Evolution%20-%20BL2">Evolution - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Fallen%20King%20%28Scorpio%20reskin%29">Fallen King (Scorpio reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Fastball%20-%20BL2">Fastball - BL2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Fireball">Fireball</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="FireBee">FireBee</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -56,6 +59,7 @@
 - <a href="gemsnoglow">gemsnoglow</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Gemstone%20Skin%20Fixes">Gemstone Skin Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Gemstones%20Redux">Gemstones Redux</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Give%20Maliwan%20SMG%20stock%20Dahl%20stats">Give Maliwan SMG stock Dahl stats</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Godfinger%20Jakobs%20Barrel">Godfinger Jakobs Barrel</a>, by <a href="Ethel">Ethel</a>
 - <a href="GoldALLTHETHINGS">GoldALLTHETHINGS</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Goldfinger">Goldfinger</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -78,6 +82,7 @@
 - <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="LoveThumper">LoveThumper</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Lyudmila%20%28Lyuda%20reskin%29">Lyudmila (Lyuda reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="MagicMissilex2">MagicMissilex2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MagicMissilex4">MagicMissilex4</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="ManlyMan">ManlyMan</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -90,6 +95,7 @@
 - <a href="Moxxi%20Signature%20Pinky%20Skin%20Pack%20v1.0.0">Moxxi Signature Pinky Skin Pack v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Multi-toned%20Garnet%20Weapon%20Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
 - <a href="NastySurprise">NastySurprise</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Natsu%20Sora%20Summer%20Sky%20%28Sandhawk%20reskin%29">Natsu Sora/Summer Sky (Sandhawk reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="New%20Gemstones">New Gemstones</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="No%20Fidget%20spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Misleading%20Orange%20Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
@@ -115,6 +121,7 @@
 - <a href="PsychoPatch">PsychoPatch</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="PunChee">PunChee</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Quasar">Quasar</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Rainfall%20%28Emperor%20reskin%20for%20UCP%20TPS%20Torrent%29">Rainfall (Emperor reskin for UCP TPS Torrent)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Rarity%20Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
 - <a href="Rarity%20Level%20Color">Rarity Level Color</a>, by <a href="pyromaniac420710">pyromaniac420710</a>
 - <a href="RARITYCHANGES%20by%20HolyHades">RARITYCHANGES</a>, by <a href="HolyHades">HolyHades</a>
@@ -136,8 +143,10 @@
 - <a href="Stinger">Stinger</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Storm%20by%20PsychoPatate">Storm</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Storm%20by%20Natsu235">Storm</a>, by <a href="Natsu235">Natsu235</a>
+- <a href="Storm%20%28lightning%20gloss%20reskin%29">Storm (lightning gloss reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="StormFront">StormFront</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="SWORDSPLOSION%21%21%21">SWORDSPLOSION!!!</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Titanentoter%20Titan%20Slayer%20%28Amigo%20Sincero%20reskin%29">Titanentoter/Titan Slayer (Amigo Sincero reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="TPS_Cheat_Code">TPS_Cheat_Code</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Flayer">TPS_Flayer</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Frostfire">TPS_Frostfire</a>, by <a href="Natsu235">Natsu235</a>
