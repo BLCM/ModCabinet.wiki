@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** September 03, 2019
+**Last Updated:** September 04, 2023
 
 **In Categories:** <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Fast%20Travel">Fast Travel</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Map%20Alterations">Map Alterations</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>, <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>, <a href="BL2%20Maps%20and%20Public%20Transport%3A%20Vehicles">Vehicles</a>
 
@@ -98,7 +98,7 @@ requirement)
 
 ## Description (from inside mod)
 
-    BL2 Mega TimeSaver XL v1.0.0
+    BL2 Mega TimeSaver XL v1.0.1
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -114,6 +114,10 @@ requirement)
 
 
 ## Changelog
+
+**v1.0.1**, September 4, 2023:
+* Fixed a bug where the main door to the Splinter Group lair (in Bloodshot
+Stronghold) doesn't open properly.
 
 **v1.0.0**, September 3, 2019:
 * Initial public release
