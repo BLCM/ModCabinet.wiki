@@ -2,7 +2,7 @@
 
 **Author:** <a href="Apocalyptech">Apocalyptech</a>
 
-**Last Updated:** August 21, 2019
+**Last Updated:** September 05, 2023
 
 **In Categories:** <a href="TPS%20Other%3A%20Cheat%20Mods">Cheat Mods</a>, <a href="TPS%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
 
@@ -73,7 +73,7 @@ the BL2 version is.
 
 ## Description (from inside mod)
 
-    TPS Better Loot Mod v1.1.1
+    TPS Better Loot Mod v1.1.2
     by Apocalyptech
     Licensed under Public Domain / CC0 1.0 Universal
     
@@ -92,7 +92,10 @@ the BL2 version is.
 
 ## Changelog
 
-**v1.1.1**, August 21, 2019:
+**v1.1.2**, September 5, 2023 (commit `e02680931686763dd612a8b444bb069cf395c0d8`)
+* Added in the non-legendary Holodome Onslaught class mods to the world drop pools
+
+**v1.1.1**, August 21, 2019 (commit `9ce3e6822e7ef6b8e7031003062bd44eed9fc200`):
 * Added the Heart Breaker as a potential legendary shotgun
 
 **v1.1.0**, July 27, 2018 (commit `11073b0bfb839721a3a23cc6baff40b4ebf337ee`):

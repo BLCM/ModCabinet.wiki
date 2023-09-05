@@ -69,6 +69,7 @@
 - <a href="Night%20Court">Night Court</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Nightshade">Nightshade</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Not%20as%20Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
+- <a href="Overheat%20%28Good%20Touch%20OP%20buff%29">Overheat (Good Touch OP buff)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="owl">owl</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="patch%20%28from%20Calypso.txt%29%20by%20Jejjo%20-%20BL2">patch (from Calypso.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Phoenix">Phoenix</a>, by <a href="Kazy">Kazy</a>
