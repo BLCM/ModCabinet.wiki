@@ -28,6 +28,7 @@
 - <a href="Chopper">Chopper</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Chopper-style%20CHOPPER">Chopper-style CHOPPER</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="CleanButcher">CleanButcher</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Cleaner%20Maya%20visuals">Cleaner Maya visuals</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="CleanInterfacer">CleanInterfacer</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="CleanLadyFist">CleanLadyFist</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Cobra%20Plus">Cobra Plus</a>, by <a href="Aaron0000">Aaron0000</a>

@@ -18,6 +18,7 @@
 - <a href="BL2%20Sorted%20Fast%20Travel">BL2 Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Blocking%20Door%20Removal">Blocking Door Removal</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Character%20Commands">Character Commands</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Cleaner%20Maya%20visuals">Cleaner Maya visuals</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Colored_Fibber_Barrels%20-%20BL2">Colored_Fibber_Barrels - BL2</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Compact%20Sanctuary">Compact Sanctuary</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Configurable%20Catch-A-Ride">Configurable Catch-A-Ride</a>, by <a href="Apocalyptech">Apocalyptech</a>
