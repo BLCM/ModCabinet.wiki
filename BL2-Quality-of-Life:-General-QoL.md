@@ -36,6 +36,7 @@
 - <a href="FFS%20Dialog%20Remover">FFS Dialog Remover</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Fragile%20Minecraft%20Blocks">Fragile Minecraft Blocks</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Free%20Raid%20Boss%20Cost">Free Raid Boss Cost</a>, by <a href="Freya">Freya</a>
+- <a href="Give%20Maliwan%20SMG%20sight%20reticle%20a%20dot">Give Maliwan SMG sight reticle a dot</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Global%20Changes">Global Changes</a>, by <a href="Checometer">Checometer</a>
 - <a href="Gunless%20Unique%20Drop%20Sound%20Notifier">Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Hide%20Undiscovered%20Missions">Hide Undiscovered Missions</a>, by <a href="AutumnWitch">AutumnWitch</a>

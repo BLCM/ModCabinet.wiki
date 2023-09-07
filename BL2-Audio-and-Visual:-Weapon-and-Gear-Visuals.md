@@ -60,6 +60,7 @@
 - <a href="gemsnoglow">gemsnoglow</a>, by <a href="00Schmidt">00Schmidt</a>
 - <a href="Gemstone%20Skin%20Fixes">Gemstone Skin Fixes</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Gemstones%20Redux">Gemstones Redux</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Give%20Maliwan%20SMG%20sight%20reticle%20a%20dot">Give Maliwan SMG sight reticle a dot</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Give%20Maliwan%20SMG%20stock%20Dahl%20stats">Give Maliwan SMG stock Dahl stats</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Godfinger%20Jakobs%20Barrel">Godfinger Jakobs Barrel</a>, by <a href="Ethel">Ethel</a>
 - <a href="GoldALLTHETHINGS">GoldALLTHETHINGS</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -86,6 +87,7 @@
 - <a href="Lyudmila%20%28Lyuda%20reskin%29">Lyudmila (Lyuda reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="MagicMissilex2">MagicMissilex2</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MagicMissilex4">MagicMissilex4</a>, by <a href="PsychoPatate">PsychoPatate</a>
+- <a href="Maliwan%20SMGs%20lightning%20gloss%20reskin">Maliwan SMGs lightning gloss reskin</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="ManlyMan">ManlyMan</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Matching%20Barrels">Matching Barrels</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="MeteorShower">MeteorShower</a>, by <a href="PsychoPatate">PsychoPatate</a>
