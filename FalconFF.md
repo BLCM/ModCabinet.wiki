@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** July 13, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -32,7 +32,7 @@
 
     RESTING FALCON - LONGBOW OVERHAUL
     
-    By Dave
+    By Tofu!
     
     A QUICK NOTE --
     
@@ -50,7 +50,7 @@
     
     Keep making cool shit.    (:
     
-    -Dave
+    -Tofu
     
     ---------------------------------
     >	>>> GUN INFO - - PLEASE READ: <<<
