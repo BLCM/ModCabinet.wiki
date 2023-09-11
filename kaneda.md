@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** April 13, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Rocket%20Launchers">Rocket Launchers</a>
 
@@ -31,7 +31,7 @@
 ## Description (from inside mod)
 
     KANEDA'S LASER
-    By Dave
+    By Tofu
     
     BUNNY LAUNCHER FULL OVERHAUL
     KANEDA'S LASER FROM THE PRESEQUEL RECREATION

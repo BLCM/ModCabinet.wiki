@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** September 21, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
@@ -32,7 +32,7 @@
 
     POCKET KNIFE - GUNERANG OVERHAUL
     
-    By Dave
+    By Tofu
     
     No I'm not back to modding, I was just messing around with things and found out I could make this. So I did.
     
@@ -59,6 +59,6 @@
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     
     HAVE FUN.
-    -Dave
+    -Tofu
     
     :)

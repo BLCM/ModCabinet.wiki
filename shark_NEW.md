@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** April 23, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
@@ -32,7 +32,7 @@
 
     SHARK - SAND HAWK OVERHAUL
     
-    By Dave
+    By Tofu
     
     GUN INFO:
     

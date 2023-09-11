@@ -40,7 +40,6 @@
 - <a href="CrackedSash">CrackedSash</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Dahl%20Skins%20V3">Dahl Skins V3</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>, by <a href="Maplestruck">Maplestruck</a>
-- <a href="DAVE%27S%20SKIN%20PACK%20i01">DAVE&#x27;S SKIN PACK i01</a>, by <a href="Dave">Dave</a>
 - <a href="DeBanditized%20Bitch%20Reskin%20by%20SentySent">DeBanditized Bitch Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>
 - <a href="Deliverence%20Alternative">Deliverence Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Desert%20Rose%20%28Pimpernel%20Maliwan%20reskin%29">Desert Rose (Pimpernel Maliwan reskin)</a>, by <a href="Maplestruck">Maplestruck</a>

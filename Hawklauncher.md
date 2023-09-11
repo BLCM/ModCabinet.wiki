@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** August 30, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
@@ -32,7 +32,7 @@
 
     FLEET LAUNCHER & HAWK STRIKE - BUNNY + INVADER OVERHAULS
     
-    By Dave
+    By Tofu
     
     No I'm not back to modding, I just had this stupid idea and did it to prove to myself I could do it.
     

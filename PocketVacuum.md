@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** April 15, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Pistols">Pistols</a>
 
@@ -32,7 +32,7 @@
 
     THE POCKET VACUUM AND THE ANOMALY - THUNDERFIST AND GROG OVERHAULS
     
-    By Dave
+    By Tofu
     
     ****************************************************************
     

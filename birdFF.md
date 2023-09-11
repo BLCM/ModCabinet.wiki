@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** August 30, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -32,7 +32,7 @@
 
     FREMINGTON'S RAILGUN - SINGING BIRD
     
-    By Dave
+    By Tofu
     
     FINAL VERSION - IF THE SKIN IS TOO BRIGHT, USE birdCF.txt INSTEAD
     
