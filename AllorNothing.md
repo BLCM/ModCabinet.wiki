@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** April 22, 2017
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -32,7 +32,7 @@
 
     ALL OR NOTHING - PIMPERNEL OVERHAUL
     
-    By Dave
+    By Tofu
     
     IMPORTANT, PLEASE READ - MAYA'S PHASELOCK MESSES WITH STUFF. ALLEGEDLY IT'S DUE TO THE FACT THAT FIRING THE GUN KILLS YOU THUS ENDING
     PASELOCK, CAUSING ENEMIES TO DROP DOWN AND BE MISSED BY THE BULLET. PLAY ANOTHER CHARACTER OR JUST DON'T PHASELOCK TARGETS. OR JUST

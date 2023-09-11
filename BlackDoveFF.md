@@ -2,7 +2,7 @@
 
 **Author:** <a href="Dave">Dave</a>
 
-**Last Updated:** April 05, 2018
+**Last Updated:** September 11, 2023
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -32,7 +32,7 @@
 
     BLACK DOVE - MORNINGSTAR OVERHAUL
     
-    By Dave
+    By Tofu
     
     I know I said about 18 times I'm not really back to modding but it's true, this is like the 3rd gun I made in about 5 months; I'm just making these from time to time
     now rather than actively trying to work on stuff.
@@ -82,7 +82,7 @@
     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
     
     HAVE FUN.
-    -Dave
+    -Tofu
     
     :)
     
