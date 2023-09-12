@@ -88,7 +88,7 @@
 - <a href="Ruin">Ruin</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="SandHawkV1.1">SandHawkV1.1</a>, by <a href="Greem">Greem</a>
 - <a href="SandMaker">SandMaker</a>, by <a href="The_Wanderer_2.0">The_Wanderer_2.0</a>
-- <a href="shark_NEW">shark_NEW</a>, by <a href="Dave">Dave</a>
+- <a href="shark_NEW">shark_NEW</a>, by <a href="Tofu">Tofu</a>
 - <a href="SHL-328_Banshee">SHL-328_Banshee</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
 - <a href="ShockStorm">ShockStorm</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Siren%27s%20flame">Siren&#x27;s flame</a>, by <a href="Riftedge">Riftedge</a>

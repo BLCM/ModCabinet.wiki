@@ -7,7 +7,7 @@
 - <a href="Adds%20Grenade%20Damage%20to%20Cobra">Adds Grenade Damage to Cobra</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Advancer">Advancer</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="allfremington_5-1-2mingamestage">allfremington_5-1-2mingamestage</a>, by <a href="Kazy">Kazy</a>
-- <a href="AllorNothing">AllorNothing</a>, by <a href="Dave">Dave</a>
+- <a href="AllorNothing">AllorNothing</a>, by <a href="Tofu">Tofu</a>
 - <a href="Ancient%20%28Pitchfork%20Replacer%29">Ancient (Pitchfork Replacer)</a>, by <a href="Freya">Freya</a>
 - <a href="APR">APR</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Assassin_Railgun">Assassin_Railgun</a>, by <a href="smithxn">smithxn</a>
@@ -16,9 +16,9 @@
 - <a href="Bedrum">Bedrum</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Bessie%20by%20Kazy">Bessie</a>, by <a href="Kazy">Kazy</a>
 - <a href="bessie%20by%20MegaCyber151">bessie</a>, by <a href="MegaCyber151">MegaCyber151</a>
-- <a href="birdCF">birdCF</a>, by <a href="Dave">Dave</a>
-- <a href="birdFF">birdFF</a>, by <a href="Dave">Dave</a>
-- <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Dave">Dave</a>
+- <a href="birdCF">birdCF</a>, by <a href="Tofu">Tofu</a>
+- <a href="birdFF">birdFF</a>, by <a href="Tofu">Tofu</a>
+- <a href="BlackDoveFF">BlackDoveFF</a>, by <a href="Tofu">Tofu</a>
 - <a href="Brasil">Brasil</a>, by <a href="Coleby">Coleby</a>
 - <a href="Brendah">Brendah</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Court%20of%20Nightmares">Court of Nightmares</a>, by <a href="Rhysand">Rhysand</a>
@@ -37,8 +37,8 @@
 - <a href="Elephant%20Gun">Elephant Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Executioner%20by%20Kazy">Executioner</a>, by <a href="Kazy">Kazy</a>
 - <a href="Executioner%20by%20TheRealVenom">Executioner</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="FalconFF">FalconFF</a>, by <a href="Dave">Dave</a>
-- <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Dave">Dave</a>
+- <a href="FalconFF">FalconFF</a>, by <a href="Tofu">Tofu</a>
+- <a href="FriendlyAoN">FriendlyAoN</a>, by <a href="Tofu">Tofu</a>
 - <a href="God%20of%20Mischief%20v3">God of Mischief v3</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="GyroJetCobra">GyroJetCobra</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="HexTheDeathLord">HexTheDeathLord</a>, by <a href="ozay3444">ozay3444</a>
@@ -91,8 +91,8 @@
 - <a href="Skullmasher">Skullmasher</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Sniper%20Acc%202%20Gamble">Sniper Acc 2 Gamble</a>, by <a href="Ethel">Ethel</a>
 - <a href="SublightMK2">SublightMK2</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
-- <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Dave">Dave</a>
-- <a href="SupremacyFF">SupremacyFF</a>, by <a href="Dave">Dave</a>
+- <a href="Supremacy_purps">Supremacy_purps</a>, by <a href="Tofu">Tofu</a>
+- <a href="SupremacyFF">SupremacyFF</a>, by <a href="Tofu">Tofu</a>
 - <a href="Swagneto">Swagneto</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Sydney%20Sleeper">Sydney Sleeper</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="The%20Diesel">The Diesel</a>, by <a href="vWolvenn">vWolvenn</a>

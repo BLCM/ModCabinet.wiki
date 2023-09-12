@@ -26,7 +26,7 @@
 - <a href="Homing%20Missile%20Pod%20Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="IncredibleHulk%20v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="KaBAM%21%5BAhab%20Replacement%5D">KaBAM![Ahab Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
-- <a href="kaneda">kaneda</a>, by <a href="Dave">Dave</a>
+- <a href="kaneda">kaneda</a>, by <a href="Tofu">Tofu</a>
 - <a href="Kaneda%27s%20Laser">Kaneda&#x27;s Laser</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
 - <a href="Koffee">Koffee</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>

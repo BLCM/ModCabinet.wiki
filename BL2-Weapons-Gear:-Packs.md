@@ -13,7 +13,7 @@
 - <a href="Gearbox%20Guns%20Plus">Gearbox Guns Plus</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Grenade%20Launcher%20%26%20Kerblaster">Grenade Launcher &amp; Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="Hardcore%20Weapons%20%28Plan%20Scraped%29">Hardcore Weapons (Plan Scraped)</a>, by <a href="Tsunami">Tsunami</a>
-- <a href="Hawklauncher">Hawklauncher</a>, by <a href="Dave">Dave</a>
+- <a href="Hawklauncher">Hawklauncher</a>, by <a href="Tofu">Tofu</a>
 - <a href="Hitman">Hitman</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Industrial%20Weapons">Industrial Weapons</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Mike%27s%20Weapon%20Mod">Mike&#x27;s Weapon Mod</a>, by <a href="soze">soze</a>

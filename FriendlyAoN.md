@@ -1,6 +1,6 @@
 # FriendlyAoN
 
-**Author:** <a href="Dave">Dave</a>
+**Author:** <a href="Tofu">Tofu</a>
 
 **Last Updated:** September 12, 2023
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Dave/FriendlyAoN.txt">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/Tofu/FriendlyAoN.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Dave">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/Tofu">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -44,6 +44,7 @@
     CANNOT BE HIPFIRED OR SHOT IN FFYL.
     SETS HEALTH AND SHIELDS TO 1 WHEN SCOPED IN TO ENHANCE YOUR ANXIETY EXPERIENCE.
     HEALTH VERY QUICKLY REGENERATES WHEN UNSCOPED, THIS SHOULD >MOSTLY< PREVENT DEATHS FROM WALKING INTO ACID AND SUCH.
+    BULLET SPEED IS REDUCED TO INCREASE SECOND WIND CONSISTENCY
     
     (:
     

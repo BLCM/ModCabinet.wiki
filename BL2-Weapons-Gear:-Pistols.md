@@ -95,8 +95,8 @@
 - <a href="Pistol%20Double%20Accessory%20Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>
 - <a href="PistolsRedoneV1">PistolsRedoneV1</a>, by <a href="FabledSaiko">FabledSaiko</a>
 - <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="PocketKnife">PocketKnife</a>, by <a href="Dave">Dave</a>
-- <a href="PocketVacuum">PocketVacuum</a>, by <a href="Dave">Dave</a>
+- <a href="PocketKnife">PocketKnife</a>, by <a href="Tofu">Tofu</a>
+- <a href="PocketVacuum">PocketVacuum</a>, by <a href="Tofu">Tofu</a>
 - <a href="Poindexter">Poindexter</a>, by <a href="TheRealVenom">TheRealVenom</a>
 - <a href="Poison">Poison</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Powerhouse">Powerhouse</a>, by <a href="Juso">Juso</a>
