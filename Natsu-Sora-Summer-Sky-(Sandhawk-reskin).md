@@ -2,7 +2,7 @@
 
 **Author:** <a href="Maplestruck">Maplestruck</a>
 
-**Last Updated:** August 31, 2023
+**Last Updated:** September 15, 2023
 
 **In Categories:** <a href="BL2%20Audio%20and%20Visual%3A%20Weapon%20and%20Gear%20Visuals">Weapon and Gear Visuals</a>
 
