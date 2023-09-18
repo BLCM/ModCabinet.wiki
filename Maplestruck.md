@@ -7,6 +7,7 @@
 [(Go directly to Maplestruck's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/Maplestruck)
 
 
+- <a href="Allocated%20Steel%20%28Sawbar%29">Allocated Steel (Sawbar)</a>
 - <a href="Cleaner%20Maya%20visuals">Cleaner Maya visuals</a>
 - <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>
 - <a href="Desert%20Rose%20%28Pimpernel%20Maliwan%20reskin%29">Desert Rose (Pimpernel Maliwan reskin)</a>
