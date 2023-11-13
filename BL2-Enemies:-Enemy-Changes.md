@@ -24,6 +24,7 @@
 - <a href="NoMoreEnemyBulletReflection">NoMoreEnemyBulletReflection</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="removes%20badassasaurus%20rexs%20bullet%20reflection">removes badassasaurus rexs bullet reflection</a>, by <a href="Ethel">Ethel</a>
 - <a href="Saturn%20Crit%20spots">Saturn Crit spots</a>, by <a href="Ethel">Ethel</a>
+- <a href="Shorter%20Dexi%20Delay">Shorter Dexi Delay</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Skeletons%20Suck%20Less">Skeletons Suck Less</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uber%20Terramorphous">Uber Terramorphous</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

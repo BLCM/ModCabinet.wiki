@@ -70,6 +70,7 @@
 - <a href="Shield%20Capacity%20Buff%20Uncapper">Shield Capacity Buff Uncapper</a>, by <a href="HypeRabbit">HypeRabbit</a>
 - <a href="Shock%20and%20AUGH">Shock and AUGH</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="ShockinglyClear">ShockinglyClear</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Shorter%20Dexi%20Delay">Shorter Dexi Delay</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Shorter%20Fast%20Travel%20Waiting%20Time%20v1.0.0%20-%20BL2">Shorter Fast Travel Waiting Time v1.0.0 - BL2</a>, by <a href="Astor">Astor</a>
 - <a href="slipless_crit">slipless_crit</a>, by <a href="Kazy">Kazy</a>
 - <a href="Swordsplosion%20Fix">Swordsplosion Fix</a>, by <a href="Kieitrio">Kieitrio</a>
