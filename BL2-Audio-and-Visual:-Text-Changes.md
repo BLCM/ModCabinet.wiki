@@ -16,6 +16,7 @@
 - <a href="S%26S%20AllegianceCOMs%20Fix">S&amp;S AllegianceCOMs Fix</a>, by <a href="Elfy">Elfy</a>
 - <a href="Shadow%20of%20the%20Seraphs%20red%20text%20typo%20fix">Shadow of the Seraphs red text typo fix</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Slow%20Hand%20%28new%20red%20text%29">Slow Hand (new red text)</a>, by <a href="Maplestruck">Maplestruck</a>
+- <a href="Slur%20Removal">Slur Removal</a>, by <a href="Sunsh1neRae">Sunsh1neRae</a>
 - <a href="Text%20Fixes">Text Fixes</a>, by <a href="apple1417">apple1417</a>
 - <a href="The%20Red%20Text%20Inconsistency%20Patch">The Red Text Inconsistency Patch</a>, by <a href="Kazy">Kazy</a>
 - <a href="Yellow_Jacket_Red_Text_%5BFR%5D">Yellow_Jacket_Red_Text_[FR]</a>, by <a href="Natsu235">Natsu235</a>

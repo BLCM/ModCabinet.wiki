@@ -26,6 +26,7 @@
 - <a href="Saturn%20Crit%20spots">Saturn Crit spots</a>, by <a href="Ethel">Ethel</a>
 - <a href="Shorter%20Dexi%20Delay">Shorter Dexi Delay</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Skeletons%20Suck%20Less">Skeletons Suck Less</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Slur%20Removal">Slur Removal</a>, by <a href="Sunsh1neRae">Sunsh1neRae</a>
 - <a href="Stalkers%20Use%20Shields">Stalkers Use Shields</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Uber%20Terramorphous">Uber Terramorphous</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="UVHM%20Beefcake">UVHM Beefcake</a>, by <a href="Ethel">Ethel</a>
