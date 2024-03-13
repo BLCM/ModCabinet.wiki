@@ -25,3 +25,4 @@
 - <a href="TPS%20Invulnerable%20Escortees">TPS Invulnerable Escortees</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Mega%20TimeSaver%20XL">TPS Mega TimeSaver XL</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="TPS%20Sorted%20Fast%20Travel">TPS Sorted Fast Travel</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="Vacuum%20Combustion">Vacuum Combustion</a>, by <a href="Zazk0u">Zazk0u</a>
