@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **March 13, 2024 10:50 PM +0000 (UTC)**
+this site was: **March 15, 2024 11:10 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -20,8 +20,6 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Invalid modfile `GloryHog.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `NoSkill.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `TPSGaige.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
-- WARNING: Invalid category "gear-packs" in `Borderlands 2 mods/TheArcanist/cabinet.info`
-- ERROR: No categories found for the mod in `Borderlands 2 mods/TheArcanist/cabinet.info`
 - ERROR: Invalid modfile `Aarons_Alliegance_COMs_-_ProjectS_v1.blcm` specified in `Borderlands 2 mods/Aaron0000/Class Mods/cabinet.info`
 - ERROR: Invalid modfile `Discord_Gun_Reskin` specified in `Borderlands 2 mods/Ugyuu/cabinet.info`
 - ERROR: Unknown line "Difference compared to the original More Chubbies mod by Hemaxhu" inside `Borderlands 2 mods/AceKuper/cabinet.info`
