@@ -2,7 +2,7 @@
 
 **Author:** <a href="Sunsh1neRae">Sunsh1neRae</a>
 
-**Last Updated:** November 30, 2023
+**Last Updated:** April 01, 2024
 
 **In Categories:** <a href="BL2%20Enemies%3A%20Enemy%20Changes">Enemy Changes</a>, <a href="BL2%20Audio%20and%20Visual%3A%20Text%20Changes">Text Changes</a>
 
