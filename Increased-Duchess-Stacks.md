@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** September 28, 2018
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="TPS%20Characters%20and%20Skills%3A%20Aurelia%20Changes">Aurelia Changes</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/LollosaurusRex/Increased%20Duchess%20Stacks/Increased%20Duchess%20Stacks%201.0.lol">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Pre%20Sequel%20Mods/LollosaurusRex/IncreasedDuchessStacks/IncreasedDuchessStacks.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/LollosaurusRex/Increased%20Duchess%20Stacks">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/LollosaurusRex/IncreasedDuchessStacks">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -40,4 +40,4 @@ Feel free to cannabalize this mod, but please DO NO REHOST IT!
 
 Thanks :)
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/LollosaurusRex/Increased%20Duchess%20Stacks/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Pre%20Sequel%20Mods/LollosaurusRex/IncreasedDuchessStacks/readme.md)
