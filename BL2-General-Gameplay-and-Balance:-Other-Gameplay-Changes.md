@@ -9,6 +9,7 @@
 - <a href="actual%20duels">actual duels</a>, by <a href="Ethel">Ethel</a>
 - <a href="AutoPickerUpper">AutoPickerUpper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BLassic%20Mode">BLassic Mode</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="candy">candy</a>, by <a href="Pyrex">Pyrex</a>
 - <a href="Candylands">Candylands</a>, by <a href="mopioid">mopioid</a>
 - <a href="CandySaver">CandySaver</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Challenge%20Revamp">Challenge Revamp</a>, by <a href="Teratorn43906">Teratorn43906</a>
