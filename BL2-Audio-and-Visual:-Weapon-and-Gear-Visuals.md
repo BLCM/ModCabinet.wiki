@@ -69,7 +69,6 @@
 - <a href="Grog%20Nozzle">Grog Nozzle</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Hammerlock%20Seraph%20Weapon%20Skins%20DLC1-Style">Hammerlock Seraph Weapon Skins DLC1-Style</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Hoplite">Hoplite</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Hot%20Mama%20Barrel%20Customization%20Mod%201.1">Hot Mama Barrel Customization Mod 1.1</a>, by <a href="LollosaurusRex">LollosaurusRex</a>
 - <a href="Impaler">Impaler</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Interfacer%20Skin">Interfacer Skin</a>, by <a href="HolyHades">HolyHades</a>
 - <a href="JakobsSkinOverhaul">JakobsSkinOverhaul</a>, by <a href="IK4MS">IK4MS</a>

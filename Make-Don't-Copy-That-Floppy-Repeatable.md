@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** July 20, 2018
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Quest%20Changes">Quest Changes</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Make%20Don-t%20Copy%20That%20Floppy%20Repeatable/RepeatDon%27tCopyThatFloppy.blcm">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/MakeDon-tCopyThatFloppyRepeatable/RepeatDon-tCopyThatFloppy.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Make%20Don-t%20Copy%20That%20Floppy%20Repeatable">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/MakeDon-tCopyThatFloppyRepeatable">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -35,7 +35,7 @@ This allows for you to continue to get Pimpernels from C3n50r807 in the Washburn
 Feel free to change the files however you like (not much to change) but please DO NOT REHOST IT.
 Thank you (:
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Make%20Don-t%20Copy%20That%20Floppy%20Repeatable/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/MakeDon-tCopyThatFloppyRepeatable/readme.md)
 
 ## Description (from inside mod)
 

@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** July 14, 2019
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Maya%20Changes">Maya Changes</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Swap%20Speed%20Accelerate/Swap%20Speed%20Accelerate%201.0">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/SwapSpeedAccelerate/SwapSpeedAccelerate.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Swap%20Speed%20Accelerate">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/SwapSpeedAccelerate">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -40,7 +40,7 @@ Gives 12% swap speed on the first point, 6% every point after.
 
 36% swap speed at 5/5, 66% at 10/5.
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Swap%20Speed%20Accelerate/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/SwapSpeedAccelerate/readme.md)
 
 ## Description (from inside mod)
 

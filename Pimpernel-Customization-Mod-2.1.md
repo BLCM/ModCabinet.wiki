@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** August 01, 2018
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Pimpernel%20Customization%20Mod/Pimpernel%20Customization%20Mod%202.1.lol">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/PimpernelCustomizationMod/PimpernelCustomizationMod.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Pimpernel%20Customization%20Mod">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/PimpernelCustomizationMod">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -56,4 +56,4 @@ Feel free to change this mod but please DO NOT REHOST IT
 
 [Double Barrel Mash-up Album Link](https://imgur.com/a/yLZM1Ud)
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Pimpernel%20Customization%20Mod/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/PimpernelCustomizationMod/readme.md)

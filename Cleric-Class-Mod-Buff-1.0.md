@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** July 14, 2019
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20COMs">COMs</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Cleric%20Class%20Mod%20Buff/Cleric%20Class%20Mod%20Buff%201.0">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/ClericClassModBuff/ClericClassModBuff.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Cleric%20Class%20Mod%20Buff">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/ClericClassModBuff">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -42,7 +42,7 @@ Is this too good? Maybe.
 
 Do I care? Not really.
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Cleric%20Class%20Mod%20Buff/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/ClericClassModBuff/readme.md)
 
 ## Description (from inside mod)
 

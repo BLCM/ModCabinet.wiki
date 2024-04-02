@@ -2,7 +2,7 @@
 
 **Author:** <a href="LollosaurusRex">LollosaurusRex</a>
 
-**Last Updated:** August 13, 2018
+**Last Updated:** April 02, 2024
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Maya%20Changes">Maya Changes</a>
 
@@ -11,7 +11,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/Chain%20Reaction%20Mod/ChainReactionMod1.0.lol">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/LollosaurusRex/ChainReactionMod/ChainReactionMod.blcm">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -21,7 +21,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Chain%20Reaction%20Mod">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/ChainReactionMod">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>
@@ -44,4 +44,4 @@ Choices of:
 * 20% per point allows for 100% at 5/5 ![ ](https://i.imgur.com/4peRx7Z.png)
 * 100% per point allows for only one point use. ![ ](https://i.imgur.com/ZU1jqeN.png)
 
-[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/Chain%20Reaction%20Mod/readme.md)
+[View whole README on Github](https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/LollosaurusRex/ChainReactionMod/readme.md)
