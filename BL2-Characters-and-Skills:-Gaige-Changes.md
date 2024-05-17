@@ -26,6 +26,7 @@
 - <a href="Shock%20Storm%20Change">Shock Storm Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Slag%20Make%20it%20Sparkle">Slag Make it Sparkle</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Smaller%20Lighter%20Faster%20Buff">Smaller Lighter Faster Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Smaller%2C%20Lighter%2C%20Faster%20into%20Bigger%2C%20Heavier%2C%20Faster">Smaller, Lighter, Faster into Bigger, Heavier, Faster</a>, by <a href="Zixxyzay">Zixxyzay</a>
 - <a href="Smaller%2C%20Lighter%2C%20Faster%20No%20Magazine%20Penalty">Smaller, Lighter, Faster No Magazine Penalty</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="ToggleGaige">ToggleGaige</a>, by <a href="soze">soze</a>
 - <a href="Unstoppable%20Force%20Deathtrap%20Movement%20Speed%20Bonus">Unstoppable Force Deathtrap Movement Speed Bonus</a>, by <a href="SentySent">SentySent</a>
