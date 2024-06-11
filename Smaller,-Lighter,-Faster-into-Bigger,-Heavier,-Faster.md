@@ -2,7 +2,7 @@
 
 **Author:** <a href="Zixxyzay">Zixxyzay</a>
 
-**Last Updated:** May 17, 2024
+**Last Updated:** June 11, 2024
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
@@ -31,4 +31,4 @@
 ## Description (from inside mod)
 
     By Zixxyzay
-    Changes Smaller, Lighter, Faster into Bigger, Heavier, Faster, increasing magazine slightly as well as reload, allowing weapons with a magazine of 1 to still properly function
+    Changes Smaller, Lighter, Faster into Bigger, Heavier, Faster, increasing magazine slightly as well as reload (mainly so weapons with 1 shot still work)
