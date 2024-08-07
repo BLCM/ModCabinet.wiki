@@ -2,7 +2,7 @@
 
 **Author:** <a href="osetor74">osetor74</a>
 
-**Last Updated:** February 11, 2024
+**Last Updated:** August 07, 2024
 
 **In Categories:** <a href="BL2%20Major%20Overhauls%20and%20Mod%20Packs">Major Overhauls and Mod Packs</a>
 
@@ -30,7 +30,7 @@
 
 ## README
 
-*V. 1.2.7.1*
+*V. 1.2.8*
 
 **Oselands** is a re-balance/overhaul of Borderlands 2 with the single goal of making the experience from start to finish more fun through polishing the gameplay experience and trying to make as many good options as possible. Obviously fun is subjective, but I've tried to cover as many bases as possible.
 
@@ -51,7 +51,7 @@ The following links are meant solely for if you are within the ModCabinet page f
     @title Oselands
     @main-author osetor74
     @author Temmmmy
-    @version 1.2.7
+    @version 1.2.8
     @description A large rework/rebalance of the game. Visit the GitHub page for more details.
     -
     Created by osetor74
