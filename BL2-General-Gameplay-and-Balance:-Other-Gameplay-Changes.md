@@ -7,6 +7,7 @@
 - <a href="10xLevelChals">10xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="5xLevelChals">5xLevelChals</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="actual%20duels">actual duels</a>, by <a href="Ethel">Ethel</a>
+- <a href="Auto%20Sprint">Auto Sprint</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="AutoPickerUpper">AutoPickerUpper</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="BLassic%20Mode">BLassic Mode</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="candy">candy</a>, by <a href="Pyrex">Pyrex</a>

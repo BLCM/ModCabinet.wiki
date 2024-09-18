@@ -7,6 +7,7 @@
 - <a href="Always%20Visible%20Urine">Always Visible Urine</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="Armored%20Deathtrap">Armored Deathtrap</a>, by <a href="Kazy">Kazy</a>
 - <a href="ARPG%20Style%20Loot%20Beams">ARPG Style Loot Beams</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="Auto%20Sprint">Auto Sprint</a>, by <a href="ZetaDaemon">ZetaDaemon</a>
 - <a href="Auto%20Trash%20%20%20Favorite%20Items">Auto Trash / Favorite Items</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="BBBBAutoPickUp">BBBBAutoPickUp</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="Better%20Sanctuary%20Shooting%20Range%20-%20Version%201.2">Better Sanctuary Shooting Range - Version 1.2</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>

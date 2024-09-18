@@ -7,6 +7,7 @@
 [(Go directly to ZetaDaemon's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/ZetaDaemon)
 
 
+- <a href="Auto%20Sprint">Auto Sprint</a>
 - <a href="Better%20Assault%20Rifles">Better Assault Rifles</a>
 - <a href="Better%20SMGs">Better SMGs</a>
 - <a href="FFS%20Dialog%20Remover">FFS Dialog Remover</a>
