@@ -82,3 +82,4 @@
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Viewmodel">Viewmodel</a>, by <a href="Juso">Juso</a>
 - <a href="Wildlife%20Preservation%20Fewer%20Injured%20Loaders">Wildlife Preservation Fewer Injured Loaders</a>, by <a href="Apocalyptech">Apocalyptech</a>
+- <a href="yOuCaNtCaLlDiBsOnHuNtInGhUnDrEdSoFvAuLtS">yOuCaNtCaLlDiBsOnHuNtInGhUnDrEdSoFvAuLtS</a>, by <a href="Siggles">Siggles</a>

@@ -10,3 +10,4 @@
 - <a href="Reborn%20-%20Gunless%20Unique%20Drop%20Sound%20Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="Sal%20Less%20Annoying%20Screaming">Sal Less Annoying Screaming</a>, by <a href="soze">soze</a>
 - <a href="Various%20Audio%20Fixes">Various Audio Fixes</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
+- <a href="yOuCaNtCaLlDiBsOnHuNtInGhUnDrEdSoFvAuLtS">yOuCaNtCaLlDiBsOnHuNtInGhUnDrEdSoFvAuLtS</a>, by <a href="Siggles">Siggles</a>

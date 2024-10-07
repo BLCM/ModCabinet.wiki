@@ -2,7 +2,7 @@
 
 **Author:** <a href="Siggles">Siggles</a>
 
-**Last Updated:** May 17, 2024
+**Last Updated:** October 07, 2024
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
