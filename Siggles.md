@@ -18,4 +18,5 @@
 
 
 - <a href="Customizable%20Player%20Audio%20Muter%20-%20TPS">Customizable Player Audio Muter - TPS</a>
+- <a href="Faster%20Kraggon%20Splits">Faster Kraggon Splits</a>
 
