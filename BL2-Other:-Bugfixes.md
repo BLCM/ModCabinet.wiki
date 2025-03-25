@@ -10,6 +10,7 @@
 - <a href="Crossfire_Fuse_Time">Crossfire_Fuse_Time</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Dahl%20SMG%20scope%20perfect%20clarity">Dahl SMG scope perfect clarity</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="Enemy%20lootpool%20adjuster">Enemy lootpool adjuster</a>, by <a href="LightChaosman">LightChaosman</a>
+- <a href="FFS%20Eridium%20Item%20pickup%20Fix">FFS Eridium Item pickup Fix</a>, by <a href="PawnM0v3">PawnM0v3</a>
 - <a href="Fight_for_Sanctuary_Weapons">Fight_for_Sanctuary_Weapons</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Gemstone%20Loot%20Pools%20by%20Orudeon">Gemstone Loot Pools by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Gunzerker%20-%20offhand%20amp%20fix">Gunzerker - offhand amp fix</a>, by <a href="LightChaosman">LightChaosman</a>
