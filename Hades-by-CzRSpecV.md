@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Hades%20by%20TheRealVenom">Hades</a>, by TheRealVenom
+- <a href="Hades%20by%20EdamameTV">Hades</a>, by EdamameTV
 
 
 ## Download Methods

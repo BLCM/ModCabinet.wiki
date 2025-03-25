@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>, by TheRealVenom
+- <a href="Firehawk%20by%20EdamameTV">Firehawk</a>, by EdamameTV
 
 
 ## Download Methods

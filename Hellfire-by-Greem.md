@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>, by TheRealVenom
+- <a href="Hellfire%20by%20EdamameTV">Hellfire</a>, by EdamameTV
 
 
 ## Download Methods

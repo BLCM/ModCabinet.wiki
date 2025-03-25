@@ -8,11 +8,11 @@
 
 **Other mods with the same name:**
 
-- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by Jim Raven
-
 - <a href="Orion%20-%20TPS">Orion - TPS</a>, by Jim Raven
 
-- <a href="Orion%20by%20TheRealVenom%20-%20BL2">Orion - BL2</a>, by TheRealVenom
+- <a href="Orion%20by%20EdamameTV%20-%20BL2">Orion - BL2</a>, by EdamameTV
+
+- <a href="Orion%20by%20Jim%20Raven%20-%20BL2">Orion - BL2</a>, by Jim Raven
 
 
 ## Download Methods

@@ -17,11 +17,11 @@
 - <a href="Commando2">Commando2</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Conflagration">Conflagration</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="CrisisManagement">CrisisManagement</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Crusher">Crusher</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Crusher">Crusher</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="D-BFG%2015k">D-BFG 15k</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
-- <a href="Dripper">Dripper</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Dripper">Dripper</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="ErrorCode">ErrorCode</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="Ersatz">Ersatz</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Ersatz">Ersatz</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Gjallarhorn">Gjallarhorn</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Homing%20Missile%20Pod%20Zoomy">Homing Missile Pod Zoomy</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="IncredibleHulk%20v2">IncredibleHulk v2</a>, by <a href="VariantLoki">VariantLoki</a>
@@ -31,7 +31,7 @@
 - <a href="Keraphobia">Keraphobia</a>, by <a href="Kazy">Kazy</a>
 - <a href="Koffee">Koffee</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="KrustyKraw">KrustyKraw</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
-- <a href="Leviathan">Leviathan</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Leviathan">Leviathan</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="LongGun">LongGun</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="M00NSH0T">M00NSH0T</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="M00NSH0T%28NoneCrushing%29">M00NSH0T(NoneCrushing)</a>, by <a href="ozay3444">ozay3444</a>
@@ -44,19 +44,19 @@
 - <a href="patch%20%28from%20Moment.txt%29%20by%20Jejjo%20-%20BL2">patch (from Moment.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="Quaker%20-%20BL2">Quaker - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="RedoneVladofRL">RedoneVladofRL</a>, by <a href="CzRSpecV">CzRSpecV</a>
-- <a href="Rickettsia">Rickettsia</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Rickettsia">Rickettsia</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="RoasterJumper">RoasterJumper</a>, by <a href="Edvartsen">Edvartsen</a>
 - <a href="Rocket%20Barrel%20%22Rework%22">Rocket Barrel &quot;Rework&quot;</a>, by <a href="Kazy">Kazy</a>
 - <a href="Rocket_BL1_Beta">Rocket_BL1_Beta</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
-- <a href="RYNO%20-%20BL2">RYNO - BL2</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="RYNO%20V">RYNO V</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Shock%20Rocket">Shock Rocket</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="RYNO%20-%20BL2">RYNO - BL2</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="RYNO%20V">RYNO V</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Shock%20Rocket">Shock Rocket</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="SuicideGun">SuicideGun</a>, by <a href="Reclaimer%20Shawn">Reclaimer Shawn</a>
 - <a href="Teelfron">Teelfron</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="The%20Neutron%20Star%20Launcher">The Neutron Star Launcher</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="The%20Party%20Pooper">The Party Pooper</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="TheBoogyBlastAndTheZaeden%20Blaster">TheBoogyBlastAndTheZaeden Blaster</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="TheSpaceWeapon">TheSpaceWeapon</a>, by <a href="ozay3444">ozay3444</a>
-- <a href="Thunderclap">Thunderclap</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Thunderclap">Thunderclap</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Vladof_Warmonger">Vladof_Warmonger</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Wardcliff%20Coil">Wardcliff Coil</a>, by <a href="Alex">Alex</a>

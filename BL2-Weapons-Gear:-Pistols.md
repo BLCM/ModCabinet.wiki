@@ -9,11 +9,11 @@
 - <a href="Adrenaline%20Rush">Adrenaline Rush</a>, by <a href="Dr%20Dapper">Dr Dapper</a>
 - <a href="Anaconda%20by%20Kazy">Anaconda</a>, by <a href="Kazy">Kazy</a>
 - <a href="Anaconda%20by%20Aaron0000">Anaconda</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Annunaki">Annunaki</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Annunaki">Annunaki</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Another%20Spiker%20Mod%20V1.0c%20by%20Orudeon">Another Spiker Mod V1.0c by Orudeon</a>, by <a href="Orudeon">Orudeon</a>
 - <a href="Aries%20-%20BL2">Aries - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aurel">Aurel</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Banana%20Cannon">Banana Cannon</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Banana%20Cannon">Banana Cannon</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Better%20E-Tech%20Pistols">Better E-Tech Pistols</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Bombardment">Bombardment</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="brokeninfinityV3">brokeninfinityV3</a>, by <a href="Greem">Greem</a>
@@ -29,17 +29,17 @@
 - <a href="Discipline">Discipline</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="DOOM">DOOM</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Dove%20by%20Kazy">Dove</a>, by <a href="Kazy">Kazy</a>
-- <a href="Dove%20by%20TheRealVenom">Dove</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Dove%20by%20EdamameTV">Dove</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Dracula">Dracula</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Duke3DDevastatorV3">Duke3DDevastatorV3</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="ElementalHornets">ElementalHornets</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="eTech%20Infinity">eTech Infinity</a>, by <a href="Kazy">Kazy</a>
 - <a href="Explodinator">Explodinator</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Fastball%20Launcher">Fastball Launcher</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Fatal%20Attraction">Fatal Attraction</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Fatal%20Attraction">Fatal Attraction</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Firehawk%20by%20Aaron0000">Firehawk</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Firehawk%20by%20TheRealVenom">Firehawk</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Firestarter">Firestarter</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Firehawk%20by%20EdamameTV">Firehawk</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Firestarter">Firestarter</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Fortis">Fortis</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Fuhrerous">Fuhrerous</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="G18">G18</a>, by <a href="silverxpenguin">silverxpenguin</a>
@@ -47,7 +47,7 @@
 - <a href="Gizzmo">Gizzmo</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="GodlyStarter">GodlyStarter</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Gunshow%20-%20BL2">Gunshow - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Hades%20by%20TheRealVenom">Hades</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Hades%20by%20EdamameTV">Hades</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Handcannon%20by%20Kazy">Handcannon</a>, by <a href="Kazy">Kazy</a>
 - <a href="HandCannon%20by%20NIKITAzed">HandCannon</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Handkanone">Handkanone</a>, by <a href="Tsunami">Tsunami</a>
@@ -59,10 +59,10 @@
 - <a href="Hyperion%20Surprise">Hyperion Surprise</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Infinity%20Beyond%20-%20BL2">Infinity Beyond - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Infinity2">Infinity2</a>, by <a href="NIKITAzed">NIKITAzed</a>
-- <a href="Invader">Invader</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Invader">Invader</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Irradiator">Irradiator</a>, by <a href="ItsCoolDood">ItsCoolDood</a>
-- <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Jumpstarter">Jumpstarter</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Jakobs%20Unkempt%20Harold">Jakobs Unkempt Harold</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Jumpstarter">Jumpstarter</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Jurisdiction">Jurisdiction</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Killer%20Bee">Killer Bee</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Knife">Knife</a>, by <a href="ozay3444">ozay3444</a>
@@ -76,13 +76,13 @@
 - <a href="Luminesence">Luminesence</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Mashers%20-%20BL2">Mashers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Medic%20%5BInfection%20replacement%5D">Medic [Infection replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
-- <a href="Mesa">Mesa</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="MIRValous">MIRValous</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Mesa">Mesa</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="MIRValous">MIRValous</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Mustang%20%26%20Sally%20V2">Mustang &amp; Sally V2</a>, by <a href="Kieitrio">Kieitrio</a>
 - <a href="Mystery">Mystery</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Nemesis%20by%20Aaron0000">Nemesis</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Omohundro">Omohundro</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Optic%20Surgery">Optic Surgery</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Omohundro">Omohundro</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Optic%20Surgery">Optic Surgery</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="partyporter">partyporter</a>, by <a href="Ethel">Ethel</a>
 - <a href="patch%20%28from%20Heist.txt%29%20by%20Jejjo%20-%20BL2">patch (from Heist.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
 - <a href="patch%20%28from%20Lotus.txt%29%20by%20Jejjo%20-%20BL2">patch (from Lotus.txt) - BL2</a>, by <a href="Jejjo">Jejjo</a>
@@ -97,13 +97,13 @@
 - <a href="Plasma%20Pistols">Plasma Pistols</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="PocketKnife">PocketKnife</a>, by <a href="Tofu">Tofu</a>
 - <a href="PocketVacuum">PocketVacuum</a>, by <a href="Tofu">Tofu</a>
-- <a href="Poindexter">Poindexter</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Poindexter">Poindexter</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Poison">Poison</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Powerhouse">Powerhouse</a>, by <a href="Juso">Juso</a>
 - <a href="Predator">Predator</a>, by <a href="Kazy">Kazy</a>
 - <a href="Probe">Probe</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Protagonist%20-%20Very%20Rare%20Hyperion%20Pistol">Protagonist - Very Rare Hyperion Pistol</a>, by <a href="Kazy">Kazy</a>
-- <a href="Psychodelia">Psychodelia</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Psychodelia">Psychodelia</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Reaper%20-%20BL2">Reaper - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Reaper%28WIP%29">Reaper(WIP)</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Revolvers%20-%20BL2">Revolvers - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -115,11 +115,11 @@
 - <a href="SaltLake">SaltLake</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Scorcher">Scorcher</a>, by <a href="AxxroyTovu">AxxroyTovu</a>
 - <a href="Shooty%20Explodey">Shooty Explodey</a>, by <a href="FromDarkHell">FromDarkHell</a>
-- <a href="Slaggie">Slaggie</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Sledge%27s%20Masher">Sledge&#x27;s Masher</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Slaggie">Slaggie</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Sledge%27s%20Masher">Sledge&#x27;s Masher</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Smasher">Smasher</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="SpaceCowboy">SpaceCowboy</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Squirt%20Gun">Squirt Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Squirt%20Gun">Squirt Gun</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Stinger%20Four-Walls%20Rebouncing%20v1.0.0">Stinger Four-Walls Rebouncing v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Stungun">Stungun</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="Superiority">Superiority</a>, by <a href="Juso">Juso</a>
@@ -138,7 +138,7 @@
 - <a href="Torgue_Pulverizer">Torgue_Pulverizer</a>, by <a href="Battle-Bee">Battle-Bee</a>
 - <a href="Troll">Troll</a>, by <a href="Kazy">Kazy</a>
 - <a href="Unforgiven%20by%20xilph3718">Unforgiven</a>, by <a href="xilph3718">xilph3718</a>
-- <a href="Unforgiven%20by%20TheRealVenom">Unforgiven</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Unforgiven%20by%20EdamameTV">Unforgiven</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Unforgiven%20Masher">Unforgiven Masher</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="UnlockTeapot">UnlockTeapot</a>, by <a href="Xarathos517">Xarathos517</a>
 - <a href="Vegeance">Vegeance</a>, by <a href="PulchraMors">PulchraMors</a>
@@ -147,7 +147,7 @@
 - <a href="Vladimir%20Putin">Vladimir Putin</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Wasp%20by%20Zatara">Wasp</a>, by <a href="Zatara">Zatara</a>
 - <a href="Wasp%20by%20Juso">Wasp</a>, by <a href="Juso">Juso</a>
-- <a href="Welrod">Welrod</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Welrod">Welrod</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Why%3F">Why?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="windstar">windstar</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="WingBoy">WingBoy</a>, by <a href="AxxroyTovu">AxxroyTovu</a>

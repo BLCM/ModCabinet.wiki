@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Dove%20by%20TheRealVenom">Dove</a>, by TheRealVenom
+- <a href="Dove%20by%20EdamameTV">Dove</a>, by EdamameTV
 
 
 ## Download Methods

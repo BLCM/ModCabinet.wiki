@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Volcano%20by%20TheRealVenom">Volcano</a>, by TheRealVenom
+- <a href="Volcano%20by%20EdamameTV">Volcano</a>, by EdamameTV
 
 
 ## Download Methods

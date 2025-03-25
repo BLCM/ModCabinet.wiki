@@ -6,11 +6,11 @@
 - <a href="319">319</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="420%20BLAZE%21%21%21%21%21%21">420 BLAZE!!!!!!</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="%5BWEAPON%5DMaliwan%20Tsunami">[WEAPON]Maliwan Tsunami</a>, by <a href="VulpesDolosus">VulpesDolosus</a>
-- <a href="Abundant%20Generation">Abundant Generation</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Abundant%20Generation">Abundant Generation</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Always%20Elemental%20Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>
-- <a href="Anarchy">Anarchy</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Anarchy">Anarchy</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Anarchy%5BTattler%20Replacement%5D">Anarchy[Tattler Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="BabyMakerSpam">BabyMakerSpam</a>, by <a href="Greem">Greem</a>
 - <a href="Backdraft">Backdraft</a>, by <a href="Kazy">Kazy</a>
@@ -49,13 +49,13 @@
 - <a href="Florentine%202.0">Florentine 2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>
 - <a href="Frostfire">Frostfire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Give%20Maliwan%20SMG%20stock%20Dahl%20stats">Give Maliwan SMG stock Dahl stats</a>, by <a href="Maplestruck">Maplestruck</a>
-- <a href="Grakata">Grakata</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Grakata">Grakata</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Hades%20by%20CzRSpecV">Hades</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="HandsomeSorcererFirePower">HandsomeSorcererFirePower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="HandsomeSorcererPower">HandsomeSorcererPower</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Hellfire%20by%20Greem">Hellfire</a>, by <a href="Greem">Greem</a>
-- <a href="Hellfire%20by%20TheRealVenom">Hellfire</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Hot%20Potato">Hot Potato</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Hellfire%20by%20EdamameTV">Hellfire</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Hot%20Potato">Hot Potato</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Hurricane%20Pass">Hurricane Pass</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="ISICv2">ISICv2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Less%20Annoying%20Bane">Less Annoying Bane</a>, by <a href="Orudeon">Orudeon</a>
@@ -111,12 +111,12 @@
 - <a href="Thunderfire">Thunderfire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="TinglingSensation">TinglingSensation</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Transfusion">Transfusion</a>, by <a href="HolyHades">HolyHades</a>
-- <a href="Troika">Troika</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Troika">Troika</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Tsunami%20by%20vwolvenn">Tsunami</a>, by <a href="vWolvenn">vWolvenn</a>
 - <a href="Tsunami%20-%20Pearlescent%20SMG">Tsunami - Pearlescent SMG</a>, by <a href="Kazy">Kazy</a>
 - <a href="Twin%20Annarki%20-%20Red%20Text%20Material%20%20%20Barrel">Twin Annarki - Red Text Material / Barrel</a>, by <a href="Kazy">Kazy</a>
-- <a href="Vermillion%20Bird">Vermillion Bird</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Vitriolage">Vitriolage</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Vermillion%20Bird">Vermillion Bird</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Vitriolage">Vitriolage</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Witch">Witch</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="YellowJacket%20Buff-Skin">YellowJacket Buff-Skin</a>, by <a href="johnrr6">johnrr6</a>
 - <a href="Yellowjacket2.0">Yellowjacket2.0</a>, by <a href="B33PB00PJOE">B33PB00PJOE</a>

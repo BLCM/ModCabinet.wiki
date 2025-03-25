@@ -29,6 +29,6 @@
 - <a href="old%20cobra">old cobra</a>, by <a href="Ethel">Ethel</a>
 - <a href="Rarity%20Frick">Rarity Frick</a>, by <a href="Facade">Facade</a>
 - <a href="something">something</a>, by <a href="Ethel">Ethel</a>
-- <a href="Squirt%20Gun">Squirt Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Squirt%20Gun">Squirt Gun</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="thats%20more%20than%20drunk%20mate">thats more than drunk mate</a>, by <a href="Ethel">Ethel</a>
 - <a href="Upside%20Down%20Skills">Upside Down Skills</a>, by <a href="FromDarkHell">FromDarkHell</a>

@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="RYNO%20-%20BL2">RYNO - BL2</a>, by TheRealVenom
+- <a href="RYNO%20-%20BL2">RYNO - BL2</a>, by EdamameTV
 
 
 ## Download Methods

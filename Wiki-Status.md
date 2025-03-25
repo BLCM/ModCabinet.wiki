@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **March 25, 2025 05:10 AM +0000 (UTC)**
+this site was: **March 25, 2025 05:20 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -63,8 +63,8 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Invalid modfile `AngrierPat's HH Mod Pack` specified in `Borderlands 2 mods/AutumnWitch/HeadHunter Mods/cabinet.info`
 - ERROR: Invalid modfile `DashikusRepeater.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
 - ERROR: Invalid modfile `Maelstrom.txt` specified in `Borderlands 2 mods/Dashiku/cabinet.info`
+- ERROR: Invalid modfile `pointandclick` specified in `Borderlands 2 mods/EdamameTV/Hoarderlands 2/Sniper Rifles/cabinet.info`
 - ERROR: Invalid modfile `Revolution` specified in `Borderlands 2 mods/Sp4rkSt0rm/cabinet.info`
-- ERROR: Invalid modfile `pointandclick` specified in `Borderlands 2 mods/TheRealVenom/Hoarderlands 2/Sniper Rifles/cabinet.info`
 - ERROR: Invalid modfile `HotMamaBarrelCustomizationMod` specified in `Borderlands 2 mods/LollosaurusRex/HotMamaBarrelCustomizationMod/cabinet.info`
 - ERROR: Unknown line "Phaselock on recommended settings | https://imgur.com/xkEbhRO.png" inside `Borderlands 2 mods/Maplestruck/Cleaner Maya Visuals (No muzzle strobe + clear phaselock)/cabinet.info`
 - ERROR: Unknown line "Blue spikeys only (for reference) | https://imgur.com/wJjkbJt.png" inside `Borderlands 2 mods/Maplestruck/Cleaner Maya Visuals (No muzzle strobe + clear phaselock)/cabinet.info`

@@ -8,7 +8,7 @@
 
 **Other mods with the same name:**
 
-- <a href="Viper%20by%20TheRealVenom">Viper</a>, by TheRealVenom
+- <a href="Viper%20by%20EdamameTV">Viper</a>, by EdamameTV
 
 
 ## Download Methods

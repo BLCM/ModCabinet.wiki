@@ -1,8 +1,8 @@
 # Viper
 
-**Author:** <a href="TheRealVenom">TheRealVenom</a>
+**Author:** <a href="EdamameTV">EdamameTV</a>
 
-**Last Updated:** July 28, 2019
+**Last Updated:** March 25, 2025
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20Sniper%20Rifles">Sniper Rifles</a>
 
@@ -16,7 +16,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Sniper%20Rifles/viper.txt">Link to Mod File</a></b>
+<b><a href="https://raw.githubusercontent.com/BLCM/BLCMods/master/Borderlands%202%20mods/EdamameTV/Hoarderlands%202/Sniper%20Rifles/viper.txt">Link to Mod File</a></b>
 <br/>
 <em>(right click and "Save Link As")</em>
 </td>
@@ -26,7 +26,7 @@
 <table>
 <tr>
 <td align="center">
-<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/TheRealVenom/Hoarderlands%202/Sniper%20Rifles">View on Github</a></b>
+<b><a href="https://github.com/BLCM/BLCMods/tree/master/Borderlands%202%20mods/EdamameTV/Hoarderlands%202/Sniper%20Rifles">View on Github</a></b>
 <br/>
 <em>(after clicking on a mod, right click on "Raw" or<br/>"Download," and then "Save Link As")</em>
 </td>

@@ -6,9 +6,9 @@
 - <a href="%27Merica%20-%20BL2">&#x27;Merica - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Accreate%20Shotty%20Boolets">Accreate Shotty Boolets</a>, by <a href="Akathris">Akathris</a>
 - <a href="Adds%20Grenade%20Damage%20to%20Slow%20Hand">Adds Grenade Damage to Slow Hand</a>, by <a href="johnrr6">johnrr6</a>
-- <a href="Air%20Strike">Air Strike</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Air%20Strike">Air Strike</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Amaterasu">Amaterasu</a>, by <a href="Yhorm">Yhorm</a>
-- <a href="Antique%20Ballbuster">Antique Ballbuster</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Antique%20Ballbuster">Antique Ballbuster</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Arrowstorm%20Dispenser%201.7.10">Arrowstorm Dispenser 1.7.10</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Assault%20Shotguns%20-%20BL2">Assault Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Aster">Aster</a>, by <a href="HolyHades">HolyHades</a>
@@ -34,7 +34,7 @@
 - <a href="Bull">Bull</a>, by <a href="MegaCyber151">MegaCyber151</a>
 - <a href="Bullpup">Bullpup</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Business%20Maker">Business Maker</a>, by <a href="Juso">Juso</a>
-- <a href="Butcher">Butcher</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Butcher">Butcher</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="ButcherRocketJump">ButcherRocketJump</a>, by <a href="Greem">Greem</a>
 - <a href="Capacitor">Capacitor</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Classic%20Sledge%27s%20Shotgun%20-%20BL2">Classic Sledge&#x27;s Shotgun - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -43,12 +43,12 @@
 - <a href="Company%20Man">Company Man</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Compensator">Compensator</a>, by <a href="kunelsanders">kunelsanders</a>
 - <a href="Crux">Crux</a>, by <a href="Kazy">Kazy</a>
-- <a href="Crux%20-%20Replaces%20Dog">Crux - Replaces Dog</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Crux%20-%20Replaces%20Dog">Crux - Replaces Dog</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Defender%20by%20Kazy">Defender</a>, by <a href="Kazy">Kazy</a>
 - <a href="Defender%20by%20Tsunami">Defender</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Demon%27s_Bow">Demon&#x27;s_Bow</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="Destruction">Destruction</a>, by <a href="Juso">Juso</a>
-- <a href="Dominator">Dominator</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Dominator">Dominator</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="ErnestV2">ErnestV2</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Evergreen">Evergreen</a>, by <a href="Rhysand">Rhysand</a>
 - <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>, by <a href="Malafolf%20Mom">Malafolf Mom</a>
@@ -59,13 +59,13 @@
 - <a href="Friendly%20Fire">Friendly Fire</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="FyreFeind">FyreFeind</a>, by <a href="Dashiku">Dashiku</a>
 - <a href="GhaltV2">GhaltV2</a>, by <a href="Ugyuu">Ugyuu</a>
-- <a href="Glass%20Cannon">Glass Cannon</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Glass%20Cannon">Glass Cannon</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="God%20of%20Thunder%20v4">God of Thunder v4</a>, by <a href="VariantLoki">VariantLoki</a>
 - <a href="Grenade%20Launcher%20%26%20Kerblaster">Grenade Launcher &amp; Kerblaster</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="GrenadeLuncher">GrenadeLuncher</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="Gun%3F">Gun?</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="HAL">HAL</a>, by <a href="00Schmidt">00Schmidt</a>
-- <a href="HAL%209001">HAL 9001</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="HAL%209001">HAL 9001</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Hammer%20-%20BL2">Hammer - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="HeartStopper">HeartStopper</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Heavy%20Shotguns%20-%20BL2">Heavy Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -74,17 +74,17 @@
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1%20%28from%20Hyperion%20Shotgun%20Overhaul%20%28Vladof%20Style%29%20V1.1%20includes%20Uniques%29">Hyperion Shotgun Overhaul (Vladof Style) V1 (from Hyperion Shotgun Overhaul (Vladof Style) V1.1 includes Uniques)</a>, by <a href="NB55NB">NB55NB</a>
 - <a href="Killbot">Killbot</a>, by <a href="Dashiku">Dashiku</a>
-- <a href="Kraken">Kraken</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Kraken">Kraken</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Landscaper">Landscaper</a>, by <a href="WarMocK">WarMocK</a>
 - <a href="Landscaper%20No%20Self-Damage%20v1.0.0">Landscaper No Self-Damage v1.0.0</a>, by <a href="Astor">Astor</a>
 - <a href="Laser%20Disker">Laser Disker</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Mam%20-%20BL2">Mam - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Marxist%20-%20Unique%20Double-Tap%20Shotgun">Marxist - Unique Double-Tap Shotgun</a>, by <a href="Kazy">Kazy</a>
-- <a href="Minefield">Minefield</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Minefield">Minefield</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="MisterMcshotty">MisterMcshotty</a>, by <a href="Tsunami">Tsunami</a>
 - <a href="Moonface">Moonface</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Nemesis%20by%20Sku11k1d1998">Nemesis</a>, by <a href="Sku11k1d1998">Sku11k1d1998</a>
-- <a href="New%20Gun">New Gun</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="New%20Gun">New Gun</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Newfoundlands">Newfoundlands</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Night%20Striker">Night Striker</a>, by <a href="DarkFirePVP">DarkFirePVP</a>
 - <a href="One%20Pump%20Chump">One Pump Chump</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -107,15 +107,15 @@
 - <a href="Rainfall">Rainfall</a>, by <a href="CzRSpecV">CzRSpecV</a>
 - <a href="Reaper%27sShotguns">Reaper&#x27;sShotguns</a>, by <a href="Blockier">Blockier</a>
 - <a href="rocketjump">rocketjump</a>, by <a href="00Schmidt">00Schmidt</a>
-- <a href="Sandstorm">Sandstorm</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Select%20Fire">Select Fire</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Sandstorm">Sandstorm</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Satan%27s%20Shit">Satan&#x27;s Shit</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Select%20Fire">Select Fire</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Signature%20-%20BL2">Signature - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Sledge%27s%20Shotgun">Sledge&#x27;s Shotgun</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Sledge%27s%20Shotgun">Sledge&#x27;s Shotgun</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Sledgehammer%20-%20BL2">Sledgehammer - BL2</a>, by <a href="NIKITAzed">NIKITAzed</a>
 - <a href="Slowhand">Slowhand</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Slug%20Shotguns%20-%20BL2">Slug Shotguns - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Slugger">Slugger</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Slugger">Slugger</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Sneezy%20Peezy">Sneezy Peezy</a>, by <a href="GoldenGizzmo">GoldenGizzmo</a>
 - <a href="Spazz">Spazz</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Speed-Boosting%20Shotgun%20Accessory%20-%20BL2">Speed-Boosting Shotgun Accessory - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
@@ -143,7 +143,7 @@
 - <a href="TwisterCorrosive">TwisterCorrosive</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="TwisterFire">TwisterFire</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
 - <a href="TwisterSlag">TwisterSlag</a>, by <a href="KuroPanther_M">KuroPanther_M</a>
-- <a href="Vendetta">Vendetta</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Vendetta">Vendetta</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Vertical%20Grip%20Fix%20-%20BL2">Vertical Grip Fix - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Viral_Marketer">Viral_Marketer</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Viral_Marketer%20%28all%20elements%29">Viral_Marketer (all elements)</a>, by <a href="Natsu235">Natsu235</a>

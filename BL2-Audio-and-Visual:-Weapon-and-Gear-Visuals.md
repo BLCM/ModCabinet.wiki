@@ -79,8 +79,8 @@
 - <a href="Legendary%20Shield%20Skins">Legendary Shield Skins</a>, by <a href="Kazy">Kazy</a>
 - <a href="LightningBolt">LightningBolt</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Little%20Evie%20Alternative">Little Evie Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
-- <a href="Logan%27s%20Gun%20-%20Doll">Logan&#x27;s Gun - Doll</a>, by <a href="TheRealVenom">TheRealVenom</a>
-- <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Logan%27s%20Gun%20-%20Doll">Logan&#x27;s Gun - Doll</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Logan%27s%20Gun%20-%20Scarface">Logan&#x27;s Gun - Scarface</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Love_Thumper_%26_Deadly_Bloom_Skins">Love_Thumper_&amp;_Deadly_Bloom_Skins</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="LoveThumper">LoveThumper</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Lyudmila%20%28Lyuda%20reskin%29">Lyudmila (Lyuda reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
@@ -98,7 +98,7 @@
 - <a href="Multi-toned%20Garnet%20Weapon%20Skins">Multi-toned Garnet Weapon Skins</a>, by <a href="SentySent">SentySent</a>
 - <a href="NastySurprise">NastySurprise</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="Natsu%20Sora%20Summer%20Sky%20%28Sandhawk%20reskin%29">Natsu Sora/Summer Sky (Sandhawk reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
-- <a href="New%20Gemstones">New Gemstones</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="New%20Gemstones">New Gemstones</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="No%20Fidget%20spinners">No Fidget spinners</a>, by <a href="Ethel">Ethel</a>
 - <a href="No%20Misleading%20Orange%20Glow">No Misleading Orange Glow</a>, by <a href="PsychoPatate">PsychoPatate</a>
 - <a href="No%20Muzzleflashes">No Muzzleflashes</a>, by <a href="Freya">Freya</a>
@@ -147,7 +147,7 @@
 - <a href="Storm%20by%20Natsu235">Storm</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Storm%20%28lightning%20gloss%20reskin%29">Storm (lightning gloss reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="StormFront">StormFront</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="SWORDSPLOSION%21%21%21">SWORDSPLOSION!!!</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="SWORDSPLOSION%21%21%21">SWORDSPLOSION!!!</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Titanentoter%20Titan%20Slayer%20%28Amigo%20Sincero%20reskin%29">Titanentoter/Titan Slayer (Amigo Sincero reskin)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="TPS_Cheat_Code">TPS_Cheat_Code</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="TPS_Flayer">TPS_Flayer</a>, by <a href="Natsu235">Natsu235</a>
@@ -165,7 +165,7 @@
 - <a href="Twister%20Reskin">Twister Reskin</a>, by <a href="VoidRose">VoidRose</a>
 - <a href="UHD_SR_Glowing_Textures">UHD_SR_Glowing_Textures</a>, by <a href="Natsu235">Natsu235</a>
 - <a href="Unforgiven%20by%20PsychoPatate">Unforgiven</a>, by <a href="PsychoPatate">PsychoPatate</a>
-- <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>, by <a href="TheRealVenom">TheRealVenom</a>
+- <a href="Unkempt%20Harold%20-%20Lightning">Unkempt Harold - Lightning</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Veruc%20Alternative">Veruc Alternative</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="VolcanoReskin">VolcanoReskin</a>, by <a href="IK4MS">IK4MS</a>
 - <a href="Wanderlust%20Storm%20Reskin%20by%20SentySent">Wanderlust Storm Reskin by SentySent</a>, by <a href="SentySent">SentySent</a>

@@ -8,9 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>, by Malafolf Mom
+- <a href="Executioner%20by%20EdamameTV">Executioner</a>, by EdamameTV
 
-- <a href="Executioner%20by%20TheRealVenom">Executioner</a>, by TheRealVenom
+- <a href="Executioner%20by%20Malafolf%20Mom">Executioner</a>, by Malafolf Mom
 
 
 ## Download Methods
