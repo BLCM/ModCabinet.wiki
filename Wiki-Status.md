@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **March 25, 2025 05:30 AM +0000 (UTC)**
+this site was: **March 25, 2025 04:50 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -21,7 +21,6 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Invalid modfile `NoSkill.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `TPSGaige.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `Aarons_Alliegance_COMs_-_ProjectS_v1.blcm` specified in `Borderlands 2 mods/Aaron0000/Class Mods/cabinet.info`
-- WARNING: Invalid category "ffs eridium item pickup fix.blcm qol" in `Borderlands 2 mods/PawnM0v3/FFS Fix/cabinet.info`
 - WARNING: Invalid category "loot pools" in `Borderlands 2 mods/CreekBoom/LootPoolChanges/Cabinet.info`
 - ERROR: No categories found for Changes  in `Borderlands 2 mods/CreekBoom/LootPoolChanges/Cabinet.info`
 - WARNING: Invalid category "weapons" in `Borderlands 2 mods/CreekBoom/Skin/Weapons/Cabinet.info`
