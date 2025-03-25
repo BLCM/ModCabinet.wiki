@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **February 25, 2025 12:30 AM +0000 (UTC)**
+this site was: **March 25, 2025 05:10 AM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -21,6 +21,38 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Invalid modfile `NoSkill.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `TPSGaige.txt` specified in `Borderlands 2 mods/Kazy/Mods/cabinet.info`
 - ERROR: Invalid modfile `Aarons_Alliegance_COMs_-_ProjectS_v1.blcm` specified in `Borderlands 2 mods/Aaron0000/Class Mods/cabinet.info`
+- WARNING: Invalid category "loot pools" in `Borderlands 2 mods/CreekBoom/LootPoolChanges/Cabinet.info`
+- ERROR: No categories found for Changes  in `Borderlands 2 mods/CreekBoom/LootPoolChanges/Cabinet.info`
+- WARNING: Invalid category "weapons" in `Borderlands 2 mods/CreekBoom/Skin/Weapons/Cabinet.info`
+- ERROR: No categories found for Skin  in `Borderlands 2 mods/CreekBoom/Skin/Weapons/Cabinet.info`
+- WARNING: Invalid category "shields" in `Borderlands 2 mods/CreekBoom/Skin/Shields/Cabinet.info`
+- ERROR: No categories found for Skin  in `Borderlands 2 mods/CreekBoom/Skin/Shields/Cabinet.info`
+- WARNING: Invalid category "quest reward changes" in `Borderlands 2 mods/CreekBoom/QuestRewardChanges/Cabinet.info`
+- ERROR: No categories found for the mod in `Borderlands 2 mods/CreekBoom/QuestRewardChanges/Cabinet.info`
+- WARNING: Invalid category "shotgun changes" in `Borderlands 2 mods/CreekBoom/Weapon/Shotguns/Cabinet.info`
+- ERROR: No categories found for the mod in `Borderlands 2 mods/CreekBoom/Weapon/Shotguns/Cabinet.info`
+- WARNING: Invalid category "pistol changes" in `Borderlands 2 mods/CreekBoom/Weapon/Pistols/Cabinet.info`
+- ERROR: No categories found for the mod in `Borderlands 2 mods/CreekBoom/Weapon/Pistols/Cabinet.info`
+- WARNING: Invalid category "sniper rifles changes" in `Borderlands 2 mods/CreekBoom/Weapon/SniperRifles/Cabinet.info`
+- ERROR: No categories found for the mod in `Borderlands 2 mods/CreekBoom/Weapon/SniperRifles/Cabinet.info`
+- WARNING: Invalid category "class mods changes" in `Borderlands 2 mods/CreekBoom/ClassMods/Gaige/Cabinet.info`
+- ERROR: No categories found for Gaige  in `Borderlands 2 mods/CreekBoom/ClassMods/Gaige/Cabinet.info`
+- WARNING: Invalid category "class mods changes" in `Borderlands 2 mods/CreekBoom/ClassMods/Salvador/Cabinet.info`
+- ERROR: No categories found for Salvador  in `Borderlands 2 mods/CreekBoom/ClassMods/Salvador/Cabinet.info`
+- WARNING: Invalid category "class mods changes" in `Borderlands 2 mods/CreekBoom/ClassMods/Maya/Cabinet.info`
+- ERROR: No categories found for Maya  in `Borderlands 2 mods/CreekBoom/ClassMods/Maya/Cabinet.info`
+- WARNING: Invalid category "class mods changes" in `Borderlands 2 mods/CreekBoom/ClassMods/Zero/Cabinet.info`
+- ERROR: No categories found for Zero  in `Borderlands 2 mods/CreekBoom/ClassMods/Zero/Cabinet.info`
+- WARNING: Invalid category "class mods changes" in `Borderlands 2 mods/CreekBoom/ClassMods/Axton/Cabinet.info`
+- ERROR: No categories found for Axton  in `Borderlands 2 mods/CreekBoom/ClassMods/Axton/Cabinet.info`
+- WARNING: Invalid category "skill changes" in `Borderlands 2 mods/CreekBoom/SkillChanges/Gaige/Cabinet.info`
+- ERROR: No categories found for Gaige  in `Borderlands 2 mods/CreekBoom/SkillChanges/Gaige/Cabinet.info`
+- WARNING: Invalid category "skill changes" in `Borderlands 2 mods/CreekBoom/SkillChanges/Maya/Cabinet.info`
+- ERROR: No categories found for Maya  in `Borderlands 2 mods/CreekBoom/SkillChanges/Maya/Cabinet.info`
+- WARNING: Invalid category "skill changes" in `Borderlands 2 mods/CreekBoom/SkillChanges/Axton/Cabinet.info`
+- ERROR: No categories found for Axton  in `Borderlands 2 mods/CreekBoom/SkillChanges/Axton/Cabinet.info`
+- WARNING: Invalid category "skill swap" in `Borderlands 2 mods/CreekBoom/SkillChanges/Zer0/Cabinet.info`
+- ERROR: No categories found for Zero  in `Borderlands 2 mods/CreekBoom/SkillChanges/Zer0/Cabinet.info`
 - ERROR: Invalid modfile `Discord_Gun_Reskin` specified in `Borderlands 2 mods/Ugyuu/cabinet.info`
 - ERROR: Unknown line "Difference compared to the original More Chubbies mod by Hemaxhu" inside `Borderlands 2 mods/AceKuper/cabinet.info`
 - ERROR: Unknown line "Organized the description a little bit better and wrote actual icnrease size." inside `Borderlands 2 mods/AceKuper/cabinet.info`
