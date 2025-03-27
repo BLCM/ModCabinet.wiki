@@ -2,7 +2,7 @@
 
 **Author:** <a href="Jim%20Raven">Jim Raven</a>
 
-**Last Updated:** June 27, 2019
+**Last Updated:** March 27, 2025
 
 **In Categories:** <a href="BL2%20Farming%20and%20Looting%3A%20Vending%20Machines">Vending Machines</a>
 
