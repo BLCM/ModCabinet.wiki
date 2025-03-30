@@ -13,6 +13,7 @@ Categories:
   - <a href="TPS%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>
 - Characters and Skills
   - <a href="TPS%20Characters%20and%20Skills%3A%20Skill%20System%20Changes">Skill System Changes</a>
+  - <a href="TPS%20Characters%20and%20Skills%3A%20Athena%20Changes">Athena Changes</a>
   - <a href="TPS%20Characters%20and%20Skills%3A%20Aurelia%20Changes">Aurelia Changes</a>
   - <a href="TPS%20Characters%20and%20Skills%3A%20Jack%20Changes">Jack Changes</a>
   - <a href="TPS%20Characters%20and%20Skills%3A%20Nisha%20Changes">Nisha Changes</a>

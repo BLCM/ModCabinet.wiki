@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Characters%20and%20Skills%3A%20Gaige%20Changes">Gaige Changes</a>
 
+**Other mods with the same name:**
+
+- <a href="root%20-%20TPS">root - TPS</a>, by AmNewDontBooly
+
+
 ## Download Methods
 
 <table>
