@@ -57,6 +57,7 @@
 - <a href="Marquis">Marquis</a>, by <a href="Ugyuu">Ugyuu</a>
 - <a href="Master">Master</a>, by <a href="Zma">Zma</a>
 - <a href="MLG%20NOSCOPR">MLG NOSCOPR</a>, by <a href="Tsunami">Tsunami</a>
+- <a href="Multi-Elemental%20Effervescent%20Pimpernel">Multi-Elemental Effervescent Pimpernel</a>, by <a href="sage-72">sage-72</a>
 - <a href="Obsidiano">Obsidiano</a>, by <a href="koreakid02">koreakid02</a>
 - <a href="Omni-Cannon">Omni-Cannon</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Oneshot">Oneshot</a>, by <a href="Yhorm">Yhorm</a>

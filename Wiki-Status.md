@@ -4,7 +4,7 @@
 
 The content of this wiki should be auto-updated within ten minutes of
 files being updated at the BLCMods Github.  The last update time for
-this site was: **April 03, 2025 11:20 PM +0000 (UTC)**
+this site was: **April 16, 2025 04:10 PM +0000 (UTC)**
 
 If you've updated your mod within the last ten minutes and the wiki
 has not updated yet, be patient and it should show up.  If it's been
@@ -74,6 +74,7 @@ and ask for help at [the community Discords](http://borderlandsmodding.com/commu
 - ERROR: Unknown line "Before, Son of Crawmerax DLC | https://imgur.com/bGPkbIF.png" inside `Borderlands 2 mods/Maplestruck/Dahl SMG scope perfect clarity/cabinet.info`
 - ERROR: Unknown line "After, Son of Crawmerax DLC | https://imgur.com/cN6WfaW" inside `Borderlands 2 mods/Maplestruck/Dahl SMG scope perfect clarity/cabinet.info`
 - ERROR: Invalid modfile `DAVE'S SKIN PACK i01.txt` specified in `Borderlands 2 mods/Tofu/cabinet.info`
+- WARNING: Invalid category "pimprgb.txt" in `Borderlands 2 mods/sage-72/cabinet.info`
 - ERROR: Invalid modfile `ThumperLaw.txt` specified in `Borderlands 2 mods/Jejjo/SMGs/cabinet.info`
 - ERROR: Invalid modfile `GLITCH_MAGGIE.exo` specified in `Pre Sequel Mods/Exotek/PISTOLS/cabinet.info`
 - WARNING: Invalid category "fix uhd glowing textures (tps):bugfix" in `Pre Sequel Mods/blackisme1/cabinet.info`
