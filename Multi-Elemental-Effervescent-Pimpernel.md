@@ -51,7 +51,7 @@ Changed Name to Prism-nel
 Changed Red Text
 
 
-PREREQUISITES: Command Extension SDK Mod and probably disable your Sanity Check too
+PREREQUISITES: Command Extension SDK Mod and Sanity Saver SDK Mod (to disable sanity check)
 
 If you dont know what an SDK Mod is, install "Willow2 SDK" first https://bl-sdk.github.io/willow2-mod-db/
 
@@ -80,8 +80,8 @@ apple1417 for the Command Extension mod to make this happen as well as their doc
 
     By sage-72
     !!!!!!!!! VERY IMPORTANT !!!!!!!!!!
-    You Need to Disable Sanity Check through Hex Multitool or SDK Mod Sanity Saver if you don't want your Pimpernel to get deleted and have to re-farm them or copy-pasted in
-    You need to install SDK Mod "Command Extensions" for it to work
+    You need to install SDK Mod "Sanity Saver" if you don't want your Pimpernel to get deleted and have to re-farm them or copy-pasted in.
+    You need to install SDK Mod "Command Extensions" or your pellets won't fire. So, get both of the SDK Mods.
     If you dont know what an SDK Mod is, install "Willow2 SDK" first https://bl-sdk.github.io/willow2-mod-db
     
     After Installing
@@ -105,7 +105,13 @@ apple1417 for the Command Extension mod to make this happen as well as their doc
     apple1417 for the Command Extension mod to make this happen as well as their documentation to help me make sdk mods in text
 
 
-## Other URLs
+## Screenshots
 
-- <a href="https://imgur.com/a/AkpWaM5">Different Element for every pellet</a>
-- <a href="https://imgur.com/a/HCd5APj">Info</a>
+
+Different Element for every pellet:
+[![Different Element for every pellet](https://i.imgur.com/a/AkpWaM5.png)](https://i.imgur.com/a/AkpWaM5.png)
+
+
+Info:
+[![Info](https://i.imgur.com/a/HCd5APj.png)](https://i.imgur.com/a/HCd5APj.png)
+
