@@ -2,7 +2,7 @@
 
 **Author:** <a href="Aaron0000">Aaron0000</a>
 
-**Last Updated:** March 27, 2025
+**Last Updated:** April 22, 2025
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Packs">Packs</a>
 
