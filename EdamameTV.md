@@ -10,7 +10,7 @@
 - <a href="Abundant%20Generation">Abundant Generation</a>
 - <a href="Air%20Strike">Air Strike</a>
 - <a href="AK-12">AK-12</a>
-- <a href="Anarchy">Anarchy</a>
+- <a href="Anarchy%20by%20EdamameTV">Anarchy</a>
 - <a href="Annunaki">Annunaki</a>
 - <a href="Antique%20Ballbuster">Antique Ballbuster</a>
 - <a href="APR">APR</a>

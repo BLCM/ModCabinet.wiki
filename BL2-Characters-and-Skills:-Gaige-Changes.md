@@ -3,6 +3,7 @@
 <a href="Borderlands%202">← Go Back</a>
 
 
+- <a href="Anarchy%20by%20sage-72">Anarchy</a>, by <a href="sage-72">sage-72</a>
 - <a href="Anarchy%20Rework">Anarchy Rework</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Badass%20Rank%20Buff%20for%20Sabre%20Turret%20and%20Deathtrap">Badass Rank Buff for Sabre Turret and Deathtrap</a>, by <a href="Teratorn43906">Teratorn43906</a>
 - <a href="Buff%20Rational%20Anarchist">Buff Rational Anarchist</a>, by <a href="Handbra">Handbra</a>
@@ -17,6 +18,7 @@
 - <a href="GaigeSkillTreeRework">GaigeSkillTreeRework</a>, by <a href="HorrorInfinity">HorrorInfinity</a>
 - <a href="Interspersed%20Outburst%20Buff">Interspersed Outburst Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Lazy%20Gaige%20Buffs">Lazy Gaige Buffs</a>, by <a href="Evanito">Evanito</a>
+- <a href="Make%20it%20Sparkle%20Scales%20DoT">Make it Sparkle Scales DoT</a>, by <a href="sage-72">sage-72</a>
 - <a href="Myelin%20Change">Myelin Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Potent%20as%20a%20Pony%20Change">Potent as a Pony Change</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Rationaliest%20Anarchist">Rationaliest Anarchist</a>, by <a href="mopioid">mopioid</a>

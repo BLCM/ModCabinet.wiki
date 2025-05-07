@@ -10,7 +10,7 @@
 - <a href="ActualizerV2">ActualizerV2</a>, by <a href="Greem">Greem</a>
 - <a href="Agony">Agony</a>, by <a href="silverxpenguin">silverxpenguin</a>
 - <a href="Always%20Elemental%20Sandhawk">Always Elemental Sandhawk</a>, by <a href="Alex">Alex</a>
-- <a href="Anarchy">Anarchy</a>, by <a href="EdamameTV">EdamameTV</a>
+- <a href="Anarchy%20by%20EdamameTV">Anarchy</a>, by <a href="EdamameTV">EdamameTV</a>
 - <a href="Anarchy%5BTattler%20Replacement%5D">Anarchy[Tattler Replacement]</a>, by <a href="Laminatesnow">Laminatesnow</a>
 - <a href="BabyMakerSpam">BabyMakerSpam</a>, by <a href="Greem">Greem</a>
 - <a href="Backdraft">Backdraft</a>, by <a href="Kazy">Kazy</a>

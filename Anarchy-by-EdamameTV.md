@@ -6,6 +6,11 @@
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20SMGs">SMGs</a>
 
+**Other mods with the same name:**
+
+- <a href="Anarchy%20by%20sage-72">Anarchy</a>, by sage-72
+
+
 ## Download Methods
 
 <table>
