@@ -7,7 +7,7 @@
 [(Go directly to AmNewDontBooly's BL2 Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Borderlands%202%20mods/AmNewDontBooly)
 
 
-- <a href="root%20-%20BL2">root - BL2</a>
+- <a href="root%20by%20AmNewDontBooly%20-%20BL2">root - BL2</a>
 
 
 

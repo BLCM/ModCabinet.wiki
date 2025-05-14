@@ -8,7 +8,9 @@
 
 **Other mods with the same name:**
 
-- <a href="root%20-%20BL2">root - BL2</a>, by AmNewDontBooly
+- <a href="root%20by%20AmNewDontBooly%20-%20BL2">root - BL2</a>, by AmNewDontBooly
+
+- <a href="root%20by%20ShwibL%20-%20BL2">root - BL2</a>, by ShwibL
 
 
 ## Download Methods
