@@ -6,6 +6,7 @@
 - <a href="4xspawns">4xspawns</a>, by <a href="soze">soze</a>
 - <a href="Aegrus%20Not-So-Rare%20Monsters">Aegrus Not-So-Rare Monsters</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="All%20Enemies%20Respawn">All Enemies Respawn</a>, by <a href="Hal">Hal</a>
+- <a href="Arachnophobia">Arachnophobia</a>, by <a href="Luna3Step">Luna3Step</a>
 - <a href="Badassify%20v2.1">Badassify v2.1</a>, by <a href="theNocturni">theNocturni</a>
 - <a href="Changeable%20Peak">Changeable Peak</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Enemy%20%20%20Object%20Derandomizer">Enemy / Object Derandomizer</a>, by <a href="FromDarkHell">FromDarkHell</a>
