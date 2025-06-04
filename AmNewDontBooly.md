@@ -16,5 +16,5 @@
 [(Go directly to AmNewDontBooly's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/AmNewDontBooly)
 
 
-- <a href="root%20-%20TPS">root - TPS</a>
+- <a href="root%20by%20AmNewDontBooly%20-%20TPS">root - TPS</a>
 

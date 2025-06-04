@@ -10,7 +10,9 @@
 
 - <a href="root%20by%20ShwibL%20-%20BL2">root - BL2</a>, by ShwibL
 
-- <a href="root%20-%20TPS">root - TPS</a>, by AmNewDontBooly
+- <a href="root%20by%20AmNewDontBooly%20-%20TPS">root - TPS</a>, by AmNewDontBooly
+
+- <a href="root%20by%20Luna3Step%20-%20TPS">root - TPS</a>, by Luna3Step
 
 
 ## Download Methods
