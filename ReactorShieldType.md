@@ -2,7 +2,7 @@
 
 **Author:** <a href="Siggles">Siggles</a>
 
-**Last Updated:** October 07, 2024
+**Last Updated:** July 03, 2025
 
 **In Categories:** <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Weapons%20Gear%3A%20Shields">Shields</a>
 
@@ -31,8 +31,8 @@
 ## Description (from inside mod)
 
     Author: Siggles
-    This mod adds a new Reactor shield type to the game, which boost your status effects whilst recharging.
+    This mod adds a new Reactor shield type to the game, that boosts your status effects whilst recharging.
     Pre-requisites: This mod requires the following PythonSDK mods:
-    + Command Extensions - Lets us create new non-replacing objects - https://bl-sdk.github.io/mods/CommandExtensions
-    + Sanity Saver - Lets custom items be saved and loaded - https://bl-sdk.github.io/mods/SanitySaver
+    + Command Extensions (>= v2) - Lets us create new non-replacing objects - https://bl-sdk.github.io/willow2-mod-db/mods/command-extensions
+    + Sanity Saver - Lets custom items be saved and loaded - https://bl-sdk.github.io/willow2-mod-db/mods/sanitysaver
     Compatability: This mod edits the shield loot pools, and two boss loot pools, and so will conflict with other mods that edit these too.
