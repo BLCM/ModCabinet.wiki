@@ -35,6 +35,7 @@
 - <a href="More%20Ammo%20-%20BL2">More Ammo - BL2</a>, by <a href="Coleby">Coleby</a>
 - <a href="No%20More%20Moxxi%20Lifesteal%20v1.0">No More Moxxi Lifesteal v1.0</a>, by <a href="Akathris">Akathris</a>
 - <a href="Non-Elemental%20Buff">Non-Elemental Buff</a>, by <a href="Orudeon">Orudeon</a>
+- <a href="Non-magnified%20Aiming%20-%20by%20Rico%20Heart">Non-magnified Aiming - by Rico Heart</a>, by <a href="RicoHeart">RicoHeart</a>
 - <a href="PartsFix">PartsFix</a>, by <a href="ozay3444">ozay3444</a>
 - <a href="patch%20by%20Aaron0000%20-%20BL2">patch - BL2</a>, by <a href="Aaron0000">Aaron0000</a>
 - <a href="Pistol%20Double%20Accessory%20Tweaks">Pistol Double Accessory Tweaks</a>, by <a href="SentySent">SentySent</a>

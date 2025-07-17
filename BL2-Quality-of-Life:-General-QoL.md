@@ -63,6 +63,7 @@
 - <a href="No%20Self%20Damage%20by%20AutumnWitch">No Self Damage</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="NoDamageNumbers">NoDamageNumbers</a>, by <a href="LightChaosman">LightChaosman</a>
 - <a href="NoMoreEnemyBulletReflection">NoMoreEnemyBulletReflection</a>, by <a href="Aaron0000">Aaron0000</a>
+- <a href="Non-magnified%20Aiming%20-%20by%20Rico%20Heart">Non-magnified Aiming - by Rico Heart</a>, by <a href="RicoHeart">RicoHeart</a>
 - <a href="Not%20as%20Bane-ful">Not as Bane-ful</a>, by <a href="Kazy">Kazy</a>
 - <a href="Quicker%20Shop%20Resets">Quicker Shop Resets</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Reborn%20-%20Gunless%20Unique%20Drop%20Sound%20Notifier">Reborn - Gunless Unique Drop Sound Notifier</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
