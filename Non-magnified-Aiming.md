@@ -1,8 +1,8 @@
-# Non-magnified Aiming - by Rico Heart
+# Non-magnified Aiming
 
 **Author:** <a href="RicoHeart">RicoHeart</a>
 
-**Last Updated:** July 16, 2025
+**Last Updated:** July 17, 2025
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Weapons%20Gear%3A%20General">General</a>, <a href="BL2%20Quality%20of%20Life%3A%20General%20QoL">General QoL</a>
 
@@ -30,6 +30,8 @@
 
 ## Description (from inside mod)
 
+    by Rico Heart
     Zoom: Non-magnifying sights don't magnify.
     Gun distance: No non-magnifying sight attachment brings the gun closer than it is with iron sights or other similar sight attachments.
-    Credit to TheDerpOfGames for the "Zoomed Out Sights" mod.  Thanks to @apple1417 and @Player_Null_Name for guidance in the Borderlands Modding Discord.
+    Coop: Gun aim zoom is host-side but aimed gun-eye distance is client-side.
+    Credit to TheDerpOfGames for the "Zoomed Out Sights" mod.  Thanks to @apple1417 and especially @Player_Null_Name for guidance in the Borderlands Modding Discord.

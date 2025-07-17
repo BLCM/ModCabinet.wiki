@@ -27,7 +27,7 @@
 - <a href="Juggernaut">Juggernaut</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Mario%20Mode">Mario Mode</a>, by <a href="FromDarkHell">FromDarkHell</a>
 - <a href="Melee_Enhancement">Melee_Enhancement</a>, by <a href="Naarin">Naarin</a>
-- <a href="Non-magnified%20Aiming%20-%20by%20Rico%20Heart">Non-magnified Aiming - by Rico Heart</a>, by <a href="RicoHeart">RicoHeart</a>
+- <a href="Non-magnified%20Aiming">Non-magnified Aiming</a>, by <a href="RicoHeart">RicoHeart</a>
 - <a href="NonPeaceful">NonPeaceful</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Peaceful">Peaceful</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Rocket%20Jump%20Mod">Rocket Jump Mod</a>, by <a href="DrBones">DrBones</a>
