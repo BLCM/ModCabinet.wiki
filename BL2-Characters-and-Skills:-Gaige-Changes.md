@@ -14,6 +14,7 @@
 - <a href="Default%20Deathtrap%20Appearance">Default Deathtrap Appearance</a>, by <a href="Coleby">Coleby</a>
 - <a href="DTAIFix">DTAIFix</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Electrical%20Burn%20Buff">Electrical Burn Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="GaigeFellasSkillTree">GaigeFellasSkillTree</a>, by <a href="Syketuri">Syketuri</a>
 - <a href="GaigeReworkV1.1">GaigeReworkV1.1</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="GaigeSkillTreeRework">GaigeSkillTreeRework</a>, by <a href="HorrorInfinity">HorrorInfinity</a>
 - <a href="Interspersed%20Outburst%20Buff">Interspersed Outburst Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
