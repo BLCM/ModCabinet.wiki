@@ -8,11 +8,13 @@
 
 **Other mods with the same name:**
 
-- <a href="root%20by%20ShwibL%20-%20BL2">root - BL2</a>, by ShwibL
+- <a href="root%20by%20Luna3Step%20-%20TPS">root - TPS</a>, by Luna3Step
+
+- <a href="root%20by%20BEEFYBOI%20-%20TPS">root - TPS</a>, by BEEFYBOI
 
 - <a href="root%20by%20AmNewDontBooly%20-%20BL2">root - BL2</a>, by AmNewDontBooly
 
-- <a href="root%20by%20Luna3Step%20-%20TPS">root - TPS</a>, by Luna3Step
+- <a href="root%20by%20ShwibL%20-%20BL2">root - BL2</a>, by ShwibL
 
 
 ## Download Methods
