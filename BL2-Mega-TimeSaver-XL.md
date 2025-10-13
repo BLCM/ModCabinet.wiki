@@ -69,7 +69,7 @@ cooking time has been shortened by a bit, which means that
 the mission's nerfed a bit.
 * **Let There Be Light** (Captain Scarlett DLC): The elevator
 you have to wait for before ascending to the lighthouse level
-has been speeded up quite a bit, which obviously makes that
+has been sped up quite a bit, which obviously makes that
 mini-arena easier.
 
 This mod contains a section kindly donated by Gronp, specifically:
