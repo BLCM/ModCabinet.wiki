@@ -13,6 +13,7 @@
 - <a href="Give%20the%20Crit%20perfect%20handling%20%28CHEAT%20MOD%29%20%28affects%20all%20Maliwan%20SMGs%29">Give the Crit perfect handling (CHEAT MOD) (affects all Maliwan SMGs)</a>, by <a href="Maplestruck">Maplestruck</a>
 - <a href="God%20Mode">God Mode</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="Less%20Death%20Cost">Less Death Cost</a>, by <a href="AutumnWitch">AutumnWitch</a>
+- <a href="Limitless_v1.5">Limitless_v1.5</a>, by <a href="Blmodded114">Blmodded114</a>
 - <a href="Neogenator%20Super%20Buff">Neogenator Super Buff</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Crushers%20in%20Lair%20of%20Infinite%20Agony">No Crushers in Lair of Infinite Agony</a>, by <a href="Apocalyptech">Apocalyptech</a>
 - <a href="No%20Death%20Cost">No Death Cost</a>, by <a href="AutumnWitch">AutumnWitch</a>
