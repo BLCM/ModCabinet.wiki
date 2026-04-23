@@ -11,6 +11,7 @@
 - <a href="Death%20From%20Above%20Buff">Death From Above Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
 - <a href="DeathTrap%20benefits%20from%20various%20skills">DeathTrap benefits from various skills</a>, by <a href="Coleby">Coleby</a>
 - <a href="Deathtrap%20in%20FFYL%20v1.0.0">Deathtrap in FFYL v1.0.0</a>, by <a href="Astor">Astor</a>
+- <a href="DeathTrapBalanceChanges">DeathTrapBalanceChanges</a>, by <a href="Drincho33">Drincho33</a>
 - <a href="Default%20Deathtrap%20Appearance">Default Deathtrap Appearance</a>, by <a href="Coleby">Coleby</a>
 - <a href="DTAIFix">DTAIFix</a>, by <a href="Riftedge">Riftedge</a>
 - <a href="Electrical%20Burn%20Buff">Electrical Burn Buff</a>, by <a href="AutumnWitch">AutumnWitch</a>
