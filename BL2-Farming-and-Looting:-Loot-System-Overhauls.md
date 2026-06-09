@@ -20,6 +20,7 @@
 - <a href="More%20Legendary%20Drops%20%28x3%29">More Legendary Drops (x3)</a>, by <a href="Hemaxhu">Hemaxhu</a>
 - <a href="No%20Level%20Requirement%20For%20Gear">No Level Requirement For Gear</a>, by <a href="OurLordAndSaviorGabeNewell">OurLordAndSaviorGabeNewell</a>
 - <a href="no%20more%20fucking%20skin%20drops">no more fucking skin drops</a>, by <a href="Ethel">Ethel</a>
+- <a href="root%20by%20RedxYeti%20-%20BL2">root - BL2</a>, by <a href="RedxYeti">RedxYeti</a>
 - <a href="SeperatePearlsAndECHOS">SeperatePearlsAndECHOS</a>, by <a href="Darkdemon8910">Darkdemon8910</a>
 - <a href="Shield%20Parts%20Spawn%20Fix">Shield Parts Spawn Fix</a>, by <a href="VexilleSerra">VexilleSerra</a>
 - <a href="Slayer%20COMs%20Compatibility">Slayer COMs Compatibility</a>, by <a href="EchoingZen">EchoingZen</a>

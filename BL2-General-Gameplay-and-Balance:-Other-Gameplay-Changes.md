@@ -31,6 +31,7 @@
 - <a href="NonPeaceful">NonPeaceful</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Peaceful">Peaceful</a>, by <a href="MagicGonads">MagicGonads</a>
 - <a href="Rocket%20Jump%20Mod">Rocket Jump Mod</a>, by <a href="DrBones">DrBones</a>
+- <a href="root%20by%20RedxYeti%20-%20BL2">root - BL2</a>, by <a href="RedxYeti">RedxYeti</a>
 - <a href="SecondWindStuff">SecondWindStuff</a>, by <a href="Hydrattler">Hydrattler</a>
 - <a href="Simulate_More_Vault_Hunters">Simulate_More_Vault_Hunters</a>, by <a href="Naarin">Naarin</a>
 - <a href="SuperAggressive">SuperAggressive</a>, by <a href="MagicGonads">MagicGonads</a>
