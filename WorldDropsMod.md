@@ -1,23 +1,10 @@
-# root
+# WorldDropsMod
 
 **Author:** <a href="RedxYeti">RedxYeti</a>
 
 **Last Updated:** June 09, 2026
 
 **In Categories:** <a href="BL2%20General%20Gameplay%20and%20Balance%3A%20Other%20Gameplay%20Changes">Other Gameplay Changes</a>, <a href="BL2%20Farming%20and%20Looting%3A%20Loot%20System%20Overhauls">Loot System Overhauls</a>
-
-**Other mods with the same name:**
-
-- <a href="root%20by%20AmNewDontBooly%20-%20TPS">root - TPS</a>, by AmNewDontBooly
-
-- <a href="root%20by%20AmNewDontBooly%20-%20BL2">root - BL2</a>, by AmNewDontBooly
-
-- <a href="root%20by%20ShwibL%20-%20BL2">root - BL2</a>, by ShwibL
-
-- <a href="root%20by%20BEEFYBOI%20-%20TPS">root - TPS</a>, by BEEFYBOI
-
-- <a href="root%20by%20Luna3Step%20-%20TPS">root - TPS</a>, by Luna3Step
-
 
 ## Download Methods
 
