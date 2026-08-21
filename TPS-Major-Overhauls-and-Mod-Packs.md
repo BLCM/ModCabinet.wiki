@@ -4,4 +4,3 @@
 
 
 - <a href="patch%20by%20Community%20Patch%20-%20TPS">patch - TPS</a>, by <a href="Community%20Patch">Community Patch</a>
-- <a href="patch%20by%20WhatLake%20-%20TPS">patch - TPS</a>, by <a href="WhatLake">WhatLake</a>
