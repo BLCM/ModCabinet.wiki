@@ -12,8 +12,6 @@
 
 - <a href="root%20by%20AmNewDontBooly%20-%20TPS">root - TPS</a>, by AmNewDontBooly
 
-- <a href="root%20by%20BEEFYBOI%20-%20TPS">root - TPS</a>, by BEEFYBOI
-
 - <a href="root%20by%20AmNewDontBooly%20-%20BL2">root - BL2</a>, by AmNewDontBooly
 
 

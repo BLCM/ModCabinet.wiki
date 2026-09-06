@@ -7,5 +7,5 @@
 [(Go directly to BEEFYBOI's TPS Github mod directory)](https://github.com/BLCM/BLCMods/tree/master//Pre%20Sequel%20Mods/BEEFYBOI)
 
 
-- <a href="root%20by%20BEEFYBOI%20-%20TPS">root - TPS</a>
+- <a href="TPS%20Better%20Black%20Market%20SDUs">TPS Better Black Market SDUs</a>
 
