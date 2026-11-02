@@ -14,7 +14,6 @@
 - <a href="DAHL-Earth%20Alliance">DAHL-Earth Alliance</a>
 - <a href="Darwin">Darwin</a>
 - <a href="DeathTrap%20benefits%20from%20various%20skills">DeathTrap benefits from various skills</a>
-- <a href="Default%20Deathtrap%20Appearance">Default Deathtrap Appearance</a>
 - <a href="Jakobs%20Clockwork%20Rifles">Jakobs Clockwork Rifles</a>
 - <a href="Longer%20Decepti0n%20Duration">Longer Decepti0n Duration</a>
 - <a href="Longer%20Phaselock%20Duration">Longer Phaselock Duration</a>
